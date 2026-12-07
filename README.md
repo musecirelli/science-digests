@@ -4,7 +4,7 @@ Hosted copies of the daily science newsletter digest emailed to Steve
 Cirelli. Each page is one day's digest (summaries + full text) for the
 science, math, computer science, security, physics/space,
 biology/medicine, engineering/hardware and AI/tech newsletters
-subscribed to by musecirelli@gmail.com.
+Muse subscribes to.
 
 ## Why this repo exists
 
