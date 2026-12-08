@@ -23,7 +23,31 @@ hr.sep{border:none;border-top:1px solid #ddd;margin:20px 0;}
 .msg-meta p{margin:2px 0}
 .backlink{font-size:13px;margin:0 0 10px}
 .toc-sources{font-size:14px;margin:10px 0 0}
-</style></head><body><div class="wrap">
+</style><style>
+/* theme: dark default, CSS-only light toggle */
+:root{--bg:#17191c;--fg:#e6e6e6;--muted:#9aa0a6;--border:#3c4043;--accent:#8ab4f8;--visited:#d7a1e8;--card:#1f2226;--hover:#26292e}
+:root:has(#theme-toggle:checked){--bg:#ffffff;--fg:#222222;--muted:#666666;--border:#dddddd;--accent:#1a73e8;--visited:#7b1fa2;--card:#ffffff;--hover:#eef4fe}
+body{background:var(--bg);color:var(--fg)}
+a{color:var(--accent)}
+a:visited{color:var(--visited)}
+.muted{color:var(--muted)}
+h3.month{color:var(--muted)}
+h2{border-bottom-color:var(--accent)}
+.fulltext{border-top-color:var(--accent)}
+hr.year-sep{border-top-color:var(--accent)}
+hr.sep{border-top-color:var(--border)}
+.issue{border-color:var(--border);background:var(--card)}
+.popout{color:var(--accent);background:var(--card);border-color:var(--border)}
+.popout:hover{background:var(--hover)}
+.themebar{text-align:right;margin:0 0 6px}
+#theme-toggle{position:absolute;opacity:0;pointer-events:none}
+.theme-toggle{display:inline-block;padding:2px 10px;font-size:12.5px;line-height:1.6;border:1px solid var(--border);border-radius:999px;cursor:pointer;color:var(--fg);background:var(--card);user-select:none}
+.theme-toggle .lbl-dark{display:none}
+:root:has(#theme-toggle:checked) .theme-toggle .lbl-light{display:none}
+:root:has(#theme-toggle:checked) .theme-toggle .lbl-dark{display:inline}
+</style>
+</head><body><div class="wrap">
+<div class="themebar"><input type="checkbox" id="theme-toggle"><label class="theme-toggle" for="theme-toggle"><span class="lbl-light">&#9728; Light</span><span class="lbl-dark">&#9790; Dark</span></label></div>
 <p class="backlink"><a href="index.html">&larr; All digests</a></p>
 <h1>Science Newsletter Digest</h1>
 <p class="muted">Friday, December 4, 2026 &middot; 23 email issues &middot; plus the RSS section. Summaries below; full text of each emailed issue at the bottom of this email.</p>

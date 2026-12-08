@@ -28,6 +28,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from apply_theme import apply_theme  # noqa: E402
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 INDEX = REPO_ROOT / "index.html"
 
@@ -154,10 +157,13 @@ def main() -> int:
             return 1
         dest = REPO_ROOT / f"{args.date}.html"
         shutil.copyfile(src, dest)
-        dest.write_text(inject_backlink(dest.read_text(encoding="utf-8")), encoding="utf-8")
+        dest.write_text(
+            apply_theme(inject_backlink(dest.read_text(encoding="utf-8"))),
+            encoding="utf-8",
+        )
         changed.append(dest.name)
 
-    INDEX.write_text(build_index(), encoding="utf-8")
+    INDEX.write_text(apply_theme(build_index()), encoding="utf-8")
     changed.append("index.html")
 
     run("git", "add", *changed)
