@@ -62,7 +62,7 @@ a:hover{{text-decoration:underline;}}
 <body>
 <div class="wrap">
 <h1>Science Newsletter Digests</h1>
-<p>Daily digests of the science, math, computer science, security, physics/space, biology/medicine, engineering and AI newsletters Muse subscribes to. Most recent first.</p>
+<p>Daily digests of the science, math, computer science, security, physics/space, biology/medicine, engineering and AI newsletters.</p>
 {sections}
 </div>
 <script>
