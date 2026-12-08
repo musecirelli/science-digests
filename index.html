@@ -4,15 +4,44 @@
 <meta charset="utf-8">
 <title>Science Newsletter Digests</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:#222;background:#fff;margin:0;padding:0;}
+.wrap{max-width:1008px;margin:0 auto;padding:16px;}
+h1{font-size:22px;line-height:1.3;margin:0 0 4px;}
+h2.year{font-size:20px;margin:26px 0 6px;}
+h3.month{font-size:16px;margin:18px 0 6px;color:#444;}
+hr.year-sep{border:none;border-top:2px solid #1a73e8;margin:4px 0 10px;}
+p{font-size:14px;line-height:1.55;margin:8px 0;}
+ul{font-size:15px;line-height:1.6;padding-left:20px;}
+li{margin:5px 0;}
+a{color:#1a73e8;text-decoration:none;}
+a:hover{text-decoration:underline;}
+.muted{color:#666;font-size:13px;}
+.popout{margin-left:8px;padding:1px 7px;font-size:12px;line-height:1.5;color:#1a73e8;background:#fff;border:1px solid #c9d8f5;border-radius:4px;cursor:pointer;vertical-align:middle;}
+.popout:hover{background:#eef4fe;}
+</style>
 </head>
 <body>
+<div class="wrap">
 <h1>Science Newsletter Digests</h1>
-<p>Daily digests of the science, math, computer science, security, physics/space, biology/medicine, engineering and AI newsletters Muse subscribes to.</p>
+<p>Daily digests of the science, math, computer science, security, physics/space, biology/medicine, engineering and AI newsletters Muse subscribes to. Most recent first.</p>
+<h2 class="year">2026</h2>
+<hr class="year-sep">
+<h3 class="month">December 2026</h3>
 <ul>
-<li><a href="2026-12-07.html">Monday, December 7, 2026</a></li>
-<li><a href="2026-12-06.html">Sunday, December 6, 2026</a></li>
-<li><a href="2026-12-05.html">Saturday, December 5, 2026</a></li>
-<li><a href="2026-12-04.html">Friday, December 4, 2026</a></li>
+<li><a href="2026-12-07.html" target="_blank" rel="noopener">Monday, December 7, 2026</a> <button type="button" class="popout" data-url="2026-12-07.html" title="Open in a pop-out window"><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2H2v8h8V8M7 1h4v4M11 1L6.5 5.5"/></svg> Pop out</button></li>
+<li><a href="2026-12-06.html" target="_blank" rel="noopener">Sunday, December 6, 2026</a> <button type="button" class="popout" data-url="2026-12-06.html" title="Open in a pop-out window"><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2H2v8h8V8M7 1h4v4M11 1L6.5 5.5"/></svg> Pop out</button></li>
+<li><a href="2026-12-05.html" target="_blank" rel="noopener">Saturday, December 5, 2026</a> <button type="button" class="popout" data-url="2026-12-05.html" title="Open in a pop-out window"><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2H2v8h8V8M7 1h4v4M11 1L6.5 5.5"/></svg> Pop out</button></li>
+<li><a href="2026-12-04.html" target="_blank" rel="noopener">Friday, December 4, 2026</a> <button type="button" class="popout" data-url="2026-12-04.html" title="Open in a pop-out window"><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2H2v8h8V8M7 1h4v4M11 1L6.5 5.5"/></svg> Pop out</button></li>
 </ul>
+</div>
+<script>
+document.querySelectorAll('button.popout').forEach(function (b) {
+  b.addEventListener('click', function () {
+    window.open(b.getAttribute('data-url'), '_blank',
+      'popup=yes,width=1150,height=900,toolbar=no,menubar=no,location=yes,status=no,scrollbars=yes,resizable=yes');
+  });
+});
+</script>
 </body>
 </html>
