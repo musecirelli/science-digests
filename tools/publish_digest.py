@@ -48,8 +48,9 @@ h2.year{{font-size:20px;margin:26px 0 6px;}}
 h3.month{{font-size:16px;margin:18px 0 6px;color:#444;}}
 hr.year-sep{{border:none;border-top:2px solid #1a73e8;margin:4px 0 10px;}}
 p{{font-size:14px;line-height:1.55;margin:8px 0;}}
-ul{{font-size:15px;line-height:1.6;padding-left:20px;}}
-li{{margin:5px 0;}}
+ul{{font-size:15px;line-height:1.6;padding-left:20px;list-style:none;}}
+li{{margin:5px 0;display:flex;align-items:center;}}
+li a{{flex:0 0 17.5em;}}
 a{{color:#1a73e8;text-decoration:none;}}
 a:hover{{text-decoration:underline;}}
 .muted{{color:#666;font-size:13px;}}
