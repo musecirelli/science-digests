@@ -22,9 +22,33 @@ a:hover{text-decoration:underline;}
 .popout{margin-left:8px;padding:1px 7px;font-size:12px;line-height:1.5;color:#1a73e8;background:#fff;border:1px solid #c9d8f5;border-radius:4px;cursor:pointer;vertical-align:middle;}
 .popout:hover{background:#eef4fe;}
 </style>
+<style>
+/* theme: dark default, CSS-only light toggle */
+:root{--bg:#17191c;--fg:#e6e6e6;--muted:#9aa0a6;--border:#3c4043;--accent:#8ab4f8;--visited:#d7a1e8;--card:#1f2226;--hover:#26292e}
+:root:has(#theme-toggle:checked){--bg:#ffffff;--fg:#222222;--muted:#666666;--border:#dddddd;--accent:#1a73e8;--visited:#7b1fa2;--card:#ffffff;--hover:#eef4fe}
+body{background:var(--bg);color:var(--fg)}
+a{color:var(--accent)}
+a:visited{color:var(--visited)}
+.muted{color:var(--muted)}
+h3.month{color:var(--muted)}
+h2{border-bottom-color:var(--accent)}
+.fulltext{border-top-color:var(--accent)}
+hr.year-sep{border-top-color:var(--accent)}
+hr.sep{border-top-color:var(--border)}
+.issue{border-color:var(--border);background:var(--card)}
+.popout{color:var(--accent);background:var(--card);border-color:var(--border)}
+.popout:hover{background:var(--hover)}
+.themebar{text-align:right;margin:0 0 6px}
+#theme-toggle{position:absolute;opacity:0;pointer-events:none}
+.theme-toggle{display:inline-block;padding:2px 10px;font-size:12.5px;line-height:1.6;border:1px solid var(--border);border-radius:999px;cursor:pointer;color:var(--fg);background:var(--card);user-select:none}
+.theme-toggle .lbl-dark{display:none}
+:root:has(#theme-toggle:checked) .theme-toggle .lbl-light{display:none}
+:root:has(#theme-toggle:checked) .theme-toggle .lbl-dark{display:inline}
+</style>
 </head>
 <body>
 <div class="wrap">
+<div class="themebar"><input type="checkbox" id="theme-toggle"><label class="theme-toggle" for="theme-toggle"><span class="lbl-light">&#9728; Light</span><span class="lbl-dark">&#9790; Dark</span></label></div>
 <h1>Science Newsletter Digests</h1>
 <p>Daily digests of the science, math, computer science, security, physics/space, biology/medicine, engineering and AI newsletters.</p>
 <h2 class="year">2026</h2>
