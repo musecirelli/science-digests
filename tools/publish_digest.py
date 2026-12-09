@@ -115,7 +115,7 @@ def build_index() -> str:
         fname = f"{d.isoformat()}.html"
         title = d.strftime("%A, %B ") + str(d.day) + d.strftime(", %Y")
         sections.append(
-            f'<li><a href="{fname}" target="_blank" rel="noopener">{title}</a> '
+            f'<li><a href="{fname}">{title}</a> '
             f'<button type="button" class="popout" data-url="{fname}" '
             f'title="Open in a pop-out window">{POPOUT_SVG}</button></li>'
         )
