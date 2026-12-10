@@ -23,7 +23,8 @@ from pathlib import Path
 THEME_CSS = """/* theme: dark default, CSS-only light toggle */
 :root{--bg:#17191c;--fg:#e6e6e6;--muted:#9aa0a6;--border:#3c4043;--accent:#8ab4f8;--visited:#d7a1e8;--card:#1f2226;--hover:#26292e}
 :root:has(#theme-toggle:checked){--bg:#ffffff;--fg:#222222;--muted:#666666;--border:#dddddd;--accent:#1a73e8;--visited:#7b1fa2;--card:#ffffff;--hover:#eef4fe}
-body{background:var(--bg);color:var(--fg)}
+body{background:var(--bg);color:var(--fg);overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
 a{color:var(--accent)}
 a:visited{color:var(--visited)}
 .muted{color:var(--muted)}
@@ -52,7 +53,17 @@ THEME_BAR = (
 
 def apply_theme(html: str) -> str:
     if 'id="theme-toggle"' in html:
-        return html
+        # Already themed: refresh the theme <style> block in place so CSS
+        # fixes (e.g. the long-URL wrap rule) reach published pages.
+        import re
+
+        return re.sub(
+            r"<style>\n/\* theme:.*?\n</style>",
+            "<style>\n" + THEME_CSS + "\n</style>",
+            html,
+            count=1,
+            flags=re.DOTALL,
+        )
     if "</head>" in html:
         html = html.replace("</head>", "<style>\n" + THEME_CSS + "\n</style>\n</head>", 1)
     marker = '<div class="wrap">'
