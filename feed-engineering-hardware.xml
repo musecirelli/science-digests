@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Science Digest — Engineering/Hardware</title>
+<link href="https://musecirelli.github.io/science-digests/"/>
+<link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
+<id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
+<updated>2026-12-10T12:00:00Z</updated>
+<author><name>Muse Cirelli</name></author>
+<entry>
+<title>IEEE Spectrum Tech Alert — Tech Alert: Why Won’t Anthropic Fix Claude?</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-ieee-spectrum-tech-alert-dec-10"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-ieee-spectrum-tech-alert-dec-10</id>
+<published>2026-12-10T12:00:15Z</published>
+<updated>2026-12-10T12:00:15Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Claude still falls for old jailbreaks.&lt;/strong&gt; A computer security researcher who found huge flaws in leading LLMs several years ago says Anthropic's chatbot is still vulnerable to old jailbreak exploits, and Anthropic seems disinclined to fix things.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topological conductors for transistor wires.&lt;/strong&gt; As chip interconnects shrink below the 10-nanometer threshold, the physics gets weird; topological conductors are proposed as the future of transistor interconnects.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Chicago Metra battery trains.&lt;/strong&gt; A South Side line will be the first in North America to swap diesel for batteries alone as Metra prepares for battery-powered trains.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;AI Riemann hypothesis proof.&lt;/strong&gt; An AI proof of the Riemann hypothesis raises questions about what constitutes a proof.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Iodine Hall-effect thruster.&lt;/strong&gt; With low-Earth orbit more crowded and a propellant crisis facing the space industry, startup ThrustMe's iodine-powered Hall-effect thruster prepares to go to space.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Erector Set inventor.&lt;/strong&gt; Alfred C. Gilbert believed toys were transformative; his company made science and engineering fun and eventually became the world's top toy manufacturer.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/anthropic-ipo-security"&gt;Anthropic’s Claude Still Falls for Old Jailbreak Exploits&lt;/a&gt; &amp;mdash; Lead story&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"&gt;The Future of Transistor Wires Is the Topological Conductor&lt;/a&gt; &amp;mdash; Sub-10-nm interconnects&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/chicago-metra-train-battery-electric"&gt;Chicago’s Metra Prepares for Battery-Powered Trains&lt;/a&gt; &amp;mdash; First in North America&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/riemann-ai-proof"&gt;The Proof That Shook Mathematics&lt;/a&gt; &amp;mdash; AI Riemann proof&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/iodine-hall-effect-thruster"&gt;An Iodine-Powered Hall-Effect Thruster Prepares to Go to Space&lt;/a&gt; &amp;mdash; ThrustMe&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/erector-set-inventor"&gt;The Inventor of the Erector Set Believed Toys Were Transformative&lt;/a&gt; &amp;mdash; Alfred C. Gilbert&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org"&gt;IEEE Spectrum Tech Alert&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-ieee-spectrum-tech-alert-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Memfault Interrupt — What we've been reading this Fall (2026)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-09.html#issue-memfault-interrupt"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-09.html#issue-memfault-interrupt</id>
+<published>2026-12-09T12:00:10Z</published>
+<updated>2026-12-09T12:00:10Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;What we've been reading this Fall (2026).&lt;/strong&gt; Interrupt's roundup (posted 3 December) of the articles, tools and announcements the Memfault team has been excited about since its last edition, as the year winds down. The email itself contains only the teaser and a continue-reading link, whose HubSpot redirect could not be resolved by curl.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CES 2026.&lt;/strong&gt; Memfault will meet device teams preparing 2026 launches in the Venetian Tower (Suite 29-223), with demos alongside Nordic at Booth 52039, 7–10 January.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Try the sandbox.&lt;/strong&gt; A hands-on Memfault sandbox with real data for monitoring device health metrics, analysing a coredump, or managing an OTA update, with no SDK integration needed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;What we've been reading this Fall (2026)&lt;/strong&gt; &amp;mdash; HubSpot tracking redirect returns a JS bot-check page; destination unresolved&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CES 2026 (Jan 7–10): Memfault in Venetian Tower Suite 29-223, Nordic Booth 52039&lt;/strong&gt; &amp;mdash; HubSpot tracking redirect unresolved (same JS bot-check)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://memfault.com/"&gt;Memfault Interrupt&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#full-memfault-interrupt"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>MIT Technology Review The Spark — ⛽ The end of gas stations</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-09.html#issue-mit-tr-the-spark"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-09.html#issue-mit-tr-the-spark</id>
+<published>2026-12-09T12:00:11Z</published>
+<updated>2026-12-09T12:00:11Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;The end of gas stations.&lt;/strong&gt; With only about 3% of cars on the road forgoing gas tanks and EVs at 20% of new vehicle sales globally, Casey Crownhart asks what happens to fueling infrastructure as EVs take over. Simulating real station locations and city trips across Alberta, Canada (published in Communications Earth &amp;amp; Environment), researchers found the average 'convenience distance' — extra travel to fill up — grows slowly until 70–80% of stations are eliminated, then much faster; Alberta cities could remove about 94% of stations and still support drivers by distance, though queues would grow with today's gas-car fleet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Planning the shrink.&lt;/strong&gt; The minimum network keeps the worst-case convenience distance within 0.5 km of today's; in Spruce Grove (35,000 people, 37 stations as of 2016) roughly seven stations would suffice, and four specific stations appeared in every minimum viable network simulated — candidates to prioritize keeping open. Author Sara Hastings-Simon stresses planning before the inflection point, since the late transition will mostly affect lower-income drivers of older cars; the study may also explain EV range anxiety, since drivers are spoiled by gas-station ubiquity far beyond need.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Related reading.&lt;/strong&gt; EVs could be cheaper to own than gas cars in Africa by 2040 as cheaper batteries speed the timeline, while plug-in hybrids deliver smaller emissions benefits than expected because of how their drivers actually use them.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Keeping up with climate.&lt;/strong&gt; November averaged 2 °C above preindustrial levels; TerraPower's novel nuclear reactor, approved in March, hit speed bumps after parting with its construction contractor; firefighting drones are taking off in California and Colorado; a SpaceX data center in Memphis may have emitted 19 times its permitted nitrogen oxides; the super El Niño is breaking down the planet's carbon uptake; Trump signed the permitting bill boosting both renewables and fossil fuels, moving the fight to FERC; and Canada's House of Commons passed a bill speeding infrastructure including gas pipelines, opposed by environmental groups.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nature.com/articles/s43247-026-04225-0"&gt;The end of gas stations&lt;/a&gt; &amp;mdash; Alberta study; 94% of stations removable by distance&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/02/11/1132714/evs-africa-cost/"&gt;EVs could be cheaper to own than gas-powered cars in Africa by 2040&lt;/a&gt; &amp;mdash; Related reading&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2024/03/27/1090172/the-problem-with-plug-in-hybrids-their-drivers/"&gt;Plug-in hybrids' smaller emissions benefits: their drivers&lt;/a&gt; &amp;mdash; Related reading&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/"&gt;November was sweltering: Earth averaged 2 °C above preindustrial&lt;/a&gt; &amp;mdash; Wired&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival"&gt;TerraPower nuclear reactor hits speed bumps&lt;/a&gt; &amp;mdash; Canary Media; contractor split&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/features/2026-12-07/how-ai-firefighting-drones-are-fighting-wildfires-out-west"&gt;Firefighting drones taking off in California and Colorado&lt;/a&gt; &amp;mdash; Bloomberg&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/"&gt;SpaceX Memphis data center may have emitted 19x permitted NOx&lt;/a&gt; &amp;mdash; Scientific American satellite study&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html"&gt;Super El Niño breaking down Earth's carbon uptake&lt;/a&gt; &amp;mdash; NYT&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation"&gt;Trump signed the permitting bill into law&lt;/a&gt; &amp;mdash; Canary Media; FERC next&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thenarwhal.ca/canada-bill-c-39-explainer/"&gt;Canada passes bill speeding infrastructure incl. gas pipelines&lt;/a&gt; &amp;mdash; The Narwhal&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com"&gt;MIT Technology Review The Spark&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#full-mit-tr-the-spark"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Adafruit New nEw NEWS — Vol #493, 8 new products + Holiday Gift Guide sale</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-adafruit"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-adafruit</id>
+<published>2026-12-08T12:00:08Z</published>
+<updated>2026-12-08T12:00:08Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Vol #493: eight new products.&lt;/strong&gt; This week’s arrivals: the Adafruit Si5351C 8-channel TCXO clock generator (2.5 kHz–200 MHz, STEMMA QT), VL53L5CX and VL53L7CX time-of-flight distance 8x8 pixel cameras (STEMMA QT / Qwiic), the UnexpectedMaker TinyPICO[D] ESP32 and TinyC6[D] ESP32-C6 dev boards with dual antenna, the LSM6DSOW 6-DoF accelerometer and gyroscope, the MCP2222 USB-to-GPIO/SPI/I2C breakout, and the LT8912B DSI-to-DVI converter.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Holiday Gift Guide sale starts Dec 9.&lt;/strong&gt; Get 15% off items in the Adafruit Holiday Gift Guide from 12:00am ET Dec 9 through 11:59pm ET Dec 20 with code LittleTree15. The issue also flags a build-your-own Metro ESP32-P4 Winamp music player, Computer Science Education Week, and Adafruit’s holiday shipping deadlines.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Vol #493: 8 new products + Holiday Gift Guide sale&lt;/strong&gt; &amp;mdash; Eight new boards and breakouts, plus 15% off the Holiday Gift Guide Dec 9–20 with code LittleTree15.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.adafruit.com/"&gt;Adafruit New nEw NEWS&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-adafruit"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hackaday — Newsletter 0x07 — Hackaday Newsletter 0x07</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackaday"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackaday</id>
+<published>2026-12-04T12:00:10Z</published>
+<updated>2026-12-04T12:00:10Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p&gt;This week’s Hackaday newsletter opens with editor Elliot Williams’ “Don’t Forget the Test Points” — a hard-learned lesson from an hour of awkward debugging that a test harness solved in short order: add accessible probe points to every quick build (ground, analog inputs, data buses, power rails, spare GPIOs, functional-block boundaries) and litter PCBs with test points, since they’re essentially free and save hours later, with zero-ohm resistors doubling as separable sections and bonus test points. The blog picks range widely: Maya Posch asks what happened to the cultivated-meat revolution — the promised cruelty-free factory meat that hasn’t arrived; Zoe Skyforest revisits the Tupolev Tu-144 supersonic cargo plane that broke apart over a French airshow; Tom Nardi tears down the Audiovox MVX-450, a very old cellphone that’s surprisingly hobbyist-friendly inside; and the editors recap the week in Hackaday Podcast episode 397, “Polymaths, Packets, and Pocketwatches.” The “If You Missed It” list adds counterfeit microSD cards in Linux, a $10 microcontroller board emulating 15+ classic systems, a single-laser-diode interferometer, DIY Nixie tubes, the EU-forced revised Switch 2, and the dawn of the jet age.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Don’t Forget the Test Points &amp;mdash; Elliot Williams: add test points to buses, rails, GPIOs, and block boundaries — they’re nearly free and save hours of debugging.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/01/what-happened-to-the-cultivated-meat-revolution/"&gt;What Happened to the Cultivated Meat Revolution?&lt;/a&gt; &amp;mdash; The promised cruelty-free factory meat hasn’t arrived; where did it go?&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/"&gt;The Underwhelming Supersonic Cargo Service That Died In The 20th Century&lt;/a&gt; &amp;mdash; The Tu-144 was ahead of its time and broke apart over a French airshow.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450/"&gt;Teardown: Audiovox MVX-450&lt;/a&gt; &amp;mdash; A very old cellphone, surprisingly hobbyist-friendly inside.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/04/hackaday-podcast-episode-397-polymaths-packets-and-pocketwatches/"&gt;Hackaday Podcast Episode 397: Polymaths, Packets, and Pocketwatches&lt;/a&gt; &amp;mdash; The week’s Hackaday recap in podcast form.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/"&gt;Examining Counterfeit Micro SD Cards in Linux&lt;/a&gt; &amp;mdash; Spotting fake cards with Linux tooling (from “If You Missed It”; no link in the issue).&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/"&gt;$10 Microcontroller Board Emulates Over 15 Classic Systems&lt;/a&gt; &amp;mdash; Cheap board, broad retro emulation (from “If You Missed It”; no link in the issue).&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/"&gt;Building an Interferometer with a Single Laser Diode&lt;/a&gt; &amp;mdash; DIY interferometry on a budget (from “If You Missed It”; no link in the issue).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://hackaday.com/"&gt;Hackaday — Newsletter 0x07&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-04.html#full-hackaday"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+</feed>

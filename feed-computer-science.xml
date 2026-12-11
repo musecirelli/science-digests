@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Science Digest — Computer Science</title>
+<link href="https://musecirelli.github.io/science-digests/"/>
+<link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
+<id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
+<updated>2026-12-10T12:00:00Z</updated>
+<author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Gemini minis 🤖, Meta universal brain model 🧠, figuring stuff out 💡</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-2026-12-10"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-2026-12-10</id>
+<published>2026-12-10T12:00:12Z</published>
+<updated>2026-12-10T12:00:12Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Gemini Agent and ‘minis’ for Workspace.&lt;/strong&gt; Google is embedding its universal Gemini agent directly inside Google Workspace apps, launching specialized personal and team coworker agents called minis, and introducing a unified admin console under which developers can run Gemini 4 Neon alongside Claude 5.5 and OpenAI models.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nvidia cuts Huang's pay to $1.&lt;/strong&gt; Jensen Huang agreed to a $1-a-year salary with no cash incentives or new equity through fiscal 2028 on returning November 23, after $36.3 million total compensation in fiscal 2026 and forfeiting $189 million in equity when he briefly stepped aside; Nvidia gave several top executives $60 million in restricted stock to keep them amid the scandal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Rivian D2 robotaxi for Uber.&lt;/strong&gt; The Rivian D2, a modified R2 SUV purpose-built for driverless Uber rides, starts operating in 2028 under an agreement for up to 50,000 autonomous vehicles, rolling out first in San Francisco and Miami across 25 planned cities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Meta's Universal Brain Model.&lt;/strong&gt; Trained on 113,000 hours of recordings from more than 35,000 people across neuroimaging devices and conditions, the model aims to help with clinical questions and serve as a foundation for cognitive and clinical neuroscience; model, code and benchmarks are open to all.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What agent harnesses are missing.&lt;/strong&gt; Harnesses should be legible and reverse-engineerable, without burying the model call under unnecessary abstractions; a clean harness with clearly bounded plugins lets the whole team contribute, not just engineers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;GPUI gets its own repository.&lt;/strong&gt; GPUI moved out of Zed's repository into its own under Apache 2.0, so both Zed and Delta can pull from it; the repo includes an AGENTS.md and coding-agent skills, with a new release on crates.io.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Business AI spend myths.&lt;/strong&gt; Most AI usage is still employee-started and supervised during working hours, with token usage stable through the workweek and falling sharply at weekends — no evidence yet that around-the-clock ‘software factories’ have taken hold.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"&gt;Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis'&lt;/a&gt; &amp;mdash; Gemini 4 Neon alongside Claude 5.5 and OpenAI&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899"&gt;Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges&lt;/a&gt; &amp;mdash; $1 salary through fiscal 2028&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/"&gt;Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides&lt;/a&gt; &amp;mdash; Up to 50,000 vehicles, from 2028&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://aidemos.atmeta.com/universal-brain/blog/"&gt;Universal Brain Model&lt;/a&gt; &amp;mdash; 113,000 hours, 35,000+ people, open&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://glass.ramp.com/news/what-every-agent-harness-is-missing"&gt;What every Agent Harness is missing&lt;/a&gt; &amp;mdash; Legible, reverse-engineerable harnesses&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://zed.dev/blog/gpui-own-repository"&gt;GPUI Has Its Own Repository&lt;/a&gt; &amp;mdash; Apache 2.0, out of Zed's repo&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://econlab.substack.com/p/ai-index-dec-2026"&gt;Addressing myths on business AI spend&lt;/a&gt; &amp;mdash; Weekday-supervised usage pattern&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.cloudflare.com/new-security-audit-skill"&gt;Open-sourcing the new security-audit skill&lt;/a&gt; &amp;mdash; Cloudflare; ~$15–$100 model spend per audit&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-tldr-2026-12-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>This Week in Rust — This Week in Rust #681</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-this-week-in-rust-681"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-this-week-in-rust-681</id>
+<published>2026-12-10T12:00:13Z</published>
+<updated>2026-12-10T12:00:13Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Rust and post-quantum cryptography.&lt;/strong&gt; The Foundation section leads with “Rust, Post-Quantum Cryptography, and You” alongside an End of Year Rewind of RustConf 2026 (link-list issue; titles as published).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Rust in production.&lt;/strong&gt; Observations include Rust in production from embedded systems to the cloud, a year of Apache DataSketches in Rust, moving busiest endpoints to Laravel Rust, and rewriting Shopify's storefront renderer in Rust.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Compiler and runtime work.&lt;/strong&gt; Items include making rustc faster with TPDE, a warning that Tokio users should override the default allocator, EuroRust 2026 on what's next for Rust's type system, and a KVM-to-running-VM walkthrough inside Cloud Hypervisor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Walkthroughs.&lt;/strong&gt; Tutorials cover handling business errors, writing unsafe Rust, embedded Rust from scratch, opt-in at the type level, traits, and reading the MacBook accelerometer from Rust without root or a permission prompt.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Crate of the week: rateguard.&lt;/strong&gt; This week's crate is rateguard, a fast distributed rate limiter, self-suggested by Vladimir Konov. No calls for testing were issued this week by Rust, Cargo, Rustup or the RFCs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project updates.&lt;/strong&gt; 641 pull requests were merged in the last week across compiler, library, Cargo, rustdoc, rustfmt, Clippy and rust-analyzer. Compiler performance triage switched benchmarks to the next trait solver — better in some cases, worse in others — with 4 regressions, 10 improvements and 18 mixed results in 195 artifact comparisons; the sole approved RFC fixes a typo in RFC 2094.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/"&gt;Rust, Post-Quantum Cryptography, and You&lt;/a&gt; &amp;mdash; Foundation&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://shopify.engineering/rust"&gt;Rewriting Shopify’s Storefront Renderer in Rust (2026)&lt;/a&gt; &amp;mdash; Production use&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://technop.org/blog/tpde/"&gt;Making rustc faster with TPDE&lt;/a&gt; &amp;mdash; Compiler performance&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"&gt;If you use Tokio, you should override the default allocator&lt;/a&gt; &amp;mdash; Allocator contention&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=KwaHjopoDzo"&gt;What's next for Rust's type system - lcnr | EuroRust 2026&lt;/a&gt; &amp;mdash; Video&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://andygauge.github.io/2026/12/07/writing-unsafe-rust.html"&gt;Writing unsafe Rust&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce"&gt;Reading the MacBook accelerometer from Rust, without root or a permission prompt&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/donmiro/rateguard"&gt;rateguard&lt;/a&gt; &amp;mdash; Crate of the week: fast distributed rate limiter&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-this-week-in-rust-681"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python Weekly — Python Weekly - Issue 774</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-python-weekly-774"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-python-weekly-774</id>
+<published>2026-12-10T12:00:14Z</published>
+<updated>2026-12-10T12:00:14Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Python doesn't have to be slow.&lt;/strong&gt; Leland McInnes shows PyNNDescent, a Numba-accelerated Python vector-search library, outperforming optimized C++ implementations in search speed and index construction across most benchmarks, approaching native Rust performance via JIT compilation, memory-layout optimization, quantization and parallelism.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;PEP 440's messy abstraction.&lt;/strong&gt; Python's PEP 440 version specifiers contain edge cases with pre-releases, local versions and comparison operators; a pip and packaging maintainer traces more than 11 years of implementation fixes and proposes simpler version-matching rules.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;RCE on www.google.com.&lt;/strong&gt; Simon Koeck chained Django server-side template injection in Google Formbox into arbitrary code execution, harvesting a Datastore token and inserting a self-deleting form evaluated with eval; Google fixed the template escaping and paid a $75,000 bounty.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Agent harnesses compared.&lt;/strong&gt; Maarten Grootendorst compares TinyAgent, Pi, OpenCode, Hermes and OpenClaw to show how the harness shapes an identical LLM, across memory architecture, compaction and subagents, steering, code-based orchestration and multi-channel gateways.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theta, a foundation model of neural networks.&lt;/strong&gt; Weight Space Labs' Theta is a 3-billion-parameter model trained on the weights of 50,000 neural networks to embed, reconstruct and optimize models in a shared latent space, showing 2× weight compression and up to 2.8× fewer training steps than Adam in early experiments.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;New projects pick FastAPI, httpx and Typer.&lt;/strong&gt; PyPI dependency data from 2018 to 2026 shows newer libraries increasingly favored by new projects while established ones stick with Django, Flask, requests and Click; fewer than 3% of existing projects switched libraries in most comparisons.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Releases.&lt;/strong&gt; Python 3.15.3 and 3.14.11 are out with approximately 423 and 362 fixes respectively; PyPy v8.1.1 updates its Python 2.7 and 3.12 interpreters, drops Python 3.11, and improves CPython C API compatibility.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Python doesn’t have to be slow&lt;/strong&gt; &amp;mdash; PyNNDescent vs C++; no headline link in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PEP 440 Specifiers: A messy abstraction that took &amp;gt; 11 years to implement correctly&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;How I Found an RCE on www.google.com&lt;/strong&gt; &amp;mdash; $75,000 bounty; no headline link in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A Visual Guide to Agent Harnesses&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Introducing Theta. The first foundation model of neural networks&lt;/strong&gt; &amp;mdash; 3B parameters, 50,000 networks; no headline link in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Catching a blocking call in asyncio while it's still running&lt;/strong&gt; &amp;mdash; asyncio-block-detector; no headline link in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Python 3.15.3 and 3.14.11 are out&lt;/strong&gt; &amp;mdash; ~423 and ~362 fixes; no headline link in export&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.pythonweekly.com/"&gt;Python Weekly&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-python-weekly-774"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>TLDR — Apple's robotic arm 🤖, Nano Banana 3 🍌, tokens for verification 👨‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-09.html#issue-tldr"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-09.html#issue-tldr</id>
+<published>2026-12-09T12:00:09Z</published>
+<updated>2026-12-09T12:00:09Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Apple's robotic HomeView.&lt;/strong&gt; Apple's engineering teams aim to have a robotic version of the HomeView device ready for consumer release before the end of 2027, possibly previewed at WWDC in June. It will be bigger than the current HomeView, run a variation of the upcoming iOS 28, and have a robotic limb that moves the screen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nano Banana 3.&lt;/strong&gt; Google's new image model is rolling out with better accuracy, better multi-turn editing, and support for transparency and layers. It preserves details across editing steps and has enhanced object recognition, so users needn't edit the whole image to make a change.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bitcoin's migration trilemma.&lt;/strong&gt; Satoshi bet Bitcoin's future on the elliptic-curve discrete logarithm staying unsolvable; with that now in doubt, upgrading signatures means everyone rotating keys or risking their coins, and Bitcoin must learn to deprecate old schemes on demand.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;After capitalism.&lt;/strong&gt; A post exploring and simulating a post-AI economic system, as AI steadily decouples economic output from human wage labour and nobody yet has a concrete solution.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tokens for verification.&lt;/strong&gt; Writing code is the cheapest part now, so most tokens should go to verifying it works: give agents strong verification tools and independent proof checks instead of reading every line of every pull request.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;gh secure.&lt;/strong&gt; A free CLI extension that turns on five core GitHub repository security settings in one pass — branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot, and CodeQL code scanning — without changing source code.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;State of AI, 2026.&lt;/strong&gt; OpenRouter processed 5.4 trillion tokens in the week of 1 December 2025 and 250 trillion in the last full week of November 2026; every full week since 28 September has exceeded its entire Dec 2024–Nov 2025 year, driven mainly by truly autonomous agents.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;China Notes.&lt;/strong&gt; Kevin Kelly reflects on how China has changed over decades of travelling all parts of it at least twice a year.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;27 thoughts on AI for 2027.&lt;/strong&gt; A list of predictions for what the AI industry will bring next year (quick link, no URL in the email).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Local LLM development.&lt;/strong&gt; Frontier models can now be replaced with local models like Qwen4 on high-end consumer machines.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ByteDance reshuffle.&lt;/strong&gt; Co-founder Liang Rubo has taken charge of the Seed AI lab to quicken efforts to catch up with rivals.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Contemporary web architecture.&lt;/strong&gt; High-level guidance and recommendations for new engineering teams.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;From code to outcomes.&lt;/strong&gt; Outcome engineering puts analytics, feedback, experiments, implementation, deployment and measurement in one loop that asks whether the thing was worth building.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Harness vs models.&lt;/strong&gt; A unified theory of the debate: harnesses are a system for explaining to your AI exactly what you want.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen"&gt;Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027&lt;/a&gt; &amp;mdash; Robotic limb, iOS 28 variant, possible WWDC preview&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma"&gt;Bitcoin's Migration Trilemma&lt;/a&gt; &amp;mdash; Post-quantum signature migration problem&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://asubedi.com.np/blog/sovereign-equity-after-capitalism/"&gt;After Capitalism: Exploring and Simulating a Post-AI Economic System&lt;/a&gt; &amp;mdash; Simulating a post-AI economy&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification/"&gt;Most of my tokens go to verification now&lt;/a&gt; &amp;mdash; Spend tokens verifying, not writing&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"&gt;Secure your repository in two minutes with gh secure&lt;/a&gt; &amp;mdash; Five GitHub security settings in one pass&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kevinkelly.substack.com/p/china-notes"&gt;China Notes&lt;/a&gt; &amp;mdash; Kevin Kelly on decades of change in China&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;27 thoughts on AI for 2027&lt;/strong&gt; &amp;mdash; Quick-link item with no link in the email&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"&gt;Local LLM Development is here?&lt;/a&gt; &amp;mdash; Qwen4-class models on consumer machines&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development"&gt;ByteDance Reshuffles Leadership to Quicken AI Development&lt;/a&gt; &amp;mdash; Liang Rubo takes over Seed AI lab&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://infrequently.org/2026/12/contemporary-web-architecture-guidance"&gt;Contemporary Web Architecture Guidance&lt;/a&gt; &amp;mdash; Guidance for new engineering teams&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nibzard.com/waves"&gt;From Code to Outcomes&lt;/a&gt; &amp;mdash; Outcome engineering loop&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://danielmiessler.com/blog/harness-vs-models-unified-theory"&gt;A Unified Theory of the Harness vs. Models Debate&lt;/a&gt; &amp;mdash; Harnesses as explanation systems&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>TLDR — Nvidia's secret China deal 🤝, Blue Origin hits $140B 🚀, state of agentic engineering 👨‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-tldr"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-tldr</id>
+<published>2026-12-08T12:00:07Z</published>
+<updated>2026-12-08T12:00:07Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Nvidia’s secret 2020 deal with Beijing.&lt;/strong&gt; Nvidia made an agreement with the Chinese government in 2020 that helped state-controlled companies circumvent US export controls; it was kept secret from investors for more than three years, and some details still have not been disclosed. The piece notes such deals are not unprecedented — other US companies have similar agreements with China, and the US government rarely gets involved.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tesla and SpaceX call off merger talks.&lt;/strong&gt; Committees at both companies could not agree on terms, including valuation, and ended discussions of an all-stock merger. Tesla shares slumped about 9% premarket on the news, while SpaceX stock ticked up. (Same story as SpaceNews FIRST UP below.)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Blue Origin valued at roughly $140 billion.&lt;/strong&gt; Its first funding round from outside investors brought in $10 billion; the company had previously been funded by sales of Jeff Bezos’ Amazon stock. The money will accelerate high-cadence launches of its New Glenn rocket to compete with SpaceX, plus manufacturing and deployment of its planned TeraWave satellite internet service and proposed Project Sunrise orbital data center system.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Alphabet’s Wing expands its DoorDash drone delivery partnership.&lt;/strong&gt; Wing’s small white-and-yellow drones, which hover over yards and lower packages by tether, have delivered for DoorDash in Dallas-Fort Worth, Atlanta and Charlotte since 2024. The program expands next year to Houston, Detroit, Kansas City, Philadelphia, Cincinnati, Orlando and Phoenix.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What AI math is like.&lt;/strong&gt; A long read (28 min) on a recent AI-discovered sub-n-log-n multiplication algorithm, exploring where the “galacticness” of such results comes from, what AI math looks like, and what the findings imply for future AI-driven advances — including real-world implications for cryptography deployments.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The state of agentic engineering.&lt;/strong&gt; A post collecting best practices from engineers building great products with agents: despite the hype, impressive work is being done, and senior engineers’ intuition now gives them massive leverage — while building agents lets others benefit from those skills in other industries.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A 2027 roadmap for technical writers.&lt;/strong&gt; With AI tools now able to draft release notes, summarize engineering changes and clean up reference pages, the post lays out a three-phase roadmap: automate routine doc work, design documentation for coding agents, and feed agent friction back into product design.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The software industry’s capability gap no longer exists.&lt;/strong&gt; Software is now cheap, but developers still act like it is expensive — the limitation was removed but the rules built to live with it were kept. Technology only pays off once you drop the rules built around the old limitation; mandating the tool while keeping the old rules gets the old results, faster and more stressed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Copilot Fusion tops coding agents at a third of the cost.&lt;/strong&gt; GitHub’s Copilot Fusion chooses the models, workflow and reasoning effort for every turn of an agentic coding task, and is ranked #1 among coding agents at one-third the cost.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Protected exploration time compounds.&lt;/strong&gt; Giving engineers protected hours to explore can produce compounding changes in delivery, collaboration and shared capability — the author now spends half their time exploring.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Teaching agents your design system.&lt;/strong&gt; Treat AI agents like capable new teammates who have never seen the system before, and hand them the right docs just-in-time depending on the task.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How prices change with user sophistication in AI.&lt;/strong&gt; Inference gets cheaper every quarter, yet agents always outspend the discount.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"&gt;Inside Nvidia’s "secret agreement" with Beijing, hidden from the US until last week&lt;/a&gt; &amp;mdash; Nvidia’s 2020 deal helped state-controlled Chinese companies circumvent US export controls, kept secret from investors for 3+ years.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html"&gt;Bezos’ Blue Origin valued at roughly $140 billion after closing first outside funding round&lt;/a&gt; &amp;mdash; $10B first outside round funds New Glenn launches, TeraWave satellite internet and Project Sunrise.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=RdGhxA&amp;amp;reflink=desktopwebshare_permalink"&gt;Alphabet’s Wing Drone-Delivery Service Expands Partnership With DoorDash&lt;/a&gt; &amp;mdash; Drone delivery expands to seven more US cities next year.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"&gt;What AI math is like: a look into the sub-n-log-n multiplication algorithm&lt;/a&gt; &amp;mdash; Vitalik Buterin on AI-discovered algorithms and their implications for cryptography.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The State of Agentic Engineering&lt;/strong&gt; &amp;mdash; Best practices from engineers building great products with agents; senior intuition now carries massive leverage.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents"&gt;A 2027 roadmap for technical writers: designing docs and products for agents&lt;/a&gt; &amp;mdash; Three-phase roadmap: automate routine docs, design docs for coding agents, feed agent friction into product design.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.con.rs/2026/12/02/capability-gap.html"&gt;The software industry was built on a capability gap that no longer exists&lt;/a&gt; &amp;mdash; Software is cheap now, but developers still follow rules built for when it was expensive.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"&gt;Copilot Fusion: #1 among coding agents, at one-third the cost&lt;/a&gt; &amp;mdash; Copilot Fusion picks models, workflow and reasoning effort per turn of an agentic coding task.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://jonmagic.com/posts/i-spend-half-my-time-exploring-now/"&gt;I Spend Half My Time Exploring Now&lt;/a&gt; &amp;mdash; Protected exploration hours compound into better delivery and shared capability.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://samrose.me/blog/ds-harness/"&gt;Teaching agents your design system&lt;/a&gt; &amp;mdash; Hand agents the right docs just-in-time, like capable new teammates.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai"&gt;How Prices Change with User Sophistication in AI&lt;/a&gt; &amp;mdash; Inference gets cheaper every quarter, yet agents always outspend the discount.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;What if your SVG could take arguments?&lt;/strong&gt; &amp;mdash; SVG can be styled with CSS, up to a point.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Local AI Is Going to Be the Daily Driver&lt;/strong&gt; &amp;mdash; Your daily driver doesn’t need to be a frontier model.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>TLDR — Apple agent app store 📱, AI cryptography 🔒, Android 18 👨‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-07.html#issue-tldr"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-07.html#issue-tldr</id>
+<published>2026-12-07T12:00:08Z</published>
+<updated>2026-12-07T12:00:08Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Apple’s AI reckoning.&lt;/strong&gt; Apple needs to reinvent iOS for AI — reportedly discussing an AI agent app store and exploring a leather-like "TechWoven" material — but doing so could cost enormously in the short term and alienate loyal users, while failing to cannibalize its own business risks obsolescence.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenAI’s revenue pivot.&lt;/strong&gt; Ahead of its IPO, OpenAI is telling staff to target revenue as its "North Star," shifting from user growth to "time-discounted revenue" as its key metric amid pressure to boost sales momentum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;AI and cryptography.&lt;/strong&gt; A long read on AI making breakthroughs in cryptography: the NSA recently urged migration to post-quantum cryptography, reportedly triggered by non-public advances at OpenAI and Anthropic — though coverage is overblown and currently deployed algorithms have not been "cracked."&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A famous conjecture falls?&lt;/strong&gt; OpenAI released a paper apparently proving the smooth 4-dimensional Poincaré conjecture false, with a Lean formal proof for one of two routes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Android 18 beta.&lt;/strong&gt; The first Android 18 beta kicks off a new biweekly release cycle, extending Android 17’s memory-management work with per-process soft memory limits for background services, plus Photo Picker, system I/O API, lock-free MessageQueue, and desktop-windowing refinements.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The software factory.&lt;/strong&gt; An essay argues building software factories is the last place developers will work as traditional knowledge workers, as intelligent machines replace the rest — laying out a factory structure from billions of tokens of experimentation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Also in the issue.&lt;/strong&gt; Two frontiers of intelligence (cost-to-outcome is where the real work begins); the slop machine as a great editor (using AI as a writing partner); the death and rebirth of MCP (MCP Apps and Skills over MCP); Chrome dropping trust in ECDSA P-256 certificates on March 15; LLM UI smells; Nvidia delaying its quarterly report over material weaknesses in internal controls tied to CEO conduct; local models now good enough on a 24GB GPU; and a security-strategy piece on policy plus operations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTU5NywiZXhwIjoxNzk3MjA0Mzk3LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.K-OlrfnMOI-MfSkcW0QaqqQBKnqzXMGU57PsNQcLB-M"&gt;Apple Needs to Reinvent iOS for AI, Not Replace the iPhone (Bloomberg)&lt;/a&gt; &amp;mdash; Apple reportedly discusses an AI agent app store and a "TechWoven" material.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTYwNSwiZXhwIjoxNzk3MjA0NDA1LCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.NjAXkaNcgJl46A9Xo8zBYt0qQrcFzj4U0WHwmXxRMno"&gt;OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO (Bloomberg)&lt;/a&gt; &amp;mdash; OpenAI shifts its key metric from user growth to "time-discounted revenue."&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"&gt;AI Makes Breakthroughs in Cryptography (Zvi Mowshowitz)&lt;/a&gt; &amp;mdash; NSA’s PQC push reportedly triggered by non-public AI advances; coverage overblown.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/the-first-beta-of-android-18"&gt;The first beta of Android 18&lt;/a&gt; &amp;mdash; Biweekly release cycle, per-process soft memory limits, Photo Picker, desktop windowing.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.michalprzadka.com/blog/factory-worker"&gt;I Am a Factory Worker Now&lt;/a&gt; &amp;mdash; Building software factories is the last place developers will work as knowledge workers.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/"&gt;The Two Frontiers of Intelligence&lt;/a&gt; &amp;mdash; Cost-to-outcome is where the real work begins.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"&gt;The slop machine is a great editor&lt;/a&gt; &amp;mdash; Using AI as a writing partner.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://danicat.dev/posts/the-death-and-rebirth-of-mcp/"&gt;The Death and Rebirth of MCP&lt;/a&gt; &amp;mdash; MCP Apps and Skills over MCP.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"&gt;Chrome will stop trusting popular HTTPS certificates in March&lt;/a&gt; &amp;mdash; Chrome drops trust in ECDSA P-256 certificates on March 15.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"&gt;LLM UI Smells &amp;amp; How to Avoid Them&lt;/a&gt; &amp;mdash; Common LLM interface antipatterns.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&amp;amp;reflink=desktopwebshare_permalink"&gt;Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls (WSJ)&lt;/a&gt; &amp;mdash; Nvidia delays its quarterly report over internal-controls weaknesses tied to CEO conduct.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.potluria.com/blog/local-models-are-good-enough-now"&gt;Local models are good enough now&lt;/a&gt; &amp;mdash; Local models now good enough on a 24GB GPU.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lethain.com/security-strategy/"&gt;Approaching security as risks accelerate&lt;/a&gt; &amp;mdash; Security strategy as policy plus operations.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-07.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker Newsletter #820 — Hacker Newsletter #820</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackernews"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackernews</id>
+<published>2026-12-04T12:00:09Z</published>
+<updated>2026-12-04T12:00:09Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;Issue #820 opens with the week’s biggest news: Warren Buffett has died at 96. The dominant theme is the post-quantum cryptography scramble — the NSA’s advisory urging an immediate transition to PQC leads the featured section, alongside Filippo Valsorda’s analysis of what the advisory actually means, a WireGuard mailing-list discussion of post-quantum WireGuard and “WireGuard v2,” Cloudflare’s announcement it will be fully post-quantum in 2027, and a “Cryptopocalypse” essay. In code, Astral shipped Ty 1.0, a fast Python type checker and language server; Roc reached version 0.1.0 after eight years; Borland’s DOS compilers were rebuilt from their own binaries; and Moab Engineering describes subminute CI. Data/AI items include Amazon’s Ergo open-weights model, the open European Prelude 9B model, and Sebastian Raschka’s analysis of how far behind open-weight models are. Show HN highlights include misa77, a decompressor up to 3x faster than zstd with better ratios; Rex, now available to everyone; and ArchLang, floor plans as code compiled to SVG/DXF/PDF. Also notable: a 1Password security incident update, Nvidia partnering with SpaceX to launch datacenters into space, Jeff Dean’s startup raising $1.2B, Advent of Code 2026, and a paper claiming the matrix multiplication exponent is 9/4.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"&gt;Warren Buffett has died&lt;/a&gt; &amp;mdash; The investing legend dies at age 96.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"&gt;NSA advises immediate transition to post-quantum cryptography&lt;/a&gt; &amp;mdash; The advisory driving this week’s PQC scramble.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://words.filippo.io/nsa-advisory/"&gt;What to Make of the NSA Advisory&lt;/a&gt; &amp;mdash; Filippo Valsorda’s analysis of what it really means.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.cloudflare.com/project-quantum-leap/"&gt;Cloudflare will be fully post-quantum in 2027&lt;/a&gt; &amp;mdash; “Project Quantum Leap” timeline.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://astral.sh/blog/ty-1.0"&gt;Ty 1.0: Fast Python type checker and language server&lt;/a&gt; &amp;mdash; Astral’s new 1.0 release.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main"&gt;misa77 – Up to 3x faster decompression than zstd, with better ratios&lt;/a&gt; &amp;mdash; Show HN compression project.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://1password.com/blog/update-on-nov-2026-security-incident"&gt;1Password Security Incident&lt;/a&gt; &amp;mdash; Update on the November 2026 incident.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"&gt;The matrix multiplication exponent is nine fourths [pdf]&lt;/a&gt; &amp;mdash; OpenAI math preprint claiming ω = 9/4.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://hackernewsletter.com/"&gt;Hacker Newsletter #820&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-04.html#full-hackernews"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+</feed>
