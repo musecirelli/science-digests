@@ -4,8 +4,67 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-10T12:00:00Z</updated>
+<updated>2026-12-11T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Nvidia's chip pivot 💻, Amazon's AI hardware 🤖, low output software factories 👨‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-11.html#issue-tldr-dec-11"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-11.html#issue-tldr-dec-11</id>
+<published>2026-12-11T12:00:08Z</published>
+<updated>2026-12-11T12:00:08Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Nvidia as gatekeeper of AI computing.&lt;/strong&gt; CEO Jensen Huang announced Nvidia will now retain ownership of computers supplied to overseas cloud providers and perform periodic physical inspections to ensure systems are located in the right place, positioning it as a major owner, financier, and operator of AI infrastructure; the new rules will not apply to hyperscalers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Amazon’s Alexa-agent devices from 2027.&lt;/strong&gt; Amazon plans to take its more agent-like Alexa assistant beyond the home with a whole slew of new devices over the coming years, including mobile AI gadgets, as OpenAI, Meta, and Apple also develop agent-based products.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Brain Perception Decoder.&lt;/strong&gt; Meta’s multimodal architecture reconstructs continuous videos, sounds, and language from up to 30 seconds of functional magnetic resonance imaging records; imperfect, it can reconstruct the gist of movie scenes and could possibly identify the extent to which coma patients represent their surroundings.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Against handing over control to AI.&lt;/strong&gt; An Asterisk essay argues humans should not hand off all control to very capable AIs — at minimum, not permanently or irrevocably delegate power over most or all important societal questions — and that human-AI cooperation is the best way forward.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Software factories, low output.&lt;/strong&gt; Agentic systems that automate the entire software engineering loop should not aim to produce billions of lines of code every month; the ideal software factory produces a low number of high-quality PRs, with engineers as maintainers rather than coders.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Visualizing code helps a lot.&lt;/strong&gt; Atlas, a Claude Code plugin, visualizes codebases as boxes users can open in place to see what changed, showing commits in a session and multi-commit sessions as containers and relationships within the overall architecture.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dario Amodei, TIME’s 2026 Person of the Year.&lt;/strong&gt; The 43-year-old Anthropic leader is profiled from dozens of hours of interviews with more than 40 people, described variously as AI’s most responsible leader, the industry’s biggest hypocrite, humanity’s savior, or the world’s most dangerous man.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How do you make a compute future?&lt;/strong&gt; Cash settlement does not work because most data is for single-node machines while multi-node supercomputers are completely different hardware; one option is a spot market or auction house for large multi-node GPU clusters to build an index for settling a future.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"&gt;Huang Is Turning Nvidia Into World's Gatekeeper of AI Computing&lt;/a&gt; &amp;mdash; Retains ownership, physical inspections overseas&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"&gt;Amazon Plans ‘Slew' of Mobile Devices for Alexa Agent Starting in 2027&lt;/a&gt; &amp;mdash; Mobile AI gadgets beyond the home&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://aidemos.atmeta.com/brain-perception-decoder"&gt;Brain Perception Decoder&lt;/a&gt; &amp;mdash; Reconstructs video/sound/language from up to 30s of fMRI&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://asteriskmag.com/issues/16/against-against-against-handover"&gt;Against “Against ‘Against Handover'”&lt;/a&gt; &amp;mdash; Don’t irrevocably delegate power to AIs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/"&gt;Software factories should have a low output volume&lt;/a&gt; &amp;mdash; Low number of high-quality PRs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"&gt;Visualizing code helps a lot&lt;/a&gt; &amp;mdash; Atlas Claude Code plugin&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://sfcompute.com/news/how-do-you-make-a-compute-future"&gt;How do you make a compute future?&lt;/a&gt; &amp;mdash; Spot market for multi-node GPU clusters&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nickalexander.org/attention-really-is-all-you-need.html"&gt;Attention (Really) Is All You Need&lt;/a&gt; &amp;mdash; Focused human attention at an all-time low&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"&gt;Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog&lt;/a&gt; &amp;mdash; Relativity Space backlog exceeds $7 billion&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon"&gt;YouTube Enters Audiobook Market to Take on Spotify, Amazon&lt;/a&gt; &amp;mdash; Dedicated books landing page, free audiobooks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem"&gt;Browser Automation as a Code Optimization Problem&lt;/a&gt; &amp;mdash; Code-based approach, quick ROI&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://grandimam.net/posts/the-strait-of-hormuz-of-software/"&gt;The Strait of Hormuz of Software&lt;/a&gt; &amp;mdash; Human throughput as the limit&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/"&gt;The Leverage Compiler: What The Diamond Age Got Right About the AI Divide&lt;/a&gt; &amp;mdash; Frontier capabilities behind meters&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#full-tldr-dec-11"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker Newsletter — Hacker Newsletter #821</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-11.html#issue-hacker-newsletter-821-dec-11"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-11.html#issue-hacker-newsletter-821-dec-11</id>
+<published>2026-12-11T12:00:09Z</published>
+<updated>2026-12-11T12:00:09Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;The internet needs new locks.&lt;/strong&gt; A Favorites pick from soghoian argues, in its title, “Don't let NSA pick them.”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;State of AI, 2026.&lt;/strong&gt; OpenRouter’s State of AI 2026 report is listed among the issue’s Favorites.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LoRa for an off-grid Alpine hut.&lt;/strong&gt; “No Internet, No Problem” — a Favorites post on using LoRa for an off-grid Alpine hut.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;I gave Claude a $100 drone.&lt;/strong&gt; A Favorites post describes giving Claude a $100 drone and some instructions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Anneal: formal verification for Rust in Lean 4.&lt;/strong&gt; Google’s Anneal project, listed under Code, does formal verification for Rust programs in Lean 4.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nano Banana 3.&lt;/strong&gt; Google’s blog post on Nano Banana 3, under Gemini models, is the Data section’s lead item.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The smooth 4D Poincaré conjecture is false.&lt;/strong&gt; A Learn-section post reports the smooth 4D Poincaré conjecture is apparently false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;DeepSeek reportedly seeks $250B valuation.&lt;/strong&gt; A Startup News item says DeepSeek reportedly seeks a $250 billion valuation in a Shanghai IPO.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://soghoian.net/blog/internet-needs-new-locks/"&gt;The internet needs new locks. Don't let NSA pick them&lt;/a&gt; &amp;mdash; Favorites&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openrouter.ai/state-of-ai/2026"&gt;State of AI, 2026&lt;/a&gt; &amp;mdash; Favorites; OpenRouter&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"&gt;No Internet, No Problem: LoRa for an Off-Grid Alpine Hut&lt;/a&gt; &amp;mdash; Favorites&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://oleksgorpynich.com/blog/claude-drone"&gt;I gave Claude a $100 drone and some instructions&lt;/a&gt; &amp;mdash; Favorites&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/google/anneal"&gt;Anneal – Formal verification for Rust programs in Lean 4&lt;/a&gt; &amp;mdash; Code; Google&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"&gt;Nano Banana 3&lt;/a&gt; &amp;mdash; Data; Google Gemini models&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"&gt;The smooth 4D Poincaré conjecture is false&lt;/a&gt; &amp;mdash; Learn&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://maccus.fr/en/deepseek-ipo-250-billion/"&gt;DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://hackernewsletter.com/"&gt;Hacker Newsletter&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#full-hacker-newsletter-821-dec-11"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Gemini minis 🤖, Meta universal brain model 🧠, figuring stuff out 💡</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-2026-12-10"/>

@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-10T12:00:00Z</updated>
+<updated>2026-12-11T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — Top 5 published Dec 11</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-11.html#rss-bleepingcomputer-top-5-published-dec-11"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-11.html#rss-bleepingcomputer-top-5-published-dec-11</id>
+<published>2026-12-11T12:00:25Z</published>
+<updated>2026-12-11T12:00:25Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"&gt;Hackers reportedly breach US Cyber Command, target Pentagon&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;Unknown attackers reportedly breached US Cyber Command and accessed two internal networks, while DoD separately stopped software development work after an attack on the Pentagon software supply chain.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/f5-warns-of-big-ip-apm-ai-security-zero-days-exploited-in-attacks/"&gt;F5 warns of BIG-IP APM, AI security zero-days exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;F5 warned customers to patch BIG-IP APM, AI Guardrails, and AI Red Team vulnerabilities exploited in zero-day attacks (CVE-2026-145717 and CVE-2026-144435).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"&gt;GitHub says hackers breached 4,300 internal repos in May incident&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;GitHub's completed review found attackers copied approximately 4,300 internal repositories in the May 2026 incident and ran unauthorized Actions workflows in 11 internal repos; no customer repository data was impacted.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"&gt;Unpatched critical orjson Python library flaws allow code execution&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;Multiple critical vulnerabilities in the orjson Python JSON library remain unpatched and could let attackers escalate privileges, access sensitive information, and execute arbitrary code.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"&gt;Czech government shuts down IT systems to contain cyberattack&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;Czechia's Ministry of the Interior took its IT systems offline after a 'very serious and powerful' cyberattack, making the Citizen Portal, PVS, and eDoklady temporarily unavailable.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 12 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-11.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-12-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-11.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-12-morning</id>
+<published>2026-12-11T12:00:26Z</published>
+<updated>2026-12-11T12:00:26Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"&gt;Dario Amodei wants to destroy open LLMs through the TRACE Act?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;2008 points, 969 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&gt;GPT-6.3 Astra&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;1512 points, 826 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"&gt;Is your son an open source AI hacker?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;1123 points, 197 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://openface.co/"&gt;OpenFace – A permanent archive for open-source AI models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;959 points, 184 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"&gt;Stop the STOP CSAM Act&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;785 points, 252 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"&gt;MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;598 points, 359 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/"&gt;Compromising Global Passport, Visa and Immigration Systems&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;498 points, 170 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://cryptography-letter.ai"&gt;A Statement from Cryptography Researchers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;463 points, 138 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/jcenters/status/2131159012800626885"&gt;Claude suspected I was removing DRM from Kindle books I own and shut itself down&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;461 points, 320 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://portablemarkdown.com"&gt;Portable Markdown – A PDF Alternative&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;443 points, 202 comments on Hacker News.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — Top 5 published Dec 10</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-10.html#rss-bleepingcomputer-top-5-published-dec-10"/>
