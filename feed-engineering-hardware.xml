@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-11T12:00:00Z</updated>
+<updated>2026-12-12T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>IEEE Spectrum Tech Alert — Tech Alert: Why Won’t Anthropic Fix Claude?</title>
@@ -83,25 +83,5 @@
 &lt;li&gt;&lt;strong&gt;Vol #493: 8 new products + Holiday Gift Guide sale&lt;/strong&gt; &amp;mdash; Eight new boards and breakouts, plus 15% off the Holiday Gift Guide Dec 9–20 with code LittleTree15.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.adafruit.com/"&gt;Adafruit New nEw NEWS&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-adafruit"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hackaday — Newsletter 0x07 — Hackaday Newsletter 0x07</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackaday"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackaday</id>
-<published>2026-12-04T12:00:10Z</published>
-<updated>2026-12-04T12:00:10Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p&gt;This week’s Hackaday newsletter opens with editor Elliot Williams’ “Don’t Forget the Test Points” — a hard-learned lesson from an hour of awkward debugging that a test harness solved in short order: add accessible probe points to every quick build (ground, analog inputs, data buses, power rails, spare GPIOs, functional-block boundaries) and litter PCBs with test points, since they’re essentially free and save hours later, with zero-ohm resistors doubling as separable sections and bonus test points. The blog picks range widely: Maya Posch asks what happened to the cultivated-meat revolution — the promised cruelty-free factory meat that hasn’t arrived; Zoe Skyforest revisits the Tupolev Tu-144 supersonic cargo plane that broke apart over a French airshow; Tom Nardi tears down the Audiovox MVX-450, a very old cellphone that’s surprisingly hobbyist-friendly inside; and the editors recap the week in Hackaday Podcast episode 397, “Polymaths, Packets, and Pocketwatches.” The “If You Missed It” list adds counterfeit microSD cards in Linux, a $10 microcontroller board emulating 15+ classic systems, a single-laser-diode interferometer, DIY Nixie tubes, the EU-forced revised Switch 2, and the dawn of the jet age.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;Don’t Forget the Test Points &amp;mdash; Elliot Williams: add test points to buses, rails, GPIOs, and block boundaries — they’re nearly free and save hours of debugging.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/01/what-happened-to-the-cultivated-meat-revolution/"&gt;What Happened to the Cultivated Meat Revolution?&lt;/a&gt; &amp;mdash; The promised cruelty-free factory meat hasn’t arrived; where did it go?&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/"&gt;The Underwhelming Supersonic Cargo Service That Died In The 20th Century&lt;/a&gt; &amp;mdash; The Tu-144 was ahead of its time and broke apart over a French airshow.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450/"&gt;Teardown: Audiovox MVX-450&lt;/a&gt; &amp;mdash; A very old cellphone, surprisingly hobbyist-friendly inside.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/04/hackaday-podcast-episode-397-polymaths-packets-and-pocketwatches/"&gt;Hackaday Podcast Episode 397: Polymaths, Packets, and Pocketwatches&lt;/a&gt; &amp;mdash; The week’s Hackaday recap in podcast form.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/"&gt;Examining Counterfeit Micro SD Cards in Linux&lt;/a&gt; &amp;mdash; Spotting fake cards with Linux tooling (from “If You Missed It”; no link in the issue).&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/"&gt;$10 Microcontroller Board Emulates Over 15 Classic Systems&lt;/a&gt; &amp;mdash; Cheap board, broad retro emulation (from “If You Missed It”; no link in the issue).&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/"&gt;Building an Interferometer with a Single Laser Diode&lt;/a&gt; &amp;mdash; DIY interferometry on a budget (from “If You Missed It”; no link in the issue).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://hackaday.com/"&gt;Hackaday — Newsletter 0x07&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-04.html#full-hackaday"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

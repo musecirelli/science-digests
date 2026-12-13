@@ -4,8 +4,42 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-11T12:00:00Z</updated>
+<updated>2026-12-12T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — Top stories published Dec 12</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss-bleepingcomputer-top-stories-published-dec-12"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-12.html#rss-bleepingcomputer-top-stories-published-dec-12</id>
+<published>2026-12-12T12:00:08Z</published>
+<updated>2026-12-12T12:00:08Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;EVE Online data breach exposes players' real-world identities&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;Fenris Creations (formerly CCP Games) said an attacker obtained an internal login-service credential on Dec 5 and collected EVE Online account data — email addresses, usernames, character names, full names, and dates of birth — linking in-game characters to real-world identities; the breach was discovered Dec 9 and the credential revoked.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"&gt;AI-powered cyberattacks can be disrupted by Tetris, Breakout&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;In Tracebit's test, AI agents assessing a vulnerable AWS environment got fixated on game lures modeled after Tetris, Breakout, Space Invaders, Pong, NetHack, and Frogger, sometimes forgetting their attack objectives even when legitimate exploitation paths remained.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 13 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-13-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-12.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-13-morning</id>
+<published>2026-12-12T12:00:09Z</published>
+<updated>2026-12-12T12:00:09Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/"&gt;Search smuggling: AI rigs its research to prove its point&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;733 points, 205 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"&gt;The abc conjecture [pdf]&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;572 points, 529 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://science.caseyhandmer.com/alzheimers/"&gt;I found re-used images in Alzheimer's papers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;559 points, 256 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"&gt;Apple Store subscription trial sign-ups&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;482 points, 283 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50865757"&gt;Ask HN: What are your favorite niche books?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;414 points, 461 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://math.mit.edu/~drew/erh/"&gt;The extended Riemann hypothesis&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;386 points, 216 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/12/5"&gt;MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;357 points, 105 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/McFredward/TableTop-Beamer"&gt;TableTop-Beamer: Atmospheric projection mapping for tabletop board games&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;349 points, 71 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://neilmacintyre.com/posts/trace-act/"&gt;Notes on the TRACE Act&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;349 points, 146 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://pet-the-cat.pages.dev/"&gt;Cat Petting Simulator&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;333 points, 108 comments on Hacker News.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — Top 5 published Dec 11</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-11.html#rss-bleepingcomputer-top-5-published-dec-11"/>
@@ -300,60 +334,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"&gt;OpenSSH adds support for composite ML-DSA 87 / ECDSA p384&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(219 points)&lt;/span&gt;&lt;br&gt;OpenSSH adds support for a composite post-quantum signature scheme combining ML-DSA-87 with ECDSA P-384.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-05.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top 5 of Dec 4</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-04.html#rss-bleepingcomputer-top-5-of-dec-4"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-04.html#rss-bleepingcomputer-top-5-of-dec-4</id>
-<published>2026-12-04T12:00:23Z</published>
-<updated>2026-12-04T12:00:23Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"&gt;G.SKILL website hacked to distribute malware in software downloads&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 4:56 PM ET)&lt;/span&gt;&lt;br&gt;The official G.SKILL website was hacked and its software download links modified to distribute malware that acts as a backdoor on Windows devices.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"&gt;Critical JetBrains TeamCity flaw exploited to hijack build agents&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 2:18 PM ET)&lt;/span&gt;&lt;br&gt;Hackers are exploiting a critical vulnerability (CVE-2026-136858) in JetBrains TeamCity On-Premises to hijack build agents.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"&gt;Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 1:09 PM ET)&lt;/span&gt;&lt;br&gt;Google announced Chrome will stop trusting certificates issued by CAs using ECDSA P-256 keys in March 2027, accelerating its transition to post-quantum-safe cryptography.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"&gt;Vibe hacking: AI lowers the bar for tinkerers and attackers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 10:00 AM ET)&lt;/span&gt;&lt;br&gt;AI-assisted “vibe hacking” is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks, lowering the technical barriers on both sides.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"&gt;Hackers use 820 YouTube videos to spread Roblox-themed malware&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 9:15 AM ET)&lt;/span&gt;&lt;br&gt;A campaign targeting Roblox users promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-04.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News (front page, 100+ points) — Top 10 of Dec 4, by points</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-04.html#rss-hacker-news-front-page-100-points-top-10-of-dec-4-by-points"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-04.html#rss-hacker-news-front-page-100-points-top-10-of-dec-4-by-points</id>
-<published>2026-12-04T12:00:24Z</published>
-<updated>2026-12-04T12:00:24Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://an.dywa.ng/ecc.html"&gt;Did AI rediscover a cryptographic attack NSA had known since 2015?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 11:00 AM ET · 917 points)&lt;/span&gt;&lt;br&gt;An investigation into whether AI rediscovered a cryptographic attack the NSA had known about since 2015, tied to the week’s ECDSA P-256 news.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://echo.ls/dots-cwc/"&gt;My OpenAI Dot made a discovery without me asking&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 7:32 PM ET · 645 points)&lt;/span&gt;&lt;br&gt;An account of an OpenAI Dot device surfacing a discovery on its own, unprompted.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://cleanyour.tv"&gt;CleanYourTV: Remove Ads and Bloat from Android TV and Google TV&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 10:44 AM ET · 539 points)&lt;/span&gt;&lt;br&gt;A tool to strip ads and bloatware from Android TV and Google TV devices.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://blesswrong.com"&gt;Into which trinitarian heresy hath ye fallen?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 12:48 PM ET · 506 points)&lt;/span&gt;&lt;br&gt;A playful quiz that diagnoses which trinitarian heresy your theology falls into.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"&gt;I just heard from a reliable source that ECC P-256 was broken&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 4:25 PM ET · 459 points)&lt;/span&gt;&lt;br&gt;Bruce Schneier on the NSA urging a transition to post-quantum cryptography amid reports that ECC P-256 has been broken.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://spectrum.ieee.org/anthropic-ipo-security"&gt;Claude still falls for old jailbreak exploits&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 1:03 PM ET · 371 points)&lt;/span&gt;&lt;br&gt;IEEE Spectrum reporting that Claude still falls for old jailbreak exploits, in the context of Anthropic’s IPO and security posture.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.timdbg.com/posts/dbgos-actor-model/"&gt;An OS with no threads: The Actor Model&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 4:34 AM ET · 339 points)&lt;/span&gt;&lt;br&gt;An operating system design with no threads, built entirely around the actor model.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"&gt;How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 5:28 PM ET · 282 points)&lt;/span&gt;&lt;br&gt;A practical guide to finding and upgrading SSH and PGP keys to modern elliptic curves.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"&gt;Rare books destroyed in truck crash, upending Oakland man’s future&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 12:56 PM ET · 254 points)&lt;/span&gt;&lt;br&gt;A truck crash destroyed a collection of rare books, upending an Oakland bookseller’s livelihood.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://dmitryfrank.com/articles/ai_for_coding_in_2026"&gt;The spectrum between coding and vibe coding&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 11:33 AM ET · 212 points)&lt;/span&gt;&lt;br&gt;Where the line falls between writing code yourself and vibe coding with AI assistance.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-04.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA cybersecurity advisories — Now an email source — see Security above
-CISA’s email subscription is confirmed — the Dec 4 KEV alert (“CISA Adds Three Known Exploited Vulnerabilities to Catalog”) is in the Security section above, not repeated here.
-NIST CSRC news — No Dec 4 item
-No dedicated CSRC news RSS feed could be found, and the NIST-wide cybersecurity topic feed is empty; CSRC’s news page lists its most recent item as Dec 2 (“CSF 2.0 Semiconductor Manufacturing Profile”). Nothing published Dec 4.
-Import AI (RSS fallback — email subscription still blocked) — Weekly (Mondays) — 3 most recent</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-04.html#rss-cisa-cybersecurity-advisories-now-an-email-source-see-security-above-cisa-s-email-subscription-is-confirmed-the-dec-4-kev-alert-cisa-adds-three-known-exploited-vulnerabilities-to-catalog-is-in-the-security-section-above-not-repeated-here-nist-csrc-news-no-dec-4-item-no-dedicated-csrc-news-rss-feed-could-be-found-and-the-nist-wide-cybersecurity-topic-feed-is-empty-csrc-s-news-page-lists-its-most-recent-item-as-dec-2-csf-2-0-semiconductor-manufacturing-profile-nothing-published-dec-4-import-ai-rss-fallback-email-subscription-still-blocked-weekly-mondays-3-most-recent"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-04.html#rss-cisa-cybersecurity-advisories-now-an-email-source-see-security-above-cisa-s-email-subscription-is-confirmed-the-dec-4-kev-alert-cisa-adds-three-known-exploited-vulnerabilities-to-catalog-is-in-the-security-section-above-not-repeated-here-nist-csrc-news-no-dec-4-item-no-dedicated-csrc-news-rss-feed-could-be-found-and-the-nist-wide-cybersecurity-topic-feed-is-empty-csrc-s-news-page-lists-its-most-recent-item-as-dec-2-csf-2-0-semiconductor-manufacturing-profile-nothing-published-dec-4-import-ai-rss-fallback-email-subscription-still-blocked-weekly-mondays-3-most-recent</id>
-<published>2026-12-04T12:00:25Z</published>
-<updated>2026-12-04T12:00:25Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://importai.substack.com/p/import-ai-483-googles-self-healing"&gt;Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Nov 30, 8:31 AM ET)&lt;/span&gt;&lt;br&gt;Weekly AI research roundup covering Google’s self-healing datacenter work, autonomous electrical engineering, and AI’s role in the scientific method.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks"&gt;Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Nov 23, 9:11 AM ET)&lt;/span&gt;&lt;br&gt;Weekly AI research roundup covering Huawei kernel benchmarks, airborne drone detection, and a national lab’s AI science benchmark.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://importai.substack.com/p/import-ai-481-ai-sub-contractors"&gt;Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Nov 16, 9:01 AM ET)&lt;/span&gt;&lt;br&gt;Weekly AI research roundup covering AI sub-contractors, a wet lab for AI, and subterfuge during model development.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-04.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

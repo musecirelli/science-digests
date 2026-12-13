@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-11T12:00:00Z</updated>
+<updated>2026-12-12T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>TLDR — Nvidia's chip pivot 💻, Amazon's AI hardware 🤖, low output software factories 👨‍💻</title>
@@ -245,25 +245,5 @@
 &lt;li&gt;&lt;a href="https://lethain.com/security-strategy/"&gt;Approaching security as risks accelerate&lt;/a&gt; &amp;mdash; Security strategy as policy plus operations.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-07.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker Newsletter #820 — Hacker Newsletter #820</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackernews"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-04.html#issue-hackernews</id>
-<published>2026-12-04T12:00:09Z</published>
-<updated>2026-12-04T12:00:09Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p&gt;Issue #820 opens with the week’s biggest news: Warren Buffett has died at 96. The dominant theme is the post-quantum cryptography scramble — the NSA’s advisory urging an immediate transition to PQC leads the featured section, alongside Filippo Valsorda’s analysis of what the advisory actually means, a WireGuard mailing-list discussion of post-quantum WireGuard and “WireGuard v2,” Cloudflare’s announcement it will be fully post-quantum in 2027, and a “Cryptopocalypse” essay. In code, Astral shipped Ty 1.0, a fast Python type checker and language server; Roc reached version 0.1.0 after eight years; Borland’s DOS compilers were rebuilt from their own binaries; and Moab Engineering describes subminute CI. Data/AI items include Amazon’s Ergo open-weights model, the open European Prelude 9B model, and Sebastian Raschka’s analysis of how far behind open-weight models are. Show HN highlights include misa77, a decompressor up to 3x faster than zstd with better ratios; Rex, now available to everyone; and ArchLang, floor plans as code compiled to SVG/DXF/PDF. Also notable: a 1Password security incident update, Nvidia partnering with SpaceX to launch datacenters into space, Jeff Dean’s startup raising $1.2B, Advent of Code 2026, and a paper claiming the matrix multiplication exponent is 9/4.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"&gt;Warren Buffett has died&lt;/a&gt; &amp;mdash; The investing legend dies at age 96.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"&gt;NSA advises immediate transition to post-quantum cryptography&lt;/a&gt; &amp;mdash; The advisory driving this week’s PQC scramble.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://words.filippo.io/nsa-advisory/"&gt;What to Make of the NSA Advisory&lt;/a&gt; &amp;mdash; Filippo Valsorda’s analysis of what it really means.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/project-quantum-leap/"&gt;Cloudflare will be fully post-quantum in 2027&lt;/a&gt; &amp;mdash; “Project Quantum Leap” timeline.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://astral.sh/blog/ty-1.0"&gt;Ty 1.0: Fast Python type checker and language server&lt;/a&gt; &amp;mdash; Astral’s new 1.0 release.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main"&gt;misa77 – Up to 3x faster decompression than zstd, with better ratios&lt;/a&gt; &amp;mdash; Show HN compression project.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://1password.com/blog/update-on-nov-2026-security-incident"&gt;1Password Security Incident&lt;/a&gt; &amp;mdash; Update on the November 2026 incident.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"&gt;The matrix multiplication exponent is nine fourths [pdf]&lt;/a&gt; &amp;mdash; OpenAI math preprint claiming ω = 9/4.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://hackernewsletter.com/"&gt;Hacker Newsletter #820&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-04.html#full-hackernews"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
