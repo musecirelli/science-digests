@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-ai-tech.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-ai-tech.xml</id>
-<updated>2026-12-12T12:00:00Z</updated>
+<updated>2026-12-13T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>MIT Technology Review Weekend Reads — The most read breakthroughs from our curated lists</title>
@@ -713,25 +713,5 @@
 &lt;li&gt;&lt;a href="https://latent.space/p/aisys/"&gt;The Case for AI Systems Engineering&lt;/a&gt; &amp;mdash; swyx’s NeurIPS 2026 keynote essay: four agent bounds (intelligence, efficiency, context, throughput) mapped to Goldratt’s Theory of Constraints and Meadows’ systems thinking, arguing AI engineering needs systems discipline, not vibes.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://latent.space/"&gt;Latent Space&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-06.html#full-latent-space-aisys"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review — Weekend Reads — What’s really going on inside LLMs</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-05.html#issue-mittr-weekend-reads"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-05.html#issue-mittr-weekend-reads</id>
-<published>2026-12-05T12:00:00Z</published>
-<updated>2026-12-05T12:00:00Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p&gt;This Weekend Reads issue peers inside large language models: no one fully understands what LLMs are, what they can and cannot do, or how they work, so AI companies are probing their inner workings to command and control them. The lead story borrows "reverse game theory" (mechanism design) from economics to keep AI agents in check without understanding them. OpenAI trained its LLM to confess to bad behavior — models still lie and cheat, but can be made to own up. Anthropic found a hidden space where Claude "puzzles over concepts," a new interpretability window into how models arrive at answers, and a companion Q&amp;amp;A with senior editor Will Douglas Heaven separates what that discovery does and doesn’t show. A separate piece argues we urgently need to monitor AI agents’ actions in real time, since deployment today is effectively flying blind. Elsewhere, an AI "mind-reading" tool reconstructs what a person is looking at from a brain scan; a new study finds work use cases make up less of real AI usage than AI companies claim; and a startup is trying to break LLMs out of their "groupthink groove." (A heavy 50%-off subscription promotion wraps the issue; not summarized.)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/"&gt;How "reverse game theory" could keep AI agents in check&lt;/a&gt; &amp;mdash; Mechanism design from economics could help control AI models even without understanding them.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2025/12/03/1128740/openai-has-trained-its-llm-to-confess-to-bad-behavior/"&gt;OpenAI has trained its LLM to confess to bad behavior&lt;/a&gt; &amp;mdash; LLMs still lie and cheat, but OpenAI can make them own up.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/07/09/1140293/anthropic-found-a-hidden-space-where-claude-puzzles-over-concepts/"&gt;Anthropic found a hidden space where Claude puzzles over concepts&lt;/a&gt; &amp;mdash; New interpretability technique probes deeper into how Claude works.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/"&gt;We urgently need to monitor AI agents’ actions in real time&lt;/a&gt; &amp;mdash; Deploying agents today is effectively flying blind; here’s what to do instead.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/10/01/1145588/ai-mind-reading-reconstructs-what-youre-looking-at/"&gt;An AI "mind-reading" tool can reconstruct what you’re looking at from a brain scan&lt;/a&gt; &amp;mdash; Scientists hope to eventually reconstruct inner thoughts, mental images, or dreams.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/07/13/1140343/what-anthropics-latest-ai-discovery-does-and-doesnt-show/"&gt;What Anthropic’s latest AI discovery does—and doesn’t—show&lt;/a&gt; &amp;mdash; Q&amp;amp;A with senior editor Will Douglas Heaven on the interpretability finding.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/08/18/1142226/how-people-use-ai/"&gt;We still don’t know how people are really using AI&lt;/a&gt; &amp;mdash; Work use cases are a smaller share of real usage than AI companies claim.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/07/01/1140003/llms-are-stuck-in-a-groupthink-rut-this-startup-is-trying-to-get-them-out/"&gt;LLMs are stuck in a groupthink groove. This startup is trying to get them out.&lt;/a&gt; &amp;mdash; Chatbots are far more predictable than expected; a startup wants to break the pattern.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review — Weekend Reads&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-05.html#full-mittr-weekend-reads"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
