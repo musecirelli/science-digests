@@ -4,8 +4,41 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-13T12:00:00Z</updated>
+<updated>2026-12-14T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-14.html#issue-tldr-dec-14"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-14.html#issue-tldr-dec-14</id>
+<published>2026-12-14T12:00:08Z</published>
+<updated>2026-12-14T12:00:08Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;b&gt;OpenAI releases GPT-6.3 Astra.&lt;/b&gt; Priced the same as its predecessor, with tripled usage limits on Plus/Pro/Business vs GPT-6.2, a 25% faster API, and a ‘persistent mode’ in the responses API and Codex — amid a year-end revenue push after trailing an internal target on mixed GPT-6.2 reviews.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Apple’s biggest product frenzy ever for the iPhone’s 20th birthday.&lt;/b&gt; For 2027 Apple plans major upgrades to nearly every device, the most new iPhones in a single year, with Siri AI as the unifying theme.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Amazon’s Fauna and ‘robots for everyone.’&lt;/b&gt; Its Sprout humanoids — 3.5 feet, 50 pounds, able to fetch a specified drink — are developer/lab-only with an SDK; Fauna sold Sprout for $50,000 before Amazon acquired it in March.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;The superhuman era in quantum computing theory.&lt;/b&gt; Scott Aaronson argues the ‘Mathocalypse’ has already cracked several longstanding open problems, with a tsunami of discoveries coming that could render much human activity potentially irrelevant.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;A language for nobody.&lt;/b&gt; Developers are already using AI to build languages optimized for AI agents rather than designing them for humans — but human languages carry responsibility and community, and the new agent languages are unproven and probably not worth adopting yet.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;AI cyberattacks will be good for software engineers.&lt;/b&gt; Like stonemasons after gunpowder artillery forced fortifications to be rebuilt, engineers in the 2030s will be in demand as companies need standing armies for disaster recovery.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Harvard Math 55 and AI.&lt;/b&gt; The ‘world’s hardest math class’ hit record enrollment; its students, the first to take it as math is rewritten around them, are pondering the future of math itself.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;The most interesting question in the world right now.&lt;/b&gt; AI isn’t doing all knowledge work either for lack of diffusion or because models aren’t ready; diffusion companies will win by extracting knowledge-work data — until it runs out and synthetic tasks are the only training path.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Quick links.&lt;/b&gt; Dozens of re-used images in Alzheimer’s papers; how long AI Rust rewrites take (Bun 11 days, GitHub’s Copilot runtime 101); Portable Markdown; memory-safe Safe C/C++ subsets; AI’s unused gigawatts (utilities lined up power data centers barely use); and what hasn’t changed in startups despite LLMs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking"&gt;Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday&lt;/a&gt; &amp;mdash; 2027 roadmap, Siri AI theme&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"&gt;Amazon's Fauna wants to build ‘robots for everyone.' Its humanoids still have a way to go&lt;/a&gt; &amp;mdash; Sprout humanoid, developer-only&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://scottaaronson.blog/?p=10487"&gt;The Superhuman Era in Quantum Computing Theory&lt;/a&gt; &amp;mdash; Mathocalypse and open problems&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"&gt;A Language For Nobody&lt;/a&gt; &amp;mdash; Languages built by/for agents&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/"&gt;AI cyberattacks will be good for software engineers&lt;/a&gt; &amp;mdash; 2030s disaster-recovery demand&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"&gt;The World's Hardest Math Class Has a Brutal New Problem—and AI Can't Solve It&lt;/a&gt; &amp;mdash; Harvard Math 55 record enrollment&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://michaelrbock.com/most/"&gt;The most interesting question in the world right now&lt;/a&gt; &amp;mdash; Diffusion vs model readiness&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://science.caseyhandmer.com/alzheimers/"&gt;I found dozens of re-used images in Alzheimer's papers&lt;/a&gt; &amp;mdash; Quick link&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://genaipod.substack.com/p/migration-factory"&gt;How long does a Rust rewrite take with AI?&lt;/a&gt; &amp;mdash; Bun 11 days; GitHub 101 days&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://portablemarkdown.com/"&gt;Portable Markdown&lt;/a&gt; &amp;mdash; Text/styles/fonts/images format&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://safe-c-project.github.io/"&gt;Memory safe C and C++&lt;/a&gt; &amp;mdash; Verifiably safe subsets&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI's Unused Gigawatts&lt;/strong&gt; &amp;mdash; No link in source issue; unresolved&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lethain.com/everything-that-hasnt-changed/"&gt;Everything that hasn't changed&lt;/a&gt; &amp;mdash; Startup mechanisms intact despite LLMs&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#full-tldr-dec-14"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Nvidia's chip pivot 💻, Amazon's AI hardware 🤖, low output software factories 👨‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-11.html#issue-tldr-dec-11"/>

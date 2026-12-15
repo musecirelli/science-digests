@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-13T12:00:00Z</updated>
+<updated>2026-12-14T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — Top stories published Dec 14</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss-bleepingcomputer-top-stories-published-dec-14"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-14.html#rss-bleepingcomputer-top-stories-published-dec-14</id>
+<published>2026-12-14T12:00:22Z</published>
+<updated>2026-12-14T12:00:22Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"&gt;Akira ransomware disrupted in global takedown of 300 servers, domains&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Operation Dystopia, a 13-country Europol/Eurojust-coordinated action on Dec 9, seized or disrupted over 300 servers and domains, imaged over 750 servers, seized over €3 million, and arrested a suspected bulletproof-hosting provider in Romania; the gang and its leak site remain online.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"&gt;Official Windows Mailbird installer compromised to push malware&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Some official Windows x64 installers and in-app updates for Mailbird Next 4.38.2 were tampered with to include broad-access malware; version 4.39.1 detects and removes it, and the vendor has not said how long the bad packages were available or how many users were affected.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"&gt;Hackers poison Popup Maker plugin feed to backdoor WordPress websites&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Attackers abused Popup Maker's official notification feed (Core 1.17.1–1.24.0) to run malicious JavaScript in admins' browsers and install a rogue plugin with hidden admin accounts; about 300,000 sites remained on exposed versions, and updating to 1.25.0 does not remove backdoors.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"&gt;Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;The SoftSeal flaw let attackers relay an estimated 10 million phishing emails impersonating 101 brands that passed SPF, DMARC, and ARC checks via a forged header and Exchange Enhanced Filtering; Microsoft shipped a service-side fix Dec 6 and advisory ADV260002.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"&gt;Deloitte discloses data breach affecting employee payroll info&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Deloitte is notifying US employees that attackers accessed payroll records in September, exposing names, Social Security numbers, dates of birth, financial account and routing numbers, corporate card numbers, and compensation; how many were affected was not shared.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 15 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-15-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-14.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-15-morning</id>
+<published>2026-12-14T12:00:23Z</published>
+<updated>2026-12-14T12:00:23Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://api-docs.deepseek.com/zh-cn/updates/"&gt;DeepSeek-v4.1-Flash-1214&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;2210 points, 932 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://tadhglewis.dev/github-sponsors-not-paid/"&gt;GitHub Sponsors is still not paying thousands of dollars to open source devs&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;1721 points, 269 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/meet-skydive/"&gt;Skydive&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;1471 points, 1247 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://arm.jonpalmisc.com/?date=20261214"&gt;Permission received from Arm to keep running this site&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;837 points, 96 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"&gt;GPT-6.3 Astra is a beast at video creation and 3D modeling&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;681 points, 306 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://status.hashicorp.com"&gt;HashiCorp HCP Terraform is still down after the weekend&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;654 points, 402 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50890747"&gt;Ask HN: How do you deal with AI anxiety?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;633 points, 715 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://gemini.google/overview/agent/"&gt;Gemini Agent&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;557 points, 268 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/google-antigravity/antigravity-cli/issues/1641"&gt;Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;531 points, 220 comments on Hacker News.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://osaidefense.org/campaigns/stop-the-trace-act/"&gt;Tell Congress: No ID Checks for Open Models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;497 points, 106 comments on Hacker News.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — Top stories published Dec 13</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-13.html#rss-bleepingcomputer-top-stories-published-dec-13"/>
@@ -269,67 +306,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"&gt;Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 7, 14:02 GMT)&lt;/span&gt;&lt;br&gt;BosonAI’s Higgs-Multilingual voice-cloning benchmark (110 languages); "Horizon," an Opus 5.5 agent that autonomously built 38 open models in seven weeks, downloaded 250,000+ times; Google’s CellGemma, a small LLM trained on 564M+ single-cell profiles that predicts cellular responses to drugs and genetic perturbations and runs on a single workstation GPU; plus a short fiction piece, "Love letters chiselled into the godmind."&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-07.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top 5 published Dec 6</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss-bleepingcomputer-top-5-published-dec-6"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-06.html#rss-bleepingcomputer-top-5-published-dec-6</id>
-<published>2026-12-06T12:00:01Z</published>
-<updated>2026-12-06T12:00:01Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"&gt;ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 6, 4:27 PM ET)&lt;/span&gt;&lt;br&gt;An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to “hack back” and compromise the attacker’s environment.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"&gt;Liberty Mutual investigates data breach after hackers email customers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 6, 4:01 PM ET)&lt;/span&gt;&lt;br&gt;Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"&gt;Principal Financial Group hit by cyberattack, takes systems offline&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 6, 1:36 PM ET)&lt;/span&gt;&lt;br&gt;Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"&gt;FBI urges automated defenses against AI-powered cyberattacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 6, 12:23 PM ET)&lt;/span&gt;&lt;br&gt;The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"&gt;Monash IVF data breach exposes fertility, patient data&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 6, 10:13 AM ET)&lt;/span&gt;&lt;br&gt;Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (as of Dec 7 ~07:02 ET; snapshot, not strictly Dec 6)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss-hacker-news-front-page-100-points-top-10-as-of-dec-7-07-02-et-snapshot-not-strictly-dec-6"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-06.html#rss-hacker-news-front-page-100-points-top-10-as-of-dec-7-07-02-et-snapshot-not-strictly-dec-6</id>
-<published>2026-12-06T12:00:02Z</published>
-<updated>2026-12-06T12:00:02Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://hy.tencent.ai/research/hymath?langVersion=en"&gt;Making open-source models reliable research assistants for mathematicians&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(934 points)&lt;/span&gt;&lt;br&gt;Tencent’s HyMath aims to make open-source models reliable research assistants for mathematicians.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.dogatekin.com/blog/zurich-cryptogram/"&gt;Cracking the cryptogram in a Zürich law firm’s window&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(558 points)&lt;/span&gt;&lt;br&gt;Solving a cryptogram displayed in a Zürich law firm’s window.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://chetaslua.github.io/pelican-ride/"&gt;Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &amp;lt;pre&amp;gt;&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(544 points)&lt;/span&gt;&lt;br&gt;A 3D ASCII pelican riding a bicycle, rendered entirely inside a single &amp;lt;pre&amp;gt; element.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"&gt;I randomly started caring about coconut water&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(473 points)&lt;/span&gt;&lt;br&gt;A personal essay on randomly starting to care about coconut water.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/game00dev/status/2129709935953076495"&gt;Claude now burns your own tokens preparing bug reports for Anthropic&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(468 points)&lt;/span&gt;&lt;br&gt;A report that Claude spends the user’s own tokens preparing bug reports for Anthropic.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.math.ias.edu/~bhatt/resolutions/index.html"&gt;Anonymous Lean proof of resolution of singularities&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(424 points)&lt;/span&gt;&lt;br&gt;An anonymous Lean formalization of the resolution of singularities.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"&gt;NSA weighing restrictions on AI-powered cryptography work&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(357 points)&lt;/span&gt;&lt;br&gt;Reuters: the NSA is weighing restrictions on AI-powered cryptography work.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"&gt;Intel confirms hyper-threading flaw across multiple CPU generations&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(348 points)&lt;/span&gt;&lt;br&gt;Intel confirms a hyper-threading flaw affecting multiple CPU generations, with no fix planned.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://predictabledesigns.com/hardware-design-rules-never-break/"&gt;Hardware design rules you should never break&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(322 points)&lt;/span&gt;&lt;br&gt;A list of hardware design rules that should never be broken.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://ecdlp.live/"&gt;How fast can you break an elliptic curve?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(281 points)&lt;/span&gt;&lt;br&gt;An interactive look at how fast an elliptic curve can be broken.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Schneier on Security — RSS fallback (Crypto-Gram still unsubscribed); no Dec 6 post — two most recent, Dec 4, dated honestly</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss-schneier-on-security-rss-fallback-crypto-gram-still-unsubscribed-no-dec-6-post-two-most-recent-dec-4-dated-honestly"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-06.html#rss-schneier-on-security-rss-fallback-crypto-gram-still-unsubscribed-no-dec-6-post-two-most-recent-dec-4-dated-honestly</id>
-<published>2026-12-06T12:00:03Z</published>
-<updated>2026-12-06T12:00:03Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html"&gt;Detecting Police Cars Using Wi-Fi and Bluetooth&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 7:02 AM ET)&lt;/span&gt;&lt;br&gt;SØPHIA is an Android app that detects undercover police cars by the Wi-Fi and Bluetooth signals they emit.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html"&gt;Friday Squid Blogging: Giant Squid in Newfoundland&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 4, 5:03 PM ET)&lt;/span&gt;&lt;br&gt;The weekly squid post — giant squid in Newfoundland, plus an open thread for security stories not otherwise covered.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>tl;dr sec — RSS fallback (still unsubscribed); no Dec 6 issue — most recent, Dec 3, dated honestly</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss-tl-dr-sec-rss-fallback-still-unsubscribed-no-dec-6-issue-most-recent-dec-3-dated-honestly"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-06.html#rss-tl-dr-sec-rss-fallback-still-unsubscribed-no-dec-6-issue-most-recent-dec-3-dated-honestly</id>
-<published>2026-12-06T12:00:04Z</published>
-<updated>2026-12-06T12:00:04Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://tldrsec.com/p/tldr-sec-356"&gt;[tl;dr sec] #356 - Honeypots that hack Artex back, Perplexity vs an AI attacker, Testing MCP Servers with Burp Suite&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 3, 10:30 AM ET)&lt;/span&gt;&lt;br&gt;OSS honeypots that exploit offensive AI agents, how Perplexity defended against an autonomous AI attacker, and a review of Burp Suite + MCP server testing options.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-06.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
