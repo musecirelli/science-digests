@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-14T12:00:00Z</updated>
+<updated>2026-12-15T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — Top stories published Dec 15</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss-bleepingcomputer-top-stories-published-dec-15"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-15.html#rss-bleepingcomputer-top-stories-published-dec-15</id>
+<published>2026-12-15T12:00:27Z</published>
+<updated>2026-12-15T12:00:27Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500000-credit-cards-exposed/"&gt;Hackers breach Redsys payment gateway, 500,000 credit cards exposed&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Spain's Redsys disclosed a late-November breach of part of its e-commerce payment gateway that may have exposed card numbers, expiry dates and CVVs for about 500,000 cards entered manually at online checkout. The intrusion was detected and neutralized Nov 30, disclosure was delayed until Dec 14, and Redsys says no linked fraud has been found.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;Trend Micro discloses data breach after NemesIIS attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Attackers exploiting the NemesIIS IIS/ASP.NET flaw (CVE-2026-142748, CVSS 9.8) stole partner-portal names, company names, emails, usernames and login passwords from one Trend Micro IIS server. Trend Micro found over 50,000 group assets potentially exposed, reset affected passwords, and has not said how many customers were affected or whether passwords were hashed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2800-microsoft-365-accounts-in-automated-attacks/"&gt;Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Huntress tied the Hostile Harbor adversary-in-the-middle phishing kit to more than 2,890 successful Microsoft 365 sign-ins across 286 identities at 265 organizations. After relaying credentials and MFA, the kit registers an attacker-controlled authenticator named NO_DEVICE — in as little as 18 seconds — so access can survive password resets.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"&gt;AI-powered attack hijacked DEUTZ SerDia updates to push infostealer&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Attackers breached the hosting service behind DEUTZ's SerDia engine-diagnostic updater and pushed a credential stealer to more than 1,000 Windows devices across hundreds of organizations in early December. Microsoft assesses, with lower confidence on the specific framework, that an agentic offensive framework possibly derived from ARTEX iterated the collection script seven times in under two hours.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"&gt;Barnes &amp;amp; Noble discloses data breach exposing customer info&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Barnes &amp;amp; Noble warned customers that a breach at Yotpo, the reviews provider for bn.com and papersource.com, exposed names, email addresses, order details and in some cases phone numbers, but not payment data. The company warned of order-referencing phishing, took its Barnes &amp;amp; Noble Press site offline, and has not said how many customers are affected.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 16 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-16-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-15.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-16-morning</id>
+<published>2026-12-15T12:00:28Z</published>
+<updated>2026-12-15T12:00:28Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/lostfnm/hotd0g"&gt;Researcher releases iOS zero-day after no response from Apple&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 2267 pts)&lt;/span&gt;&lt;br&gt;A researcher publicly released an iOS zero-day exploit (hotd0g on GitHub) after, per the title, getting no response from Apple; it was the day's top HN story by a wide margin with 1,127 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.comma.ai/openpilot1.0/"&gt;OpenPilot 1.0&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 922 pts)&lt;/span&gt;&lt;br&gt;comma.ai announced openpilot 1.0, the 1.0 release of its open-source driver-assistance system.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://openintelligence.foundation/protect-open-models/"&gt;We call upon Congress to protect open source and open-weight A.I.&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 870 pts)&lt;/span&gt;&lt;br&gt;An open letter from the Open Intelligence Foundation urging Congress to protect open-source and open-weight AI.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 754 pts)&lt;/span&gt;&lt;br&gt;RTINGS found TV firmware that mentions RTINGS by name, apparently to behave differently during their testing — a benchmark-cheating detection story told in video form.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50906074"&gt;Ask HN: How do I stop getting dumber&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 620 pts)&lt;/span&gt;&lt;br&gt;A popular Ask HN thread (448 comments) on feeling cognitively duller and what to do about it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://jonathannen.com/principles-of-loop-engineering/"&gt;Principles of Loop Engineering&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 564 pts)&lt;/span&gt;&lt;br&gt;An essay laying out principles for loop engineering — structuring work around iterative feedback loops.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"&gt;Gemini Decision 2&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 457 pts)&lt;/span&gt;&lt;br&gt;Google's blog post introducing Gemini Decision 2 drew 457 points and 138 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://go.dev/blog/llm-era"&gt;Go Contributions in the LLM Era&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 452 pts)&lt;/span&gt;&lt;br&gt;The Go project blog on how LLM-era contributions are affecting Go development and review.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"&gt;I figured out how to handle cell phones in my classroom&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 394 pts)&lt;/span&gt;&lt;br&gt;A teacher's account of a working approach to student cell phones in the classroom, submitted late Dec 15 ET.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.health100.com/phr_privacy_policy"&gt;Privacy and Security Notice: Health100 Personal Health Records Privacy Policy&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 375 pts)&lt;/span&gt;&lt;br&gt;Health100's personal health records privacy policy page drew unusual HN attention (375 points, 107 comments).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — Top stories published Dec 14</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss-bleepingcomputer-top-stories-published-dec-14"/>
@@ -257,54 +294,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"&gt;Life has seven secrets but I can only remember one at a time&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(278 points)&lt;/span&gt;&lt;br&gt;An essay on memory and the limits of what we can hold in mind.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top 5 published Dec 7</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-07.html#rss-bleepingcomputer-top-5-published-dec-7"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-07.html#rss-bleepingcomputer-top-5-published-dec-7</id>
-<published>2026-12-07T12:00:20Z</published>
-<updated>2026-12-07T12:00:20Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"&gt;Microsoft warns of Exchange Server zero-day exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 7, 08:30 GMT)&lt;/span&gt;&lt;br&gt;Microsoft shared mitigations for a critical-severity Exchange Server zero-day exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"&gt;HashiCorp GitHub breach exposes keys used to publish software&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 7, 18:25 GMT)&lt;/span&gt;&lt;br&gt;Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"&gt;CISA warns of Microsoft Azure vulnerability exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 7, 09:34 GMT)&lt;/span&gt;&lt;br&gt;CISA ordered government agencies to mitigate a Microsoft Azure API Management flaw (CVE-2026-139934) that has been exploited to steal API credentials.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"&gt;TeamViewer urges customers to patch max severity RCE chain&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 7, 12:21 GMT)&lt;/span&gt;&lt;br&gt;TeamViewer warned customers to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"&gt;DoorDash hack allegedly exposed 274 million email addresses&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 7, 14:51 GMT)&lt;/span&gt;&lt;br&gt;Breach notification service Have I Been Pwned received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-07.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 8 morning; one Dec-8 item replaced with a Dec-7 substitute)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-07.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-8-morning-one-dec-8-item-replaced-with-a-dec-7-substitute"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-07.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-8-morning-one-dec-8-item-replaced-with-a-dec-7-substitute</id>
-<published>2026-12-07T12:00:21Z</published>
-<updated>2026-12-07T12:00:21Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50798828"&gt;Thank You HN: Six Years of Mathematics&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(1,094 points)&lt;/span&gt;&lt;br&gt;A poster thanks HN: a comment six years ago inspired them to sign up for a mathematics module at the Open University, and they report back on six years of studying maths.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50797973"&gt;Ask HN: Is learning a waste of time?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(769 points)&lt;/span&gt;&lt;br&gt;After ~3,100 hours over 3 years building a time tracker they always wished existed, the poster asks whether the learning was worth it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/07/3"&gt;Unprivileged users can hijack TCP ports on Linux kernels since 4.11&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(650 points)&lt;/span&gt;&lt;br&gt;A shortcut in the Linux TCP bind code lets any unprivileged user take over a port another program is listening on and steal its connections; the flaw dates back to kernel 4.11.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://matduggan.com/so-all-software-is-free-as-in-money-now/"&gt;So all software is free as in money now?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(603 points)&lt;/span&gt;&lt;br&gt;An essay on the economics of software now that AI coding tools have collapsed the cost of producing it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/"&gt;They are vibecoding in the field&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(586 points)&lt;/span&gt;&lt;br&gt;A field report from Reef Futures, where reef conservationists are using AI coding tools ("vibecoding") to help ocean scientists see the ocean better.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"&gt;No Internet, No Problem: LoRa for an Off-Grid Alpine Hut&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(568 points)&lt;/span&gt;&lt;br&gt;Building an off-grid LoRa link between an alpine hut and the author’s parents’ house using an ESP32 and EBYTE E32 module.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"&gt;Critical Vulnerability Chain in TeamViewer Clients&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(557 points)&lt;/span&gt;&lt;br&gt;A vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network; fixed versions are available for all supported platforms and users are urged to update immediately. No indication it has been exploited.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://defyallchallenges.com/"&gt;Show HN: I found a dead Microsoft URL on a $3 shirt and registered it&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(382 points)&lt;/span&gt;&lt;br&gt;Dec-7 substitute for a Dec-8 item dropped from the snapshot.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap"&gt;Small acts of kindness matter more than you think (2023)&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(388 points)&lt;/span&gt;&lt;br&gt;Text a friend, write a thank-you note, compliment a stranger — people appreciate these gestures more than we expect.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50796504"&gt;Ask HN: Is AI "Skill" Irrelevant?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(386 points)&lt;/span&gt;&lt;br&gt;After work sharing sessions on AI workflows, the poster asks whether individual AI "skill" still matters as the tools improve.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-07.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Import AI — Issue 484, Dec 7 — new since #483 (Nov 30)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-07.html#rss-import-ai-issue-484-dec-7-new-since-483-nov-30"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-07.html#rss-import-ai-issue-484-dec-7-new-since-483-nov-30</id>
-<published>2026-12-07T12:00:22Z</published>
-<updated>2026-12-07T12:00:22Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"&gt;Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 7, 14:02 GMT)&lt;/span&gt;&lt;br&gt;BosonAI’s Higgs-Multilingual voice-cloning benchmark (110 languages); "Horizon," an Opus 5.5 agent that autonomously built 38 open models in seven weeks, downloaded 250,000+ times; Google’s CellGemma, a small LLM trained on 564M+ single-cell profiles that predicts cellular responses to drugs and genetic perturbations and runs on a single workstation GPU; plus a short fiction piece, "Love letters chiselled into the godmind."&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-07.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

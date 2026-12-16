@@ -4,8 +4,46 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-14T12:00:00Z</updated>
+<updated>2026-12-15T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-tldr-dec-15"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-tldr-dec-15</id>
+<published>2026-12-15T12:00:09Z</published>
+<updated>2026-12-15T12:00:09Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;OpenAI&amp;#x27;s Skydive.&lt;/strong&gt; A new ChatGPT desktop feature lets users control their computers by speaking to OpenAI&amp;#x27;s models, reportedly 17 times faster than its existing Voice offering. It is available to Pro users and uses a lot of tokens.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Google&amp;#x27;s redesigned Gemini agent.&lt;/strong&gt; Google redesigned its Gemini chatbot as a personal agent, free in the existing Gemini app with usage limits. It can access Google services and be reached by email and text message, following personal agents from Meta, Instinct, and OpenAI.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Astronaut transportation shortage.&lt;/strong&gt; NASA awarded three private missions to fly up to four people to the ISS, but Axiom and Voyager have yet to sign transportation agreements with SpaceX while Vast has a booking. NASA says securing a US transporter is the private provider&amp;#x27;s responsibility.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Chromatography for rare earths.&lt;/strong&gt; Ion-exchange chromatography is drawing renewed interest for separating rare earths in weeks or days rather than the months fractional crystallization requires. New innovations claim orders-of-magnitude efficiency gains and could help the US challenge China&amp;#x27;s dominance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Technical review at Oxide.&lt;/strong&gt; Oxide&amp;#x27;s guide explains what it tries to achieve with review across the many artifacts it creates, not just shipping code. It stresses checking ideas with one another and the primacy of artifacts in delivering a world-beating product.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;GPUI Kit 1.0.0.&lt;/strong&gt; GPUI Kit&amp;#x27;s first stable release features a stable Kit API and is ready for production use. The release notes cover breaking changes and new APIs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dealing with AI anxiety.&lt;/strong&gt; An Ask HN thread discusses coping as models improve and jobs feel threatened, even for those who think most AI hype is manufactured. Commenters weigh how to deal with safe jobs becoming overcrowded before automation reaches them.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;AI computers.&lt;/strong&gt; Stratechery argues AI is a revolutionary paradigm because it is pulling new hardware into existence, enabling glasses, goggles, and other devices rather than depending on the phone. The model is one AI with tons of devices.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Intelligence disrupts its own industry.&lt;/strong&gt; A Google Doc argues the best defense against commoditization of intelligence would be preventing diffusion of open-source models.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tokens as commodities.&lt;/strong&gt; Kevin Kelly notes tokens vary too much for a commodity trading market yet, but a market is emerging in compute time on AI chips.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Apple delays Watch AI listening features.&lt;/strong&gt; Apple delayed Siri Recap, which would summarize conversations through the day, and Live Rewind, which could recap up to 15 seconds of conversation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Postmortems as eval sets.&lt;/strong&gt; Turning a postmortem or operational failure into a private eval transforms everyday operational friction into a continuously compounding test suite.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Building a company in the AI era.&lt;/strong&gt; Tom Tunguz argues software is sold on trust, earned through evidence rather than capability.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Principles of loop engineering.&lt;/strong&gt; Effective loops let AI work autonomously, evaluate results, and provide corrections repeatedly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241"&gt;Google Unveils Redesigned Personal Agent for Gemini&lt;/a&gt; &amp;mdash; Big Tech &amp;amp; Startups&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"&gt;The looming shortage of astronaut transportation is no longer theoretical&lt;/a&gt; &amp;mdash; Science &amp;amp; Futuristic Technology&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths"&gt;Chromatography for Rare Earths&lt;/a&gt; &amp;mdash; Science &amp;amp; Futuristic Technology&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://rfd.shared.oxide.computer/rfd/0801"&gt;Technical Review at Oxide&lt;/a&gt; &amp;mdash; Programming, Design &amp;amp; Data Science&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"&gt;GPUI Kit 1.0.0&lt;/a&gt; &amp;mdash; Programming, Design &amp;amp; Data Science&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50890747"&gt;Ask HN: How do you deal with AI anxiety?&lt;/a&gt; &amp;mdash; Miscellaneous&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://stratechery.com/2026/ai-computers/"&gt;AI Computers&lt;/a&gt; &amp;mdash; Miscellaneous&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://docs.google.com/document/d/1K9_Ng7fDzeHeIVLpCgAPODJBbWodgcXoJk3TdWjTo8E/edit?tab=t.0"&gt;Intelligence Disrupts Every Industry, Especially Its Own&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kevinkelly.substack.com/p/tokens-as-commodities"&gt;Tokens as Commodities&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2"&gt;Apple Delays Two AI Features for Watches Designed to Listen In on Conversations&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/"&gt;Your Postmortems Are Your Best Eval Set&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai"&gt;Why Is It So Hard to Build a Company in the Era of AI?&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://jonathannen.com/principles-of-loop-engineering/"&gt;Principles of Loop Engineering&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-tldr-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-14.html#issue-tldr-dec-14"/>
@@ -247,36 +285,5 @@
 &lt;li&gt;&lt;strong&gt;Local AI Is Going to Be the Daily Driver&lt;/strong&gt; &amp;mdash; Your daily driver doesn’t need to be a frontier model.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Apple agent app store 📱, AI cryptography 🔒, Android 18 👨‍💻</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-07.html#issue-tldr"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-07.html#issue-tldr</id>
-<published>2026-12-07T12:00:08Z</published>
-<updated>2026-12-07T12:00:08Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Apple’s AI reckoning.&lt;/strong&gt; Apple needs to reinvent iOS for AI — reportedly discussing an AI agent app store and exploring a leather-like "TechWoven" material — but doing so could cost enormously in the short term and alienate loyal users, while failing to cannibalize its own business risks obsolescence.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;OpenAI’s revenue pivot.&lt;/strong&gt; Ahead of its IPO, OpenAI is telling staff to target revenue as its "North Star," shifting from user growth to "time-discounted revenue" as its key metric amid pressure to boost sales momentum.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AI and cryptography.&lt;/strong&gt; A long read on AI making breakthroughs in cryptography: the NSA recently urged migration to post-quantum cryptography, reportedly triggered by non-public advances at OpenAI and Anthropic — though coverage is overblown and currently deployed algorithms have not been "cracked."&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;A famous conjecture falls?&lt;/strong&gt; OpenAI released a paper apparently proving the smooth 4-dimensional Poincaré conjecture false, with a Lean formal proof for one of two routes.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Android 18 beta.&lt;/strong&gt; The first Android 18 beta kicks off a new biweekly release cycle, extending Android 17’s memory-management work with per-process soft memory limits for background services, plus Photo Picker, system I/O API, lock-free MessageQueue, and desktop-windowing refinements.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The software factory.&lt;/strong&gt; An essay argues building software factories is the last place developers will work as traditional knowledge workers, as intelligent machines replace the rest — laying out a factory structure from billions of tokens of experimentation.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Also in the issue.&lt;/strong&gt; Two frontiers of intelligence (cost-to-outcome is where the real work begins); the slop machine as a great editor (using AI as a writing partner); the death and rebirth of MCP (MCP Apps and Skills over MCP); Chrome dropping trust in ECDSA P-256 certificates on March 15; LLM UI smells; Nvidia delaying its quarterly report over material weaknesses in internal controls tied to CEO conduct; local models now good enough on a 24GB GPU; and a security-strategy piece on policy plus operations.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTU5NywiZXhwIjoxNzk3MjA0Mzk3LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.K-OlrfnMOI-MfSkcW0QaqqQBKnqzXMGU57PsNQcLB-M"&gt;Apple Needs to Reinvent iOS for AI, Not Replace the iPhone (Bloomberg)&lt;/a&gt; &amp;mdash; Apple reportedly discusses an AI agent app store and a "TechWoven" material.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTYwNSwiZXhwIjoxNzk3MjA0NDA1LCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.NjAXkaNcgJl46A9Xo8zBYt0qQrcFzj4U0WHwmXxRMno"&gt;OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO (Bloomberg)&lt;/a&gt; &amp;mdash; OpenAI shifts its key metric from user growth to "time-discounted revenue."&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"&gt;AI Makes Breakthroughs in Cryptography (Zvi Mowshowitz)&lt;/a&gt; &amp;mdash; NSA’s PQC push reportedly triggered by non-public AI advances; coverage overblown.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://developer.android.com/blog/posts/the-first-beta-of-android-18"&gt;The first beta of Android 18&lt;/a&gt; &amp;mdash; Biweekly release cycle, per-process soft memory limits, Photo Picker, desktop windowing.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.michalprzadka.com/blog/factory-worker"&gt;I Am a Factory Worker Now&lt;/a&gt; &amp;mdash; Building software factories is the last place developers will work as knowledge workers.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/"&gt;The Two Frontiers of Intelligence&lt;/a&gt; &amp;mdash; Cost-to-outcome is where the real work begins.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"&gt;The slop machine is a great editor&lt;/a&gt; &amp;mdash; Using AI as a writing partner.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://danicat.dev/posts/the-death-and-rebirth-of-mcp/"&gt;The Death and Rebirth of MCP&lt;/a&gt; &amp;mdash; MCP Apps and Skills over MCP.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"&gt;Chrome will stop trusting popular HTTPS certificates in March&lt;/a&gt; &amp;mdash; Chrome drops trust in ECDSA P-256 certificates on March 15.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"&gt;LLM UI Smells &amp;amp; How to Avoid Them&lt;/a&gt; &amp;mdash; Common LLM interface antipatterns.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&amp;amp;reflink=desktopwebshare_permalink"&gt;Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls (WSJ)&lt;/a&gt; &amp;mdash; Nvidia delays its quarterly report over internal-controls weaknesses tied to CEO conduct.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.potluria.com/blog/local-models-are-good-enough-now"&gt;Local models are good enough now&lt;/a&gt; &amp;mdash; Local models now good enough on a 24GB GPU.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://lethain.com/security-strategy/"&gt;Approaching security as risks accelerate&lt;/a&gt; &amp;mdash; Security strategy as policy plus operations.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-07.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
