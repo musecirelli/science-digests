@@ -4,8 +4,156 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-security.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-security.xml</id>
-<updated>2026-12-15T12:00:00Z</updated>
+<updated>2026-12-16T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Dark Reading — Dec. 16 - ‘SoftSeal’ Flaw Let Hackers Spoof 100+ Brands via Microsoft 365</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-dark-reading-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-dark-reading-dec-16</id>
+<published>2026-12-16T12:00:19Z</published>
+<updated>2026-12-16T12:00:19Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;'SoftSeal' Microsoft 365 spoofing.&lt;/strong&gt; Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and 100+ brands in total.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Agentic supply-chain attack.&lt;/strong&gt; An attack on German engine diagnostics used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in under two hours, affecting hundreds of organizations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kryptos Logic and Intellexa.&lt;/strong&gt; New research ties the firm that helped curb WannaCry to the Intellexa spyware ecosystem, including dangerous exploits like DarkSword.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LG probe in South Korea.&lt;/strong&gt; Three cyberattacks on LG companies shut down 15 battery plants and prompted government and law-enforcement investigations, putting South Korea's industrial cyber defenses under scrutiny.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NemesIIS worm.&lt;/strong&gt; The self-spreading AutoHunt NemesIIS worm targets vulnerable servers and could speed attacks on a critical Microsoft .NET flaw already under widespread exploitation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;IBM resets PQC timeline.&lt;/strong&gt; Warnings about AI-discovered cryptographic weaknesses prompted IBM to accelerate post-quantum migration work on identity, digital signatures, and public/private keys, moving trust roots up the roadmap.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Commentary.&lt;/strong&gt; Two opinion pieces argue access reviews are compliance theater that doesn't reduce risk, and ask who's responsible for AI agents in your network — if no one can say who authorized an agent, what it can change, and how to stop it, it isn't ready to deploy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Elsewhere in cyber.&lt;/strong&gt; Principal Financial's CEO reports significant progress restoring 401(k) service; a watchdog finds CISA deployed cyber tools without required testing; and Socket details the Bex supply-chain attack exfiltrating cloud and Kubernetes credentials through public GitHub Actions logs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;‘SoftSeal’ Flaw Let Hackers Spoof 100+ Brands via Microsoft 365&lt;/strong&gt; — Headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain&lt;/strong&gt; — Headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Kryptos Logic’s Ties to Intellexa Reveals Scope of Spyware Ecosystem&lt;/strong&gt; — Headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LG Probe Puts South Korea’s Industrial Cyber Defenses Under Scrutiny&lt;/strong&gt; — Headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Self-Spreading NemesIIS Worm Targeting Vulnerable Servers&lt;/strong&gt; — Headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;IBM Resets PQC Timeline, Moves Trust Roots Up&lt;/strong&gt; — Headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Access Reviews Are Compliance Theater; Here’s What Actually Reduces Risk&lt;/strong&gt; — Commentary; headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Who’s Responsible for the AI Agents Running in Your Network?&lt;/strong&gt; — Commentary; headline link not present in email export&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/principal-financial-ceos-401k-service-restoration/877331/"&gt;Principal Financial CEO says significant progress made in 401(k) service restoration&lt;/a&gt; — Cybersecurity Dive, via Elsewhere in cyber&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.techtarget.com/news/cisa-deployed-cyber-tools-without-required-testing-watchdog-finds/885925/"&gt;CISA deployed cyber tools without required testing, watchdog finds&lt;/a&gt; — TechTarget, via Elsewhere in cyber&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://socket.dev/blog/bex-compromise"&gt;Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs&lt;/a&gt; — Socket, via Elsewhere in cyber&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-dark-reading-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>CISA School Safety Community Bulletin — December 2026 School Safety Community Bulletin: Events, Opportunities, and Resources</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-cisa-school-safety-community-bulletin-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-cisa-school-safety-community-bulletin-dec-16</id>
+<published>2026-12-16T12:00:20Z</published>
+<updated>2026-12-16T12:00:20Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Defending against SI-enabled threats.&lt;/strong&gt; CISA's advisory on malicious use of agentic offensive frameworks recommends reducing exposure, enhancing detection, and practicing incident response plans as super-intelligence tools let attackers move faster and at greater scale; the FBI's new Countershift campaign outlines six threat shifts and six countering actions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;State-level resources tool.&lt;/strong&gt; SchoolSafety.gov's State Search Tool connects schools and districts with state-specific safety resources, programs, funding and training opportunities, and points of contact.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Behavioral threat assessment in higher ed.&lt;/strong&gt; The Secret Service National Threat Assessment Center's new study analyses how BTAM is used to address concerning behaviors before violence occurs, implementation challenges, and where more support is needed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2026 issue briefs.&lt;/strong&gt; SchoolSafety.gov's briefs cover mental-health impacts of bullying and cyberbullying, cybersecurity strategies for K-12 leaders, using annexes in emergency operations plans, and youth substance-use prevention.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Upcoming training.&lt;/strong&gt; Virtual 'Enhancing School Safety Using Behavioral Threat Assessment' sessions run January 20, March 17, and May 19, highlighting school-violence-prevention research and BTAM program guidance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Resources.&lt;/strong&gt; New pointers include cyberbullying and online gaming guidance from StopBullying.gov, an FBI podcast on keeping teens safe on the web (sextortion, violent online networks, predators), Cyber.org's self-paced Keys to Cybersecurity lessons for elementary and middle schoolers, and protected-health-information resources for school-based professionals.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"&gt;Federal Agencies Provide Guidance on Defending Against SI-Enabled Cyber Threats&lt;/a&gt; — CISA advisory on agentic offensive frameworks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.fbi.gov/investigate/cyber/countershift"&gt;FBI Countershift campaign&lt;/a&gt; — Six threat shifts and countering actions&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.schoolsafety.gov/state-search-tool"&gt;Access State-Level School Safety Resources and Programs&lt;/a&gt; — SchoolSafety.gov State Search Tool&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.secretservice.gov/sites/default/files/reports/2026-12/Behavioral-Threat-Assessment-and-Management-at-Institutions-of-Higher-Education-Current-Practices-Challenges-and-Opportunities.pdf"&gt;Behavioral Threat Assessment and Management at Institutions of Higher Education (PDF)&lt;/a&gt; — Secret Service NTAC study&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.schoolsafety.gov/sites/default/files/2026-10/SchoolSafety.gov_Cybersecurity_Strategies_for_K-12_Leaders.pdf"&gt;Cybersecurity Strategies for K-12 Leaders (PDF)&lt;/a&gt; — 2026 issue brief&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://public.govdelivery.com/accounts/USDHSSS/signup/37102"&gt;Enhancing School Safety Using Behavioral Threat Assessment training&lt;/a&gt; — Virtual sessions Jan 20, Mar 17, May 19&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.stopbullying.gov/cyberbullying/cyberbullying-online-gaming"&gt;Cyberbullying and Online Gaming&lt;/a&gt; — StopBullying.gov guidance&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.fbi.gov/news/podcasts/inside-the-fbi-podcast-keeping-teens-safe-on-the-web"&gt;Inside the FBI Podcast: Keeping Teens Safe on the Web&lt;/a&gt; — Sextortion and online predators&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://cyber.org/cyber-keys"&gt;Keys to Cybersecurity&lt;/a&gt; — Self-paced lessons for elementary/middle school&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/"&gt;CISA School Safety Community Bulletin&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-cisa-school-safety-community-bulletin-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>NIST NICE — Proposed NICE Framework Components v2.3.0 Updates Open for Public Comment</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-nist-nice-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-nist-nice-dec-16</id>
+<published>2026-12-16T12:00:21Z</published>
+<updated>2026-12-16T12:00:21Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;NICE Framework v2.3.0 proposals.&lt;/strong&gt; NIST's NICE Program Office published proposed additions and updates to the Workforce Framework for Cybersecurity components for public comment, reflecting current cyber workforce practices and input from subject-matter experts, practitioners, employers, and educators.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What's changing.&lt;/strong&gt; Updated competency areas cover Access Controls (NF-COM-001), Asset Management (NF-COM-003), and Super Intelligence (SI) Security (NF-COM-002); new items include a Cybersecurity Fundamentals competency area (NF-COM-012), a Technical Standards Development work role (OG-WRL-018), and a whole new SI Work Role Category with four new work roles and a new competency area; the Privacy Management work role (OG-WRL-008) is also updated.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How to comment.&lt;/strong&gt; Review the proposed updates and comment spreadsheet on the NICE Framework Resource Center public-comments page and submit comments to NICEFramework@nist.gov by 11:59pm ET on Saturday, January 30, 2027; comments will be acknowledged, reviewed, and adjudicated before final v2.3.0 incorporation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/current-version/nice-framework-public"&gt;NICE Framework Resource Center — Public Comments&lt;/a&gt; — Proposed v2.3.0 updates and comment spreadsheet; deadline Jan 30, 2027&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;NIST NICE&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-nist-nice-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>NIST CSRC — Now Available: NIST Open-Source Reference Implementation for Supply Chain Traceability Meta-Framework</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-nist-csrc-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-nist-csrc-dec-16</id>
+<published>2026-12-16T12:00:22Z</published>
+<updated>2026-12-16T12:00:22Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Reference implementation released.&lt;/strong&gt; NIST's National Cybersecurity Center of Excellence released an open-source reference implementation for the finalized Supply Chain Traceability Manufacturing Meta-Framework (NIST IR 8536, released in September), letting organizations experiment in a lab with data models, technology stacks, and security configurations for verifiable product history and supply-chain risk management.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What it demonstrates.&lt;/strong&gt; Per Appendix F of IR 8536, modular, configuration-driven components model independently governed supply-chain ecosystems to investigate how cryptographically linked records support multi-ecosystem traceability, plus cybersecurity, interoperability, and governance workflows — intended for research, prototyping, and experimentation while organizations keep using existing industry standards.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Availability.&lt;/strong&gt; The code is on GitHub (usnistgov/ir8536-reference-implementation) and in the NIST Public Data Repository; questions go to meta-framework_nccoe@nist.gov.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/usnistgov/ir8536-reference-implementation"&gt;NIST IR 8536 reference implementation on GitHub&lt;/a&gt; — Open-source supply-chain traceability code&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nccoe.nist.gov/projects/supply-chain-traceability-principles-manufacturing-meta-framework"&gt;Supply Chain Traceability Principles: Manufacturing Meta-Framework project&lt;/a&gt; — NCCoE project page for NIST IR 8536&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://csrc.nist.gov/"&gt;NIST CSRC&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-nist-csrc-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>CISA Known Exploited Vulnerabilities — CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-cisa-known-exploited-vulnerabilities-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-cisa-known-exploited-vulnerabilities-dec-16</id>
+<published>2026-12-16T12:00:23Z</published>
+<updated>2026-12-16T12:00:23Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;22 additions.&lt;/strong&gt; CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog on December 16 based on evidence of active exploitation, spanning 2022–2026 CVEs across network edge devices, endpoint platforms, and web applications. BOD 26-04 requires federal agencies to prioritize rapid remediation of high-risk KEV entries on publicly exposed assets, and CISA urges all organizations to adopt the same risk-based prioritization.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Network edge and infrastructure.&lt;/strong&gt; Zyxel multiple firewalls improper authentication (CVE-2022-0342), F5 BIG-IP incorrect use of privileged APIs (CVE-2026-41225), Cisco Secure Firewall ASA/FTD heap-based buffer overflow (CVE-2026-131524), and Fortinet FortiWeb path traversal (CVE-2026-142383).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Endpoint and platform.&lt;/strong&gt; Two Apple multiple-products out-of-bounds writes (CVE-2022-26771, CVE-2022-32793), Google Chromium out-of-bounds write (CVE-2024-3157), Microsoft Windows out-of-bounds read (CVE-2026-145705), and Claris FileMaker Server authorization bypass via user-controlled key (CVE-2026-86934).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Web and enterprise applications.&lt;/strong&gt; Apache Tomcat improper input validation (CVE-2023-45648) and Apache HTTP Server improper encoding (CVE-2024-38474); three Liferay Portal/DXP flaws (open redirect CVE-2024-25608, XSS CVE-2025-4388 and CVE-2025-4576); Argo CD improper authentication (CVE-2024-37152); Grafana XSS/open redirect (CVE-2025-4123); Vercel Next.js improper authorization (CVE-2025-29927); ADOdb SQL injection (CVE-2025-46337); Adobe Experience Manager SSRF (CVE-2025-54249); two Veeam Service Provider Console flaws (path traversal CVE-2026-58072, authentication bypass CVE-2026-58073); and SAP NetWeaver AS ABAP improper cryptographic signature verification (CVE-2026-120017).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"&gt;CISA Adds 22 Known Exploited Vulnerabilities to Catalog&lt;/a&gt; — CISA alert, Dec 16, 2026&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-131524"&gt;CVE-2026-131524 — Cisco Secure Firewall ASA/FTD heap-based buffer overflow&lt;/a&gt; — Network edge&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-142383"&gt;CVE-2026-142383 — Fortinet FortiWeb path traversal&lt;/a&gt; — Network edge&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-41225"&gt;CVE-2026-41225 — F5 BIG-IP incorrect use of privileged APIs&lt;/a&gt; — Network edge&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2022-0342"&gt;CVE-2022-0342 — Zyxel multiple firewalls improper authentication&lt;/a&gt; — Network edge&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2025-29927"&gt;CVE-2025-29927 — Vercel Next.js improper authorization&lt;/a&gt; — Web framework&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-58073"&gt;CVE-2026-58073 — Veeam Service Provider Console authentication bypass&lt;/a&gt; — Plus path traversal CVE-2026-58072&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-120017"&gt;CVE-2026-120017 — SAP NetWeaver AS ABAP cryptographic signature verification&lt;/a&gt; — Enterprise platform&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-145705"&gt;CVE-2026-145705 — Microsoft Windows out-of-bounds read&lt;/a&gt; — Endpoint platform&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2025-46337"&gt;CVE-2025-46337 — ADOdb SQL injection&lt;/a&gt; — Web library&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2024-37152"&gt;CVE-2024-37152 — Argo CD improper authentication&lt;/a&gt; — DevOps tooling&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"&gt;CISA Known Exploited Vulnerabilities&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-cisa-known-exploited-vulnerabilities-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>oss-security (Openwall) — 15 posts, Dec 16</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-oss-security-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-oss-security-dec-16</id>
+<published>2026-12-16T12:00:24Z</published>
+<updated>2026-12-16T12:00:24Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Linux "Dirty Wrap" local privilege escalation (CVE-2026-145930).&lt;/strong&gt; A kTLS bug present since v4.20 (2018) through v7.4-rc6 lets any unprivileged user overwrite the page cache of a read-only file (e.g. /bin/su) via a splice/send cursor wrap-around, escalating to root — confirmed on 6 major distros in default config, and container-to-host on Ubuntu 22.04/24.04 and SLES 16.1 where the tls module loads at boot. Fixes shipped Dec 14 in stable 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9; mitigation is preventing the tls module from loading (blacklisting alone is not enough). Follow-ups debated deleting module files outright and noted tls is also required by bonding and Mellanox mlx5, complicating the mitigation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenStack Manila NFS root-filesystem exposure (OSSA-2026-059, CVE pending).&lt;/strong&gt; A crafted IPv6 scope identifier in a Manila IP access rule lets an authenticated project member inject NFS export entries and export the manila-share host's entire root filesystem read-write to any client — full root compromise of that host (LVM/generic drivers, Python 3.9+). The fix rejects such rules but does not remove already-injected exports, so operators should check for unexpected exports and rotate credentials on affected hosts.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenStack keystonemiddleware ReDoS errata (OSSA-2026-052, CVE-2026-131922).&lt;/strong&gt; Errata 2 replaces the original patches: a second amplification vector (adjacent wildcards like '**' causing polynomial backtracking in application-credential access_rules) was found in review, so deployments that applied the original fix should switch to the new patches.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Apache Pekko HTTP request smuggling (CVE-2026-152008, CVE-2026-152014).&lt;/strong&gt; Two moderate flaws in pekko-http-core before 1.4.2 (and 2.0.0-M1) let unauthenticated attackers smuggle requests past a front-end proxy — via a Content-Length plus malformed Transfer-Encoding (e.g. ",chunked") framed by Content-Length, and via whitespace inside a chunk-size line ("5 0" read as 0x50). Upgrade to 1.4.2+.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Apache Grails path traversal (CVE-2026-154630).&lt;/strong&gt; Important-severity flaw in Grails GSP/Layout/Views/SiteMesh: where layout/view/template names come from a request, '..' or percent-encoded sequences, or '/WEB-INF'/'/grails-app/views/' names followed by 'file:'/'classpath:' resource locations, can render and execute .gsp/.gson/.gml files outside the intended directory, including in packaged apps. Fixed in Grails 7.0.18, 7.1.8, 7.2.5 and 8.0.1; pre-ASF Grails versions get no fix.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Perl batch: Clone (7 CVEs) and HTTP-Message-Signature (3 CVEs).&lt;/strong&gt; Clone before 0.53 has multiple use-after-free/memory-exhaustion flaws around threads::shared data, tied FETCH side effects and weak-reference cycles (CVE-2026-151077 to -151082, CVE-2026-154483). HTTP::Message::Signature before 0.2.4 lets one request poison the signature label verified for later requests sharing an options hash, accepts expired signatures when their label isn't first, and leaks unescaped component names into error messages (CVE-2026-154239 to -154241).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kubernetes client-node auth-policy bypass (CVE-2026-153332).&lt;/strong&gt; @kubernetes/client-node 2.0.2's legacy gcp/azure kubeconfig auth providers bypass the opt-in ExecCredentialPluginPolicy (DenyAll/Allowlist), rated Medium (6.7); default AllowAll configs and clusters are unaffected. Fixed in 2.0.3, which removes the deprecated providers — migrate to exec credential plugins.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;GNU SASL SECURID out-of-bounds read (CVE-2026-154106).&lt;/strong&gt; Low severity: the rarely-enabled libgsasl SECURID server read out of bounds on non-NUL-terminated client strings, in versions through 2.2.4. Upgrade to 2.2.5+ or disable SECURID server support.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;glib report misdirected to the list.&lt;/strong&gt; A researcher asked oss-security how to report a glib vulnerability after trouble with GNOME's GitLab registration; Alan Coopersmith and Simon McVittie redirected him to security.gnome.org / private distro security contacts and reminded him not to disclose undisclosed vulnerabilities on the public list. No vulnerability details were posted.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/3"&gt;CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6&lt;/a&gt; — Juan Agustin Niccolini &amp;lt;juanagusnicco@...il.com&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/4"&gt;CVE-2026-152008: Apache Pekko: HTTP Request Smuggling via HTTP/1.1 Request Processing&lt;/a&gt; — PJ Fanning &amp;lt;fanningpj@...che.org&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/5"&gt;CVE-2026-152014: Apache Pekko: HTTP Request Smuggling via Chunked Transfer-Encoding Processing&lt;/a&gt; — PJ Fanning &amp;lt;fanningpj@...che.org&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/6"&gt;Re: [SECURITY ADVISORY] GNU SASL SECURID server-side out-of-bounds with malicious input from unauthenticated client&lt;/a&gt; — Simon Josefsson &amp;lt;simon@...efsson.org&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/7"&gt;Re: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6&lt;/a&gt; — Eddie Chapman &amp;lt;eddie@...k.net&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/8"&gt;[OSSA-2026-052] OpenStack keystonemiddleware: ReDoS in AppCred access_rules processing (CVE-2026-131922) Errata 2&lt;/a&gt; — Goutham Pacha Ravi &amp;lt;gouthampravi@...il.com&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/9"&gt;glib Vulnerability Report Question&lt;/a&gt; — Lidor Ben Shitrit &amp;lt;lidorbenshitrit@...il.com&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/10"&gt;[kubernetes] CVE-2026-153332: @kubernetes/client-node legacy gcp and azure auth providers bypass ExecCredentialPluginPolicy&lt;/a&gt; — CJ Cullen &amp;lt;cjcullen@...gle.com&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/11"&gt;[OSSA-2026-059] OpenStack Manila: Manila IPv6 access rule injection exposes NFS server root file system (CVE-2026-pending)&lt;/a&gt; — Goutham Pacha Ravi &amp;lt;gouthampravi@...il.…&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/12"&gt;HTTP-Message-Signature for Perl (3 CVEs)&lt;/a&gt; — Robert Rothenberg &amp;lt;rrwo@...nsec.org&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/13"&gt;Clone versions before 0.53 for Perl (7 CVEs)&lt;/a&gt; — Robert Rothenberg &amp;lt;rrwo@...nsec.org&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/14"&gt;CVE-2026-154630: Apache Grails GSP Core, Apache Grails Layout, Apache Grails SiteMesh 3, Apache Grails Views Core, Grails GSP, Grails Web SiteMesh, Grails Views Core: Path traversal and resource scheme resolution in layout, view and template names&lt;/a&gt; — Scott Murphy Heiberg &amp;lt;scottheiberg@...c…&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/15"&gt;Re: glib Vulnerability Report Question&lt;/a&gt; — Alan Coopersmith &amp;lt;alan.coopersmith@...cle.com&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/16"&gt;Re: glib Vulnerability Report Question&lt;/a&gt; — Simon McVittie &amp;lt;smcv@...ian.org&amp;gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/17"&gt;RE: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6&lt;/a&gt; — Philip Cass &amp;lt;p.cass@...c.ed.ac.uk&amp;gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;oss-security (Openwall)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-oss-security-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Krebs on Security — [Krebs on Security] AI Attack Tools are Making Margin Calls on Tech Debt</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-krebs-on-security-dec-15"/>
@@ -906,75 +1054,5 @@
 &lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/1"&gt;Re: @shelf/aws-lambda-libreoffice (npm) &amp;lt;= 8.0.5: OS command injection&lt;/a&gt; &amp;mdash; CVE declined; usage note (Spam; archived Dec 10 UTC)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;oss-security (Openwall)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#full-oss-security"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading — Dec. 8 - CISA Adds Critical Azure API Flaw to KEV Catalog</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-dark-reading"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-dark-reading</id>
-<published>2026-12-08T12:00:16Z</published>
-<updated>2026-12-08T12:00:16Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;CISA adds critical Azure API flaw to KEV.&lt;/strong&gt; CISA added a critical vulnerability in Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog, citing evidence of exploitation in the wild. The flaw, CVE-2026-139934 (CVSS 9.8), is an incorrect-authorization bug that lets an unauthenticated remote attacker perform unauthorized administrative operations — including accessing and managing stored secrets — against Azure API Management Classic tiers (Developer, Basic, Standard, Premium); the newer APIM v2 and Consumption tiers are not affected. Microsoft applied a platform-side fix on November 19 and notified customers privately on November 21, but did not publish a CVE or public advisory until December 3, and key details about exposure and the extent of unauthorized access remain unavailable. Federal civilian agencies had until December 7 to apply the mitigations and investigate for compromise.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;FBI: Artex won’t wait for human-speed containment.&lt;/strong&gt; A new FBI public service announcement warns that attackers are abusing Artex, an AI-powered offensive security framework, to run intrusions at machine speed — some attacks last mere minutes — stealing credentials, exfiltrating data, and abusing APIs with little human intervention. Attackers are modifying framework artifacts to spoof user-agents, copying the target’s domain name to blend in, and using Playwright browser-automation scripts, password spraying, and credential validation against identity infrastructure. The FBI argues human-in-the-loop decision-making may no longer be practical for containment: core steps like revoking compromised credentials and isolating affected systems should execute automatically, with security staff reviewing the activity afterward.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Attackers exploit critical Microsoft Exchange zero-day.&lt;/strong&gt; Threat actors are actively exploiting an unpatched flaw in on-premises Exchange Server Subscription Edition that lets unauthenticated attackers hijack users’ Outlook Web Access sessions. The flaw, CVE-2026-145693 (CVSS 9.3), is a cross-site scripting bug: a specially crafted email, when viewed in Outlook on the web, can execute script in the victim’s session to read or send mail as that user — enabling data theft, business email compromise, and persistent network access. No permanent patch is out yet; Microsoft recommends its emergency mitigation via the Exchange Emergency Mitigation Service while it prepares a security update. Exchange Online is not affected, but older Exchange 2016 and 2019 are out of support and should be considered permanently vulnerable.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Cyber insurers see a new AI-defense divide.&lt;/strong&gt; In Dark Reading Confidential Episode 23, underwriters from Coalition and Travelers say cyber claims rose 40% in 2024 and another 20% in 2025 while premiums stayed largely flat — a trend both call unsustainable. AI is not inventing new attack types, they argue, but making existing ones (ransomware, business email compromise, phishing) dramatically easier to run at scale, including SaaS-style phishing kits like EvilTokens sold to low-skill criminals. The real exposure sits with small and mid-sized businesses that often lack an in-house IT team, and insurers say they now have to step in and actively help policyholders defend themselves, not just underwrite the risk.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Access reviews are compliance theater.&lt;/strong&gt; Most access reviews measure compliance, not effectiveness: the piece describes a certification queue of 214 entitlements approved in 13 minutes — under four seconds each — and notes a manager with 40 employees and 25 rights faces 1,000 decisions per cycle, so reviewers simply approve everything, producing ~99% approval rates that record a guess as due diligence. The fix: review by exception (flag access no peer has, toxic duty combinations, untouched access), put last-used dates on review screens for the 10 most important systems, trigger reviews on events like role changes rather than the calendar, and default high-risk authorizations to expire after 90 days unless justified.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Who’s responsible for the AI agents in your network?&lt;/strong&gt; Organizations are delegating real work to AI agents without clear accountability: JumpCloud research cited in the piece found 55% of organizations are already using or testing agents capable of changing systems, permissions, records, or workflows, yet 59% haven’t fully integrated agents into the identity and access management policies used for human employees. And while 99% of IT leaders are confident they can audit AI activity, only 37% are fully prepared with the records, logs, and evidence an AI-related audit would require, and only 38% can fully identify the identity that authorized an AI action. The argument: if no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it’s not ready to deploy — every agent needs a distinct identity, a defined purpose, an accountable human owner, and revocable access.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Big Tech’s AI security launches preview the 2027 defense playbook.&lt;/strong&gt; TechTarget looks at how recent AI security launches from the major vendors point to where enterprise defense is headed next year.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AI encryption research spurs government-industry clash.&lt;/strong&gt; Cybersecurity Dive reports on a dispute over potential restrictions on AI encryption research, pitting government concerns against industry researchers.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Iranian hacking group displays bomb threats on US jail inmates’ tablets.&lt;/strong&gt; Bitdefender reports an Iranian hacking group displayed bomb threats on tablets used by inmates in US jails.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"&gt;CISA Adds Critical Azure API Flaw to KEV Catalog&lt;/a&gt; &amp;mdash; Critical Azure API Management flaw (CVE-2026-139934, CVSS 9.8) added to KEV amid active exploitation; Microsoft fixed it platform-side in November but key details remain undisclosed.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"&gt;FBI: Artex Won’t Wait for Human-Speed Containment Measures&lt;/a&gt; &amp;mdash; FBI advisory says AI-driven Artex attacks move at machine speed, so credential revocation and system isolation must be automated.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"&gt;Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw&lt;/a&gt; &amp;mdash; Unpatched Exchange Server SE flaw (CVE-2026-145693) lets unauthenticated attackers hijack Outlook Web Access sessions via a crafted email.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cyber Insurers See New Divide: AI Defense ‘Haves’ &amp;amp; ‘Have Nots’&lt;/strong&gt; &amp;mdash; Dark Reading Confidential Episode 23: insurers say claims are outpacing premiums and AI is splitting the market between firms that can afford AI defenses and those that can’t.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"&gt;Access Reviews Are Compliance Theater; Here’s What Actually Reduces Risk&lt;/a&gt; &amp;mdash; Commentary: near-100% approval rates prove reviews measure compliance, not risk — review by exception, show usage data, and default high-risk access to expire.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cloud-security/ai-accountability-is-becoming-a-security-problem-can-organizations-prove-who-s-responsible-"&gt;Who’s Responsible for the AI Agents Running in Your Network?&lt;/a&gt; &amp;mdash; Commentary: most organizations run AI agents outside their IAM policies, with no clear owner or audit trail for what agents do.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.techtarget.com/news/big-techs-ai-security-launches-preview-the-2027-defense-playbook/876591/"&gt;Big Tech’s AI security launches preview the 2027 defense playbook&lt;/a&gt; &amp;mdash; TechTarget on how big tech’s AI security launches signal next year’s defense playbook.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/"&gt;AI encryption research spurs government-industry clash over potential restrictions&lt;/a&gt; &amp;mdash; Cybersecurity Dive on the clash over proposed restrictions on AI encryption research.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail"&gt;Iranian hacking group displays bomb threats on US jail inmates’ tablets&lt;/a&gt; &amp;mdash; Bitdefender on an Iranian hacking group displaying bomb threats on US jail inmates’ tablets.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-dark-reading"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Krebs on Security — Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-krebs"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-krebs</id>
-<published>2026-12-08T12:00:17Z</published>
-<updated>2026-12-08T12:00:17Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Microsoft patches 1,300+ flaws in its second-largest Patch Tuesday ever.&lt;/strong&gt; Microsoft released updates plugging more than 1,300 security holes in Windows and related software — the second-largest Patch Tuesday in the company’s history. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access that lets them read or send email from vulnerable Exchange Server mailboxes. (The Exchange zero-day itself is covered in Dark Reading above.)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"&gt;Microsoft’s second-largest Patch Tuesday ever: 1,300+ flaws patched&lt;/a&gt; &amp;mdash; Microsoft’s second-biggest Patch Tuesday; the unpatched Exchange zero-day warning is covered in Dark Reading above.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://krebsonsecurity.com/"&gt;Krebs on Security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-krebs"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA — CISA Releases Nine Industrial Control Systems Advisories</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-cisa-ics"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-cisa-ics</id>
-<published>2026-12-08T12:00:18Z</published>
-<updated>2026-12-08T12:00:18Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Nine new ICS advisories, led by Siemens.&lt;/strong&gt; CISA released nine Industrial Control Systems advisories covering current security issues, vulnerabilities, and exploits in industrial control systems. Five of the nine concern Siemens products — Desigo CC and Siveillance Control, Industrial Edge, Industrial Edge Management Pro/Virtual, Mendix OIDC Provider, and Mendix Runtime — with the rest covering CEFALY Connected, CISA Malcolm, the Hitachi Energy RTU500 series CMU, and Schneider Electric’s Oracle Java SE and OpenJDK. CISA encourages users and administrators to review the advisories for technical details and mitigations.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories"&gt;CISA Releases Nine Industrial Control Systems Advisories&lt;/a&gt; &amp;mdash; Nine new ICS advisories covering Siemens (Desigo CC, Industrial Edge, Mendix), CEFALY Connected, CISA Malcolm, Hitachi Energy RTU500, and Schneider Electric Java products.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/"&gt;CISA&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-cisa-ics"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>NIST — NIST Finalizes Update to Privacy Framework, Releases Version 1.1</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-nist-privacy"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-nist-privacy</id>
-<published>2026-12-08T12:00:19Z</published>
-<updated>2026-12-08T12:00:19Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;NIST finalizes Privacy Framework 1.1.&lt;/strong&gt; NIST has finalized its update to the NIST Privacy Framework, a voluntary tool designed to help organizations navigate the privacy risks of personal data moving through complex IT systems. Version 1.1 is built for use alongside the agency’s Cybersecurity Framework (CSF 2.0, updated February 2024), with increased alignment between the two frameworks, a new informative section on enabling innovation through privacy risk management, and the framework’s use-guideline section plus Appendices D and E relocated to the web. Forthcoming supplemental materials include implementation guidance, an updated small business quick-start guide, and a mapping of CSF 2.0 to Privacy Framework 1.1.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;In case you missed it: guidelines on protecting online identity and access tokens.&lt;/strong&gt; The issue also flags NIST’s September 15, 2026 publication finalizing guidelines to help organizations avoid exposing identity and access tokens to attackers — in an adversary’s hands, tokens can be dangerous, and the guidance covers steps to keep them from being misused.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"&gt;NIST Finalizes Update to Privacy Framework, Releases Version 1.1&lt;/a&gt; &amp;mdash; Privacy Framework 1.1 finalized, aligned with Cybersecurity Framework 2.0, with a new section on enabling innovation through privacy risk management.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/news-events/news/2026/09/nist-finalizes-guidelines-protecting-online-identity-and-access-tokens/"&gt;NIST Finalizes Guidelines on Protecting Online Identity and Access Tokens From Misuse&lt;/a&gt; &amp;mdash; September 2026 guidelines on keeping online identity and access tokens from being exposed to attackers.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;NIST&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-nist-privacy"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

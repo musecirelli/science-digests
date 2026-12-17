@@ -4,8 +4,35 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-math.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-math.xml</id>
-<updated>2026-12-15T12:00:00Z</updated>
+<updated>2026-12-16T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Double Maths First Thing (The Aperiodical) — Double Maths First Thing: Issue 77</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-double-maths-first-thing-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-double-maths-first-thing-dec-16</id>
+<published>2026-12-16T12:00:14Z</published>
+<updated>2026-12-16T12:00:14Z</updated>
+<category term="Math"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Christmas links.&lt;/strong&gt; Colin Beveridge's festive roundup points to Exeter Mathematics School's mathematical craft projects, the Scroggsvent advent calendar, and GCHQ's Christmas card puzzle.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Data that looks like Python's RNG.&lt;/strong&gt; His big favourite this week is an investigation finding large numbers of papers whose reported data is surprisingly similar to output from Python's random number generator.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Santa letters and flags.&lt;/strong&gt; The Pudding analysed 52,109 letters to Santa, and via Soph Warnes's Fair Warning newsletter, a European Correspondent piece asks which European flag is best-looking — Beveridge is sceptical the voters are looking at the same Union Jack he is.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Integers in Wikipedia.&lt;/strong&gt; A dataviz shows how often each integer appears in Wikipedia — 'lovely stuff,' in his verdict.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Monomatch.&lt;/strong&gt; For anyone who finds Dobble insufficient, Monomatch Medium offers about twice as many cards (£23.93 at Maths Gear), with an Aperiodical write-up of the matching mathematics.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Events.&lt;/strong&gt; MathsWorld London staff take over on Thursday December 17 at 6:15pm; the Finite Group livestream follows that evening at 7pm with guest Tom Briggs; Beveridge is hosting the upcoming Carnival of Mathematics and invites human-written posts; and the IMA runs an online Maths of Literature session on Wednesday January 27 from noon UK time with Sarah Hart and Anuska Khanal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://exetermathematicsschool.ac.uk/outreach-south-west/crafty-maths/"&gt;Exeter Mathematics School crafty maths projects&lt;/a&gt; — Mathematical craft projects&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.gchq.gov.uk/xmas2026"&gt;GCHQ Christmas card&lt;/a&gt; — Festive puzzle card&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blacklight.science/posts/papers-report-rng-data/"&gt;Papers reporting data similar to Python's random number generator&lt;/a&gt; — Investigation into suspiciously RNG-like reported data&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pudding.cool/2026/12/santa/"&gt;The Pudding's analysis of 52,109 letters to Santa&lt;/a&gt; — Dataviz of Santa letters&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://europeancorrespondent.com/en/r/europes-bestlooking-flag"&gt;Which European flag is the best-looking?&lt;/a&gt; — Via Fair Warning newsletter&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://wiki-numbers.grahn.dev/"&gt;How often each integer appears in Wikipedia&lt;/a&gt; — Integer-frequency dataviz&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://aperiodical.com/2026/12/mathematical-monomatching/"&gt;Mathematical monomatching&lt;/a&gt; — Dobble-like Monomatch Medium card game&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://mathsworld.com/events/StaffTakeOver"&gt;MathsWorld staff takeover&lt;/a&gt; — December 17, 6:15pm, London&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://aperiodical.com/carnival-of-mathematics/"&gt;Carnival of Mathematics&lt;/a&gt; — Beveridge hosting; human posts welcome&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://ima.org.uk/events/online-events/ima-ecm-maths-of-literature.html"&gt;IMA Maths of Literature session&lt;/a&gt; — January 27, noon UK, Sarah Hart and Anuska Khanal&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://aperiodical.com/category/columns/double-maths-first-thing/"&gt;Double Maths First Thing (The Aperiodical)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-double-maths-first-thing-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>plus.maths.org — Seasonal Mathematics</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-11.html#issue-plus-maths-org-dec-11"/>

@@ -4,8 +4,42 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-15T12:00:00Z</updated>
+<updated>2026-12-16T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>MIT Technology Review The Spark — 🪨 We need to talk about dysprosium</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-mit-technology-review-the-spark-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-mit-technology-review-the-spark-dec-16</id>
+<published>2026-12-16T12:00:09Z</published>
+<updated>2026-12-16T12:00:09Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Dysprosium at the G20:&lt;/strong&gt; Leaders at this week's G20 summit discussed Ukraine and governing AI — and dysprosium. Lanthanide/rare-earth metals are critical ingredients in essentially anything with a chip or a motor, from computers and cars to wind turbines, and China has built a dominant processing and refining industry, slowed rare-earth exports, with new restrictions set for January.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;China's refining dominance, weaponized:&lt;/strong&gt; An IEA analysis found China leads refining for 19 of 20 strategic minerals, about 70% of the total market, higher for rare earths and magnets; a Brookings report traces Beijing leveraging that dominance, including export controls after early-2025 U.S. tariffs and the unofficial 2010 rare-earth shutdown to Japan. Current restrictions require export licenses that companies say can be tough to secure and arrive at the last minute, and access depends on a country's political relationship with China.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dysprosium specifically:&lt;/strong&gt; Added to neodymium magnets for high-temperature performance — crucial for wind turbines and EV motors — and used in capacitors for advanced AI chips, dysprosium is 98% refined in China as of 2025. China has shipped no dysprosium oxide to the U.S. since January 2025 and halted shipments to Japan this year, reportedly over Taiwan, while South Korea still receives it.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Alternatives won't arrive in time:&lt;/strong&gt; Recycled rare earths can fill only a small gap — collecting used devices is difficult, expensive and hard to profit from — and rare-earth-free magnets are still scaling and may not suit the most demanding applications. Alternatives won't make a big difference in the current power struggle, with major implications for the energy transition and the AI boom.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Keeping up with climate:&lt;/strong&gt; New York thermal networks to cut building fossil-fuel use were derailed by cost; a record-hot November forced a new map color after first exceeding 2 °C above preindustrial; Wired calculates the energy to launch data centers into space; plug-in solar is set to surge in 2027 after 10 states eased utility-permission rules; Cadillac's Optiq EV impressed on a test drive; AP photos capture a brutal extreme-weather year; and next-generation geothermal is emerging in rural Utah.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Just for fun — the bucket:&lt;/strong&gt; The internet lost its mind over the MultiPail, a 'new-generation five-gallon bucket' with a pour spout and built-in dust pan, which Casey Crownhart reads as a symptom of collective technological malaise.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://mailchi.mp/technologyreview/climate-spark-6420834"&gt;We need to talk about dysprosium (The Spark, Dec. 16)&lt;/a&gt; — Direct issue page; main essay&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality"&gt;With new export controls on critical minerals, supply concentration risks become reality (IEA)&lt;/a&gt; — Cited analysis; mc_cid/mc_eid stripped&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.brookings.edu/articles/chinas-growing-retaliatory-toolkit/"&gt;China's growing retaliatory toolkit (Brookings)&lt;/a&gt; — Cited report&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/business/autos-transportation/china-export-controls-push-european-firms-move-supply-chains-2025-12-01/"&gt;China export controls push European firms to move supply chains (Reuters)&lt;/a&gt; — Licenses tough to secure&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"&gt;China-U.S. rare earths (New York Times, Dec. 13)&lt;/a&gt; — Dysprosium access by country&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2025/10/06/1124287/2025-climate-tech-companies-to-watch-cyclic-materials-rare-earth-recycling/"&gt;Cyclic Materials rare-earth recycling — 2025 Climate Tech Companies to Watch&lt;/a&gt; — Related reading&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2024/08/21/1096469/neodymium-rare-earth-materials-supply-chain/"&gt;Neodymium: a window into our mineral future (2024 feature)&lt;/a&gt; — Related reading&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2024/01/31/1087413/magnets-climate-action/"&gt;Rare-earth-free magnets / Niron Magnetics iron-based alternatives&lt;/a&gt; — Related reading&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://insideclimatenews.org/news/14122026/new-york-thermal-energy-roadblocks/"&gt;New York thermal energy roadblocks (Inside Climate News)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://grist.org/science/november-heat-record-map-ugly-red/"&gt;November heat record map's new color (Grist)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wired.com/story/elon-musk-space-data-center-energy-math/"&gt;Space data-center energy math (Wired)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-15/home-solar-boom-expected-with-new-plug-in-laws-in-these-us-states"&gt;Home solar boom expected with new plug-in laws (Bloomberg)&lt;/a&gt; — Access token and tracking stripped&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/"&gt;Balcony/plug-in solar safety (MIT Technology Review)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://heatmap.news/electric-vehicles/cadillac-optiq"&gt;Cadillac Optiq EV test drive (Heatmap)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://apnews.com/article/climate-photography-wildfires-extreme-weather-deforestation-oceans-e8b3b7c7afddb855c5a1a981ccb8f201"&gt;2026 climate photography: wildfires, extreme weather, deforestation, oceans (AP)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah"&gt;Hotbed of U.S. geothermal energy in Utah (Canary Media)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/"&gt;MultiPail creator has big plans for his viral bucket (Wired)&lt;/a&gt; — Just for fun&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review The Spark&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-mit-technology-review-the-spark-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Adafruit New nEw NEWS — New nEw NEWS: Digital Audio Bit - I2S Speaker for Micro:bit and CLUE 📢🔍</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-adafruit-new-new-news-dec-15"/>
@@ -132,19 +166,5 @@
 &lt;li&gt;&lt;a href="https://thenarwhal.ca/canada-bill-c-39-explainer/"&gt;Canada passes bill speeding infrastructure incl. gas pipelines&lt;/a&gt; &amp;mdash; The Narwhal&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.technologyreview.com"&gt;MIT Technology Review The Spark&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#full-mit-tr-the-spark"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Adafruit New nEw NEWS — Vol #493, 8 new products + Holiday Gift Guide sale</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-adafruit"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-adafruit</id>
-<published>2026-12-08T12:00:08Z</published>
-<updated>2026-12-08T12:00:08Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Vol #493: eight new products.&lt;/strong&gt; This week’s arrivals: the Adafruit Si5351C 8-channel TCXO clock generator (2.5 kHz–200 MHz, STEMMA QT), VL53L5CX and VL53L7CX time-of-flight distance 8x8 pixel cameras (STEMMA QT / Qwiic), the UnexpectedMaker TinyPICO[D] ESP32 and TinyC6[D] ESP32-C6 dev boards with dual antenna, the LSM6DSOW 6-DoF accelerometer and gyroscope, the MCP2222 USB-to-GPIO/SPI/I2C breakout, and the LT8912B DSI-to-DVI converter.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Holiday Gift Guide sale starts Dec 9.&lt;/strong&gt; Get 15% off items in the Adafruit Holiday Gift Guide from 12:00am ET Dec 9 through 11:59pm ET Dec 20 with code LittleTree15. The issue also flags a build-your-own Metro ESP32-P4 Winamp music player, Computer Science Education Week, and Adafruit’s holiday shipping deadlines.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Vol #493: 8 new products + Holiday Gift Guide sale&lt;/strong&gt; &amp;mdash; Eight new boards and breakouts, plus 15% off the Holiday Gift Guide Dec 9–20 with code LittleTree15.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.adafruit.com/"&gt;Adafruit New nEw NEWS&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-adafruit"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

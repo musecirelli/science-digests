@@ -4,8 +4,41 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-15T12:00:00Z</updated>
+<updated>2026-12-16T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-tldr-dec-16"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-tldr-dec-16</id>
+<published>2026-12-16T12:00:08Z</published>
+<updated>2026-12-16T12:00:08Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p&gt;&lt;strong&gt;Anthropic's biology push.&lt;/strong&gt; CEO Dario Amodei, a trained biophysicist, now spends much of his time on Anthropic's nascent scientific work, betting AI is at a point where it can make real progress on biology research — and show AI's benefits amid growing public focus on risks.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Mercor hack.&lt;/strong&gt; A major hack last month at $20 billion data-labeling startup Mercor may have affected prominent customers including OpenAI and Google; what data was breached is unclear, Google may have paused work, and Meta has not resumed since a severe March breach.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Boston Dynamics humanoids.&lt;/strong&gt; New CEO Rohit Prasad, succeeding Robert Playter after three decades, must get the Atlas humanoid out of the lab and into factories at scale amid executive departures and stiffening Chinese competition, and is accelerating the timeline.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Reflect Orbital's space mirror.&lt;/strong&gt; The sunlight-reflecting satellite has been redesigned to fly closer to Earth; Earendil-1 got US launch clearance in July despite astronomer and environmental pushback, with 50,000 mirrors planned by 2035 for 5km-wide spots of after-dark sunlight.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;GitHub pull request artifacts.&lt;/strong&gt; Now in public preview, a dedicated Artifacts tab lets people, apps, and agents attach Markdown or HTML evidence to a PR, tied to a specific commit, so agents can investigate regressions or confirm fixes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nanocode 1.0.&lt;/strong&gt; Paradigm's open-source durable agent harness for running frontier agents in the cloud claims orders-of-magnitude better durability, resource use, and cost than existing harnesses, with native backends for Codex, Claude, Antigravity, and Pi.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;AI predictions and governance.&lt;/strong&gt; Marginal Revolution predicts AI will find an important 2027 treatment via repurposing an old drug (new drugs can't clear FDA trials that fast), while OpenAI pitched Congress and the Trump administration a new federal AI agency to set capability limits, safety checkpoints, and international standards.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; Wikipedia's hardware costs have tripled under AI data-center demand and scraping strain, pushing it to charge Microsoft, Meta, and Amazon for high-volume access; comma.ai's openpilot 1.0 stops for red lights and slows for curves; Microsoft's AI agent platform runs over a million sandboxes a day; GitHub Noodles (technical preview) turns ideas into shared plans and prototypes; and essays ask whether Nvidia has peaked and who crippled the modern web.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work"&gt;Anthropic CEO Spending More Time on AI Lab's Biology Work&lt;/a&gt; — Bloomberg, 3 minute read&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"&gt;A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google&lt;/a&gt; — Forbes, 3 minute read&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids"&gt;Boston Dynamics' Next Big Bet Goes Beyond 'Spot' to Humanoids&lt;/a&gt; — Bloomberg, 8 minute read&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.pcmag.com/news/new-design-means-reflect-orbitals-space-mirror-will-fly-closer-to-earth"&gt;New Design Means Reflect Orbital's Space Mirror Will Fly Closer to Earth&lt;/a&gt; — PCMag, 6 minute read&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"&gt;Pull request artifacts are now in public preview&lt;/a&gt; — GitHub changelog&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.paradigm.xyz/writing/nanocode"&gt;Introducing Nanocode 1.0: Frontier harness for durable agents&lt;/a&gt; — Paradigm, open source&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html"&gt;My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments&lt;/a&gt; — Marginal Revolution&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"&gt;OpenAI pitches new federal, global AI agencies&lt;/a&gt; — Axios&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"&gt;Wikipedia's AI woes: Hardware demand triples costs, while scraping strains servers&lt;/a&gt; — Ars Technica&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.comma.ai/1.0release/"&gt;openpilot 1.0: Release Notes&lt;/a&gt; — comma.ai&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform"&gt;Inside Microsoft's AI Agent Platform&lt;/a&gt; — ByteByteGo, 26 minute read&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/"&gt;GitHub Noodles is in technical preview&lt;/a&gt; — GitHub changelog&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://newsletter.chipstrat.com/p/peak-nvidia"&gt;Peak Nvidia?&lt;/a&gt; — Chip Strat newsletter&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web/"&gt;Who Crippled the Modern Web? A Whodunit Down the Stack&lt;/a&gt; — 19 minute read&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-tldr-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-tldr-dec-15"/>
@@ -249,41 +282,5 @@
 &lt;li&gt;&lt;a href="https://danielmiessler.com/blog/harness-vs-models-unified-theory"&gt;A Unified Theory of the Harness vs. Models Debate&lt;/a&gt; &amp;mdash; Harnesses as explanation systems&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Nvidia's secret China deal 🤝, Blue Origin hits $140B 🚀, state of agentic engineering 👨‍💻</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-08.html#issue-tldr"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-08.html#issue-tldr</id>
-<published>2026-12-08T12:00:07Z</published>
-<updated>2026-12-08T12:00:07Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Nvidia’s secret 2020 deal with Beijing.&lt;/strong&gt; Nvidia made an agreement with the Chinese government in 2020 that helped state-controlled companies circumvent US export controls; it was kept secret from investors for more than three years, and some details still have not been disclosed. The piece notes such deals are not unprecedented — other US companies have similar agreements with China, and the US government rarely gets involved.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tesla and SpaceX call off merger talks.&lt;/strong&gt; Committees at both companies could not agree on terms, including valuation, and ended discussions of an all-stock merger. Tesla shares slumped about 9% premarket on the news, while SpaceX stock ticked up. (Same story as SpaceNews FIRST UP below.)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Blue Origin valued at roughly $140 billion.&lt;/strong&gt; Its first funding round from outside investors brought in $10 billion; the company had previously been funded by sales of Jeff Bezos’ Amazon stock. The money will accelerate high-cadence launches of its New Glenn rocket to compete with SpaceX, plus manufacturing and deployment of its planned TeraWave satellite internet service and proposed Project Sunrise orbital data center system.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Alphabet’s Wing expands its DoorDash drone delivery partnership.&lt;/strong&gt; Wing’s small white-and-yellow drones, which hover over yards and lower packages by tether, have delivered for DoorDash in Dallas-Fort Worth, Atlanta and Charlotte since 2024. The program expands next year to Houston, Detroit, Kansas City, Philadelphia, Cincinnati, Orlando and Phoenix.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What AI math is like.&lt;/strong&gt; A long read (28 min) on a recent AI-discovered sub-n-log-n multiplication algorithm, exploring where the “galacticness” of such results comes from, what AI math looks like, and what the findings imply for future AI-driven advances — including real-world implications for cryptography deployments.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The state of agentic engineering.&lt;/strong&gt; A post collecting best practices from engineers building great products with agents: despite the hype, impressive work is being done, and senior engineers’ intuition now gives them massive leverage — while building agents lets others benefit from those skills in other industries.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;A 2027 roadmap for technical writers.&lt;/strong&gt; With AI tools now able to draft release notes, summarize engineering changes and clean up reference pages, the post lays out a three-phase roadmap: automate routine doc work, design documentation for coding agents, and feed agent friction back into product design.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The software industry’s capability gap no longer exists.&lt;/strong&gt; Software is now cheap, but developers still act like it is expensive — the limitation was removed but the rules built to live with it were kept. Technology only pays off once you drop the rules built around the old limitation; mandating the tool while keeping the old rules gets the old results, faster and more stressed.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Copilot Fusion tops coding agents at a third of the cost.&lt;/strong&gt; GitHub’s Copilot Fusion chooses the models, workflow and reasoning effort for every turn of an agentic coding task, and is ranked #1 among coding agents at one-third the cost.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Protected exploration time compounds.&lt;/strong&gt; Giving engineers protected hours to explore can produce compounding changes in delivery, collaboration and shared capability — the author now spends half their time exploring.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Teaching agents your design system.&lt;/strong&gt; Treat AI agents like capable new teammates who have never seen the system before, and hand them the right docs just-in-time depending on the task.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;How prices change with user sophistication in AI.&lt;/strong&gt; Inference gets cheaper every quarter, yet agents always outspend the discount.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"&gt;Inside Nvidia’s "secret agreement" with Beijing, hidden from the US until last week&lt;/a&gt; &amp;mdash; Nvidia’s 2020 deal helped state-controlled Chinese companies circumvent US export controls, kept secret from investors for 3+ years.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html"&gt;Bezos’ Blue Origin valued at roughly $140 billion after closing first outside funding round&lt;/a&gt; &amp;mdash; $10B first outside round funds New Glenn launches, TeraWave satellite internet and Project Sunrise.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=RdGhxA&amp;amp;reflink=desktopwebshare_permalink"&gt;Alphabet’s Wing Drone-Delivery Service Expands Partnership With DoorDash&lt;/a&gt; &amp;mdash; Drone delivery expands to seven more US cities next year.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"&gt;What AI math is like: a look into the sub-n-log-n multiplication algorithm&lt;/a&gt; &amp;mdash; Vitalik Buterin on AI-discovered algorithms and their implications for cryptography.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The State of Agentic Engineering&lt;/strong&gt; &amp;mdash; Best practices from engineers building great products with agents; senior intuition now carries massive leverage.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents"&gt;A 2027 roadmap for technical writers: designing docs and products for agents&lt;/a&gt; &amp;mdash; Three-phase roadmap: automate routine docs, design docs for coding agents, feed agent friction into product design.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.con.rs/2026/12/02/capability-gap.html"&gt;The software industry was built on a capability gap that no longer exists&lt;/a&gt; &amp;mdash; Software is cheap now, but developers still follow rules built for when it was expensive.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"&gt;Copilot Fusion: #1 among coding agents, at one-third the cost&lt;/a&gt; &amp;mdash; Copilot Fusion picks models, workflow and reasoning effort per turn of an agentic coding task.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://jonmagic.com/posts/i-spend-half-my-time-exploring-now/"&gt;I Spend Half My Time Exploring Now&lt;/a&gt; &amp;mdash; Protected exploration hours compound into better delivery and shared capability.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://samrose.me/blog/ds-harness/"&gt;Teaching agents your design system&lt;/a&gt; &amp;mdash; Hand agents the right docs just-in-time, like capable new teammates.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai"&gt;How Prices Change with User Sophistication in AI&lt;/a&gt; &amp;mdash; Inference gets cheaper every quarter, yet agents always outspend the discount.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;What if your SVG could take arguments?&lt;/strong&gt; &amp;mdash; SVG can be styled with CSS, up to a point.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Local AI Is Going to Be the Daily Driver&lt;/strong&gt; &amp;mdash; Your daily driver doesn’t need to be a frontier model.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-08.html#full-tldr"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
