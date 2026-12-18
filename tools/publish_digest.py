@@ -29,6 +29,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from add_para_anchors import add_para_anchors  # noqa: E402
 from apply_theme import apply_theme  # noqa: E402
 from build_feeds import build_feeds  # noqa: E402
 
@@ -169,7 +170,8 @@ def main() -> int:
         dest = REPO_ROOT / f"{args.date}.html"
         shutil.copyfile(src, dest)
         dest.write_text(
-            apply_theme(inject_backlink(dest.read_text(encoding="utf-8"))),
+            apply_theme(add_para_anchors(
+                inject_backlink(dest.read_text(encoding="utf-8")))),
             encoding="utf-8",
         )
         changed.append(dest.name)

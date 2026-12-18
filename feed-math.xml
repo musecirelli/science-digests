@@ -13,13 +13,13 @@
 <published>2026-12-16T12:00:14Z</published>
 <updated>2026-12-16T12:00:14Z</updated>
 <category term="Math"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Christmas links.&lt;/strong&gt; Colin Beveridge's festive roundup points to Exeter Mathematics School's mathematical craft projects, the Scroggsvent advent calendar, and GCHQ's Christmas card puzzle.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Data that looks like Python's RNG.&lt;/strong&gt; His big favourite this week is an investigation finding large numbers of papers whose reported data is surprisingly similar to output from Python's random number generator.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Santa letters and flags.&lt;/strong&gt; The Pudding analysed 52,109 letters to Santa, and via Soph Warnes's Fair Warning newsletter, a European Correspondent piece asks which European flag is best-looking — Beveridge is sceptical the voters are looking at the same Union Jack he is.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Integers in Wikipedia.&lt;/strong&gt; A dataviz shows how often each integer appears in Wikipedia — 'lovely stuff,' in his verdict.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Monomatch.&lt;/strong&gt; For anyone who finds Dobble insufficient, Monomatch Medium offers about twice as many cards (£23.93 at Maths Gear), with an Aperiodical write-up of the matching mathematics.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Events.&lt;/strong&gt; MathsWorld London staff take over on Thursday December 17 at 6:15pm; the Finite Group livestream follows that evening at 7pm with guest Tom Briggs; Beveridge is hosting the upcoming Carnival of Mathematics and invites human-written posts; and the IMA runs an online Maths of Literature session on Wednesday January 27 from noon UK time with Sarah Hart and Anuska Khanal.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+<content type="html">&lt;p id="christmas-links"&gt;&lt;strong&gt;Christmas links.&lt;/strong&gt; Colin Beveridge's festive roundup points to Exeter Mathematics School's mathematical craft projects, the Scroggsvent advent calendar, and GCHQ's Christmas card puzzle.&lt;/p&gt;
+&lt;p id="data-that-looks-like-python-s-rng"&gt;&lt;strong&gt;Data that looks like Python's RNG.&lt;/strong&gt; His big favourite this week is an investigation finding large numbers of papers whose reported data is surprisingly similar to output from Python's random number generator.&lt;/p&gt;
+&lt;p id="santa-letters-and-flags"&gt;&lt;strong&gt;Santa letters and flags.&lt;/strong&gt; The Pudding analysed 52,109 letters to Santa, and via Soph Warnes's Fair Warning newsletter, a European Correspondent piece asks which European flag is best-looking — Beveridge is sceptical the voters are looking at the same Union Jack he is.&lt;/p&gt;
+&lt;p id="integers-in-wikipedia"&gt;&lt;strong&gt;Integers in Wikipedia.&lt;/strong&gt; A dataviz shows how often each integer appears in Wikipedia — 'lovely stuff,' in his verdict.&lt;/p&gt;
+&lt;p id="monomatch"&gt;&lt;strong&gt;Monomatch.&lt;/strong&gt; For anyone who finds Dobble insufficient, Monomatch Medium offers about twice as many cards (£23.93 at Maths Gear), with an Aperiodical write-up of the matching mathematics.&lt;/p&gt;
+&lt;p id="events"&gt;&lt;strong&gt;Events.&lt;/strong&gt; MathsWorld London staff take over on Thursday December 17 at 6:15pm; the Finite Group livestream follows that evening at 7pm with guest Tom Briggs; Beveridge is hosting the upcoming Carnival of Mathematics and invites human-written posts; and the IMA runs an online Maths of Literature session on Wednesday January 27 from noon UK time with Sarah Hart and Anuska Khanal.&lt;/p&gt;
+&lt;p id="notable-stories-15"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://exetermathematicsschool.ac.uk/outreach-south-west/crafty-maths/"&gt;Exeter Mathematics School crafty maths projects&lt;/a&gt; — Mathematical craft projects&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.gchq.gov.uk/xmas2026"&gt;GCHQ Christmas card&lt;/a&gt; — Festive puzzle card&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://blacklight.science/posts/papers-report-rng-data/"&gt;Papers reporting data similar to Python's random number generator&lt;/a&gt; — Investigation into suspiciously RNG-like reported data&lt;/li&gt;
@@ -40,14 +40,14 @@
 <published>2026-12-11T12:00:14Z</published>
 <updated>2026-12-11T12:00:14Z</updated>
 <category term="Math"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Snow Art.&lt;/strong&gt; Incredible mathematical images made by walking in the snow, for readers ready for the holidays.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;A Fractal Christmas Card.&lt;/strong&gt; Inspired by the Sierpinski Tree statue outside the Plus offices, based on Waclaw Sierpinski's work on fractals — a festive craft making Sierpinski cards.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;A Christmas Puzzle.&lt;/strong&gt; Santa Claus and Rudolph go out for a meal with the Easter Bunny, but paying the bill has them all confused.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Maths and Charles Dickens.&lt;/strong&gt; Dickens viewed statistics as a great evil — taking 'lies, damned lies, and statistics' to a new level — despite the beautifully constructed A Christmas Carol.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Avalanches.&lt;/strong&gt; Cambridge is famously flat, yet researchers just next door have been creating avalanches.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ice Molecules.&lt;/strong&gt; How ice actually works, and the mathematical research explaining this apparently simple material.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Advent calendar: shapes.&lt;/strong&gt; Nearly halfway through this year's advent calendar, Plus returns to the maths that first enchanted us as children — shapes — after a year of emotional news about AI's impact on the field.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+<content type="html">&lt;p id="snow-art"&gt;&lt;strong&gt;Snow Art.&lt;/strong&gt; Incredible mathematical images made by walking in the snow, for readers ready for the holidays.&lt;/p&gt;
+&lt;p id="a-fractal-christmas-card"&gt;&lt;strong&gt;A Fractal Christmas Card.&lt;/strong&gt; Inspired by the Sierpinski Tree statue outside the Plus offices, based on Waclaw Sierpinski's work on fractals — a festive craft making Sierpinski cards.&lt;/p&gt;
+&lt;p id="a-christmas-puzzle"&gt;&lt;strong&gt;A Christmas Puzzle.&lt;/strong&gt; Santa Claus and Rudolph go out for a meal with the Easter Bunny, but paying the bill has them all confused.&lt;/p&gt;
+&lt;p id="maths-and-charles-dickens"&gt;&lt;strong&gt;Maths and Charles Dickens.&lt;/strong&gt; Dickens viewed statistics as a great evil — taking 'lies, damned lies, and statistics' to a new level — despite the beautifully constructed A Christmas Carol.&lt;/p&gt;
+&lt;p id="avalanches"&gt;&lt;strong&gt;Avalanches.&lt;/strong&gt; Cambridge is famously flat, yet researchers just next door have been creating avalanches.&lt;/p&gt;
+&lt;p id="ice-molecules"&gt;&lt;strong&gt;Ice Molecules.&lt;/strong&gt; How ice actually works, and the mathematical research explaining this apparently simple material.&lt;/p&gt;
+&lt;p id="advent-calendar-shapes"&gt;&lt;strong&gt;Advent calendar: shapes.&lt;/strong&gt; Nearly halfway through this year's advent calendar, Plus returns to the maths that first enchanted us as children — shapes — after a year of emotional news about AI's impact on the field.&lt;/p&gt;
+&lt;p id="notable-stories-15"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Snow Art&lt;/strong&gt; &amp;mdash; No headline link in export (Read more plain text)&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;A Fractal Christmas Card&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;A Christmas Puzzle&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
@@ -65,14 +65,14 @@
 <published>2026-12-09T12:00:16Z</published>
 <updated>2026-12-09T12:00:16Z</updated>
 <category term="Math"/>
-<content type="html">&lt;p&gt;&lt;strong&gt;Going Underground.&lt;/strong&gt; Colin Beveridge and Simon Hubbert have released a self-contained chapter of their fiction project at the Aperiodical, with jokes and a reference to the Pseudorandom Ensemble.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Advent calendars.&lt;/strong&gt; Ebrahim Patel and Andrew Irving (The Bees) are posting something numerical daily on LinkedIn (Day 6: hexagons and bees); there's also Scroggsvent, an Advent Calendar of Bad Data Vis on Bluesky, and a Mathsaurus calendar aimed at GCSE students.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;History of maths site.&lt;/strong&gt; Marie Vestenická and colleagues have built a maths-history site and are looking for teachers to use its stories in classrooms, plus ideas for further chapters.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;TMiP animation finale.&lt;/strong&gt; The finale of this year's TMiP Animation Generation Collaboration is now available.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Secret Santa videos.&lt;/strong&gt; It's the season to break out the Secret Santa videos.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Random points on a circle.&lt;/strong&gt; "Like a lot of integrals, it is what it is": drop three points at random onto a unit circle, draw the circle through them — what is its curvature? (via Christian Lawson-Perfect).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Upcoming events.&lt;/strong&gt; A Future Public Understanding of Mathematics Open Day runs Friday 11 December 2026, 3–5pm UK; MathsWorld London staff take over Thursday 17 December at 6:15pm; the next Finite Group live stream, with Tom Briggs, is 17 December at 7pm; and Beveridge is hosting the next Carnival of Mathematics and soliciting links.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+<content type="html">&lt;p id="going-underground"&gt;&lt;strong&gt;Going Underground.&lt;/strong&gt; Colin Beveridge and Simon Hubbert have released a self-contained chapter of their fiction project at the Aperiodical, with jokes and a reference to the Pseudorandom Ensemble.&lt;/p&gt;
+&lt;p id="advent-calendars"&gt;&lt;strong&gt;Advent calendars.&lt;/strong&gt; Ebrahim Patel and Andrew Irving (The Bees) are posting something numerical daily on LinkedIn (Day 6: hexagons and bees); there's also Scroggsvent, an Advent Calendar of Bad Data Vis on Bluesky, and a Mathsaurus calendar aimed at GCSE students.&lt;/p&gt;
+&lt;p id="history-of-maths-site"&gt;&lt;strong&gt;History of maths site.&lt;/strong&gt; Marie Vestenická and colleagues have built a maths-history site and are looking for teachers to use its stories in classrooms, plus ideas for further chapters.&lt;/p&gt;
+&lt;p id="tmip-animation-finale"&gt;&lt;strong&gt;TMiP animation finale.&lt;/strong&gt; The finale of this year's TMiP Animation Generation Collaboration is now available.&lt;/p&gt;
+&lt;p id="secret-santa-videos"&gt;&lt;strong&gt;Secret Santa videos.&lt;/strong&gt; It's the season to break out the Secret Santa videos.&lt;/p&gt;
+&lt;p id="random-points-on-a-circle"&gt;&lt;strong&gt;Random points on a circle.&lt;/strong&gt; "Like a lot of integrals, it is what it is": drop three points at random onto a unit circle, draw the circle through them — what is its curvature? (via Christian Lawson-Perfect).&lt;/p&gt;
+&lt;p id="upcoming-events"&gt;&lt;strong&gt;Upcoming events.&lt;/strong&gt; A Future Public Understanding of Mathematics Open Day runs Friday 11 December 2026, 3–5pm UK; MathsWorld London staff take over Thursday 17 December at 6:15pm; the next Finite Group live stream, with Tom Briggs, is 17 December at 7pm; and Beveridge is hosting the next Carnival of Mathematics and soliciting links.&lt;/p&gt;
+&lt;p id="notable-stories-17"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://aperiodical.com/2026/12/going-underground/"&gt;Going Underground (Aperiodical fiction chapter)&lt;/a&gt; &amp;mdash; Beveridge &amp;amp;amp; Hubbert fiction project chapter&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.linkedin.com/feed/update/urn:li:activity:7535433534010863616/"&gt;The Bees' numerical advent calendar, Day 6: hexagons and bees&lt;/a&gt; &amp;mdash; Daily numerical posts on LinkedIn&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.mscroggs.co.uk/"&gt;Scroggsvent&lt;/a&gt; &amp;mdash; Maths advent calendar&lt;/li&gt;

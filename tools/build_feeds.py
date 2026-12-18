@@ -129,6 +129,8 @@ def items_for_page(date: datetime.date, page: str) -> list[dict]:
                 source = (a.group(1), strip_tags(a.group(2)))
         body = re.sub(r"<h3>.*?</h3>", "", inner, count=1, flags=re.DOTALL)
         body = re.sub(r'<p class="muted">.*?</p>', "", body, count=1, flags=re.DOTALL)
+        # Paragraph permalinks are hosted-page chrome, not feed content.
+        body = re.sub(r'<a class="para-link"[^>]*>.*?</a>', "", body, flags=re.DOTALL)
         # Local anchors (full-text links) become absolute hosted URLs.
         body = body.replace('href="#', f'href="{page_url}#')
         full_id = "full-" + issue_id.removeprefix("issue-")
