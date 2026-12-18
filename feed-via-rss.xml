@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-16T12:00:00Z</updated>
+<updated>2026-12-17T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — Top stories published Dec 17</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss-bleepingcomputer-top-stories-published-dec-17"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-17.html#rss-bleepingcomputer-top-stories-published-dec-17</id>
+<published>2026-12-17T12:00:31Z</published>
+<updated>2026-12-17T12:00:31Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"&gt;Redis suffers security breach exposing customer database backups&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Attackers compromised Redis development/release infrastructure starting Dec 13, abused GitHub tokens to add malicious workflows to nine repos, exposed credentials and stole 8.4 MB of backups from 26 entry-level customer databases; the APT signing key was replaced, with no evidence so far of package tampering.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"&gt;Booking.com warns of third-party breach exposing ID verification data&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A breach at an unnamed third-party identity-verification provider exposed ID document data, verification images and results; Booking.com says its own systems were not compromised and warns of phishing/fraud follow-ups.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"&gt;Microsoft: Windows IIS2Bleed flaw now exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Microsoft confirmed active exploitation (evidence as of Dec 16) of CVE-2026-145705, an http.sys out-of-bounds read that can leak ASP.NET machineKeys and enable RCE on IIS; CISA KEV-listed with a Saturday federal deadline, and stolen machineKeys must be rotated even after patching.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"&gt;Hackers now exploit max-severity SAP NetWeaver flaw in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Attackers are exploiting CVE-2026-120017 (CVSS 10.0), a SAML signature-verification bypass in NetWeaver AS ABAP patched in November, forging logins as privileged SAP*/DDIC accounts with purpose-built tooling; CISA KEV deadline Dec 19.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"&gt;PHP fixes two critical RCE flaws in Apache mod_php&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;PHP 8.2.37/8.3.38/8.4.29/8.5.14/8.6.1 fix CVE-2026-151113 and CVE-2026-150630 (both CVSS 9.2, unauthenticated RCE, code dating to PHP 4.x), affecting only mod_php in specific configurations, plus 13 other flaws.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 18 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-18-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-17.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-18-morning</id>
+<published>2026-12-17T12:00:32Z</published>
+<updated>2026-12-17T12:00:32Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"&gt;Bill C-22's passage is a generational mistake&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;OpenMedia argues Canada's Bill C-22 lawful-access bill is a generational mistake. 1,528 points, 425 comments — the day's top HN story.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://mistral.ai/news/mistral-5/"&gt;Mistral 5 Nano and Flash&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Mistral's new small-model release. 1,440 points, 354 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://opencode.ai/changelog/v2.6.0"&gt;Goodbye Electron: Native desktop and web on Rune&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;OpenCode's changelog announcing a move off Electron to native desktop/web on Rune. 956 points, 554 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50933107"&gt;Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A Tell HN report that Opus 5.5 safeguards trigger on questions about Huawei GPUs and local models. 740 points, 341 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50936177"&gt;Ask HN: Google disabled my company's billing mail out of the blue&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Ask HN about Google abruptly disabling a company's billing mail. 722 points, 291 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.anthropic.com/conjectures"&gt;Claude Conjectures&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Anthropic's Claude Conjectures program (also covered in AINews/STAT above). 611 points, 360 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"&gt;Reflections on xkcd's “Internet Friends”&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A reflection on xkcd's “Internet Friends” comic. 538 points, 372 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.terra.security/blog/1leak-1password-autofill-leak"&gt;1Password autofill leaked name, email and partial card numbers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Terra Security reports 1Password autofill leaking name, email and partial card numbers. 493 points, 244 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://meet.hn"&gt;The Hacker News community in your city&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;meet.hn, for finding the HN community in your city. 490 points, 164 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://canarics.com/blog/google-suspended-our-gcp-project"&gt;Google suspended our whole GCP project on a suspected Gemini terms violation&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A report of Google suspending an entire GCP project over a suspected Gemini terms violation. 441 points, 192 comments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — Top stories published Dec 16</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-16.html#rss-bleepingcomputer-top-stories-published-dec-16"/>
@@ -257,42 +294,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"&gt;Private equity is making pet care worse, vets and owners say&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 543 pts)&lt;/span&gt;&lt;br&gt;Vets and pet owners say private-equity ownership of veterinary practices is making pet care worse, per Berkeleyside reporting.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top 5 published Dec 9</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-09.html#rss-bleepingcomputer-top-5-published-dec-9"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-09.html#rss-bleepingcomputer-top-5-published-dec-9</id>
-<published>2026-12-09T12:00:27Z</published>
-<updated>2026-12-09T12:00:27Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"&gt;HashiCorp confirms Terraform cloud breach, suspends services&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 9, 18:05 ET)&lt;/span&gt;&lt;br&gt;HashiCorp suspended HCP Terraform after attackers gained unauthorized access to the cloud environment, days after malicious activity was found in its CI systems; self-managed deployments are stated unaffected and customer impact is still under investigation.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"&gt;Bare metal host Latitude.sh breach led to customer server hacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 9, 15:57 ET)&lt;/span&gt;&lt;br&gt;Attackers accessed a Latitude.sh back-office database with customer data and, of about 13,000 customer servers examined, reached 20 physical servers and compromised five; the company reset credentials and suspended API/VM access during containment.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"&gt;ClickFix attacks install OpenCode AI agent to steal victim’s data&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 9, 15:11 ET)&lt;/span&gt;&lt;br&gt;A ClickFix campaign targeting crypto users tricks victims into running PowerShell that installs a malicious browser extension and the legitimate OpenCode AI agent, then prompts the agent to steal cookies, passwords, wallet files and other data.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"&gt;Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 9, 10:52 ET)&lt;/span&gt;&lt;br&gt;IIS2Bleed (CVE-2026-145705), an http.sys out-of-bounds read via HTTP/2/3 range requests, lets unauthenticated attackers leak web.config and ASP.NET machineKeys and forge ViewState for RCE; patched in December updates, with key rotation advised.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"&gt;NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 9, 04:00 ET)&lt;/span&gt;&lt;br&gt;NemesIIS (CVE-2026-142748, CVSS 9.8) is a pre-auth ASP.NET/IIS RCE exploitable with a single unauthenticated request against apps from Exchange OWA to Citrix portals; exploitation ramped up within a day of disclosure, so patching internet-facing servers is urgent.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 10 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-09.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-10-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-09.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-10-morning</id>
-<published>2026-12-09T12:00:28Z</published>
-<updated>2026-12-09T12:00:28Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://soghoian.net/blog/internet-needs-new-locks/"&gt;The internet needs new locks. Don't let NSA pick them&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(1141 points)&lt;/span&gt;&lt;br&gt;Argues AI is exposing cracks in internet encryption and post-quantum replacements should be the strongest openly vetted options, not simply whatever the NSA approves.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/i/trending/2130681329087906197"&gt;Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(1026 points)&lt;/span&gt;&lt;br&gt;Lawsuit filings reportedly allege Anthropic CEO Dario Amodei approved torrenting five million books from LibGen for training.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"&gt;After Oakland installed classroom air purifiers, kids missed less school&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(630 points)&lt;/span&gt;&lt;br&gt;Oakland classrooms with air purifiers saw fewer student absences, leading the district to expand purifiers to preschools, special-education rooms, nurses' offices and main offices.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://weightspacelabs.ai/theta/"&gt;Theta – A foundation model trained on neural network weights directly&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(561 points)&lt;/span&gt;&lt;br&gt;Weight Space Labs introduces Theta, billed as the first foundation model of neural networks, trained directly on network weights.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://olo-desktop.com/"&gt;Olo – A whole desktop for Linux, in the spirit of BeOS&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(468 points)&lt;/span&gt;&lt;br&gt;A BeOS-spirited Linux desktop: a Wayland window server plus 24 native Rust apps on one shared kit, with no background polling and windows directly readable by AI agents.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"&gt;A bill to provide for federal oversight of frontier AI [pdf]&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(356 points)&lt;/span&gt;&lt;br&gt;Text of a proposed bill (SAFE AI Act) to establish federal oversight of frontier AI models.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/tiann/iDroid"&gt;Run iOS 27 as an App on Android&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(326 points)&lt;/span&gt;&lt;br&gt;iDroid project that runs iOS 27 as an app on Android — open an app and you're in iOS.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"&gt;.NET Framework flaw lets unauthenticated attackers run code&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(257 points)&lt;/span&gt;&lt;br&gt;Cloudflare's write-up of the .NET Framework/ASP.NET IIS unauthenticated RCE (the NemesIIS class of flaw) and its exploitation.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://zed.dev/blog/gpui-own-repository"&gt;GPUI Has Its Own Repository&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(257 points)&lt;/span&gt;&lt;br&gt;GPUI, the Rust UI framework behind Zed, now lives in its own repository under Apache 2.0 with a new crates.io release.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/facebookresearch/universal-brain"&gt;Meta's Universal Brain Model: one encoder for five brain devices, 113k hours&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(253 points)&lt;/span&gt;&lt;br&gt;Meta's Universal Brain Model is a single foundation-model encoder spanning EEG, MEG, iEEG, fMRI and fNIRS, trained on 113k hours of brain data.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-09.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
