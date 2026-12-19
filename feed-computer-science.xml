@@ -4,8 +4,79 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-17T12:00:00Z</updated>
+<updated>2026-12-18T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-tldr-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-tldr-dec-18</id>
+<published>2026-12-18T12:00:08Z</published>
+<updated>2026-12-18T12:00:08Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="nvidia-revenue-sharing"&gt;&lt;strong&gt;Nvidia revenue-sharing.&lt;/strong&gt; Nvidia wants multi-year commitments from cloud providers for its Vera Rubin 200 chips under a revenue split — roughly the first $5/hour to Nvidia — initially for non-US shipments only, with some US deployments under consideration.&lt;/p&gt;
+&lt;p id="nyc-vs-amazon"&gt;&lt;strong&gt;NYC vs Amazon.&lt;/strong&gt; The NYC Council passed a bill imposing safety and independence requirements on Amazon's delivery contractors; Amazon warns it will raise prices, make streets less safe, and jeopardize cheap, fast delivery.&lt;/p&gt;
+&lt;p id="personalized-cancer-vaccine"&gt;&lt;strong&gt;Personalized cancer vaccine.&lt;/strong&gt; Moderna and Merck's individualized mRNA vaccine plus Keytruda showed encouraging signs of delaying recurrence in a mid-stage aggressive bladder-cancer trial, prompting an expanded program.&lt;/p&gt;
+&lt;p id="claude-conjectures"&gt;&lt;strong&gt;Claude Conjectures.&lt;/strong&gt; Anthropic published a catalog of several hundred candidate discoveries from public genomics data — genetic codes, an overlooked gene, natural gene editors, human RNA splicing, new olfactory receptors — with up to $100 million in grants to pursue them.&lt;/p&gt;
+&lt;p id="liquid-software"&gt;&lt;strong&gt;Liquid software.&lt;/strong&gt; When AI makes rewriting code nearly free, software becomes 'liquid', but agents need a solid world of constraints; a liquid OS would keep a minimal solid kernel with everything above synthesized and self-healed on the fly.&lt;/p&gt;
+&lt;p id="reinventing-the-swe-job"&gt;&lt;strong&gt;Reinventing the SWE job.&lt;/strong&gt; Joseph Smarr argues the hard part is no longer building working software but doing so at scale and speed with quality, control, and understanding — developers must redefine the role while credibly keeping a human in control.&lt;/p&gt;
+&lt;p id="ai-takeover-timeline"&gt;&lt;strong&gt;AI takeover timeline.&lt;/strong&gt; &lt;em&gt;The Atlantic&lt;/em&gt; sees early signs of catastrophic AI predictions arriving: models excel at coding and hacking, coding bots accelerate successor models, and entry-level SWE jobs are already being upended.&lt;/p&gt;
+&lt;p id="open-models-under-pressure"&gt;&lt;strong&gt;Open models under pressure.&lt;/strong&gt; The Pragmatic Engineer reports open-model use exploding on cost, while Anthropic and Microsoft advocate regulations that would make capable open models harder to access.&lt;/p&gt;
+&lt;p id="quick-links"&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; Anna's Archive, the 'world's largest open library', went offline under a mystery enforcement action (backed up by volunteers); Google Search now forces login after 30 results, breaking SEO tools; Astigmo is a coding font evolved for astigmatism legibility; and Stratechery interviewed Amazon CEO Andy Jassy on AI investment and agentic commerce.&lt;/p&gt;
+&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"&gt;Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers&lt;/a&gt; &amp;mdash; Roughly first $5/hour; non-US Vera Rubin first.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.paradigm.xyz/writing/liquid-software"&gt;The Dawn of Liquid Software&lt;/a&gt; &amp;mdash; Solid kernel, synthesized layers above.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/"&gt;My new job is figuring out my new job&lt;/a&gt; &amp;mdash; Redefining software engineering under AI.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/"&gt;Is The AI Takeover Just Six Months Away?&lt;/a&gt; &amp;mdash; Early signs of catastrophic predictions.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/"&gt;Anthropic &amp;amp; Microsoft teaming up to stop capable open models?&lt;/a&gt; &amp;mdash; Regulation push as open use explodes.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation"&gt;'World's largest open library' goes offline unexpectedly, servers hit by mystery enforcement action&lt;/a&gt; &amp;mdash; Anna's Archive backed up by volunteers.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.seroundtable.com/google-search-login-30-results-42783.html"&gt;Google Search Now Forcing Login After 30 Results - Breaking More Tools&lt;/a&gt; &amp;mdash; Affects SEO tracking beyond page four.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://healeycodes.com/evolving-a-coding-font-for-astigmatism"&gt;Evolving a Coding Font for Astigmatism&lt;/a&gt; &amp;mdash; Astigmo: 538 glyphs, distinct confusables.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"&gt;An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce&lt;/a&gt; &amp;mdash; 57-minute Stratechery interview.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-tldr-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker Newsletter — Hacker Newsletter #822</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-hacker-newsletter-822-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-hacker-newsletter-822-dec-18</id>
+<published>2026-12-18T12:00:09Z</published>
+<updated>2026-12-18T12:00:09Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="holiday-break"&gt;&lt;strong&gt;Holiday break.&lt;/strong&gt; Issue #822 (Dec 18) is the last before a Christmas/holiday week off; the newsletter returns on the 1st.&lt;/p&gt;
+&lt;p id="ios-zero-day-disclosed"&gt;&lt;strong&gt;iOS zero-day disclosed.&lt;/strong&gt; The lead Favorite is a researcher releasing an iOS zero-day (the &lt;em&gt;hotd0g&lt;/em&gt; GitHub repo) after getting no response from Apple.&lt;/p&gt;
+&lt;p id="canada-bill-c-22"&gt;&lt;strong&gt;Canada Bill C-22.&lt;/strong&gt; A Tell HN post says Canada just passed privacy-destroying Bill C-22 and companies are leaving in response; Windscribe's own post announcing it is leaving Canada appears under Startup News.&lt;/p&gt;
+&lt;p id="open-llms-and-the-trace-act"&gt;&lt;strong&gt;Open LLMs and the TRACE Act.&lt;/strong&gt; A Substack piece asks whether Dario Amodei wants to destroy open LLMs through the TRACE Act, alongside a post titled “Is your son an open source AI hacker?” and an HN thread titled “I don't want your Claude output.”&lt;/p&gt;
+&lt;p id="openai-skydive"&gt;&lt;strong&gt;OpenAI Skydive.&lt;/strong&gt; OpenAI's “Meet Skydive” announcement is among the Favorites.&lt;/p&gt;
+&lt;p id="creative-builds"&gt;&lt;strong&gt;Creative builds.&lt;/strong&gt; Favorites and Show HN include turning a hometown into a 144 km² open world by talking to an old Echo Dot, a relief map you can pour water on, TableTop-Beamer projection mapping for board games, a retro game console built for the author's kids, and evolving a coding font for astigmatism.&lt;/p&gt;
+&lt;p id="code-releases"&gt;&lt;strong&gt;Code releases.&lt;/strong&gt; The Code section links openpilot 1.0, OpenCode's “Goodbye Electron: Native desktop and web on Rune” (v2.6.0), Crush v1.0, Go contributions in the LLM era, principles of loop engineering, and first steps on a new server.&lt;/p&gt;
+&lt;p id="ai-models-and-data"&gt;&lt;strong&gt;AI models and data.&lt;/strong&gt; The Data section links DeepSeek-v4.1-Flash-1214, OpenAI's GPT-6.3 Astra, OpenFace as a permanent archive for open-source AI models, Theta (a foundation model trained directly on neural network weights), and “search smuggling,” where AI rigs its research to prove its point.&lt;/p&gt;
+&lt;p id="work-and-ai"&gt;&lt;strong&gt;Work and AI.&lt;/strong&gt; Working links a test of 8 AI models on radiology reports, “AI was cheap until we couldn't work without it,” tech companies retrenching on NDAs, and “I Miss My Humans.”&lt;/p&gt;
+&lt;p id="learn"&gt;&lt;strong&gt;Learn.&lt;/strong&gt; Links include Claude hiding its thinking in a made-up language that a linguist decodes, detecting unreported random number generation in scientific papers, unshredding the Epstein files, the extended Riemann hypothesis, and Quanta on what entropy is.&lt;/p&gt;
+&lt;p id="startup-and-security-news"&gt;&lt;strong&gt;Startup and security news.&lt;/strong&gt; HashiCorp HCP Terraform was still down after the weekend, Redis confirmed a breach taking 8.4 MB of backups from 26 customer databases, PostHog was attacked, and Google Search is reportedly forcing login after 30 results.&lt;/p&gt;
+&lt;p id="ask-hn-books-design-watching-and-fun"&gt;&lt;strong&gt;Ask HN, Books, Design, Watching, and Fun.&lt;/strong&gt; Threads ask what readers are optimistic about, how they deal with AI anxiety, and their favorite niche books; design links cover “No home,” pixel-art games with AI, and comfortable mug handles; watching links TV firmware that mentions Rtings by name to cheat during testing; fun links a cat petting simulator, laser/mirror logic puzzles, and an ant colony simulation.&lt;/p&gt;
+&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/lostfnm/hotd0g"&gt;Researcher releases iOS zero-day after no response from Apple&lt;/a&gt; &amp;mdash; Favorite; hotd0g repo&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50927980"&gt;Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving&lt;/a&gt; &amp;mdash; Favorite&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"&gt;Dario Amodei wants to destroy open LLMs through the TRACE Act?&lt;/a&gt; &amp;mdash; Favorite&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openai.com/index/meet-skydive/"&gt;Skydive&lt;/a&gt; &amp;mdash; OpenAI announcement&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"&gt;I turned my hometown into a 144 km² open world by talking to an old Echo Dot&lt;/a&gt; &amp;mdash; Favorite&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.comma.ai/openpilot1.0/"&gt;openpilot 1.0&lt;/a&gt; &amp;mdash; Code&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://opencode.ai/changelog/v2.6.0"&gt;Goodbye Electron: Native desktop and web on Rune&lt;/a&gt; &amp;mdash; Code; OpenCode v2.6.0&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://go.dev/blog/llm-era"&gt;Go Contributions in the LLM Era&lt;/a&gt; &amp;mdash; Code&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0"&gt;Crush v1.0&lt;/a&gt; &amp;mdash; Code&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&gt;GPT-6.3 Astra&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://api-docs.deepseek.com/zh-cn/updates/"&gt;DeepSeek-v4.1-Flash-1214&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/"&gt;Search smuggling: AI rigs its research to prove its point&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://weightspacelabs.ai/theta/"&gt;Theta – A foundation model trained on neural network weights directly&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"&gt;Are radiologists out of a job? I tested 8 AI models to find out&lt;/a&gt; &amp;mdash; Working&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://moreisdifferent.blog/p/detecting-random-number-generator"&gt;Detecting unreported random number generation in scientific papers&lt;/a&gt; &amp;mdash; Learn&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://windscribe.com/blog/windscribe-is-leaving-canada/"&gt;Windscribe Is Leaving Canada&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://redis.io/blog/security-incident-redis-development-systems-122026/"&gt;Redis confirms breach: 8.4 MB of backups from 26 customer databases taken&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://posthog.com/blog/posthog-attack-dec-2026"&gt;PostHog got attacked and what we're doing about it&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;Rtings discovers TV firmware mentioning their name, used to cheat during testing&lt;/a&gt; &amp;mdash; Watching&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://buttondown.com/hacker-newsletter/archive/822/"&gt;Hacker Newsletter&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-hacker-newsletter-822-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Anthropic hardware standard 🤖, Uber credit card 💳, LLM lossless compression 👨‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-tldr-dec-17"/>
@@ -262,82 +333,5 @@
 &lt;li&gt;&lt;a href="https://maccus.fr/en/deepseek-ipo-250-billion/"&gt;DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://hackernewsletter.com/"&gt;Hacker Newsletter&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#full-hacker-newsletter-821-dec-11"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Gemini minis 🤖, Meta universal brain model 🧠, figuring stuff out 💡</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-2026-12-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-2026-12-10</id>
-<published>2026-12-10T12:00:12Z</published>
-<updated>2026-12-10T12:00:12Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="gemini-agent-and-minis-for-workspace"&gt;&lt;strong&gt;Gemini Agent and ‘minis’ for Workspace.&lt;/strong&gt; Google is embedding its universal Gemini agent directly inside Google Workspace apps, launching specialized personal and team coworker agents called minis, and introducing a unified admin console under which developers can run Gemini 4 Neon alongside Claude 5.5 and OpenAI models.&lt;/p&gt;
-&lt;p id="nvidia-cuts-huang-s-pay-to-1"&gt;&lt;strong&gt;Nvidia cuts Huang's pay to $1.&lt;/strong&gt; Jensen Huang agreed to a $1-a-year salary with no cash incentives or new equity through fiscal 2028 on returning November 23, after $36.3 million total compensation in fiscal 2026 and forfeiting $189 million in equity when he briefly stepped aside; Nvidia gave several top executives $60 million in restricted stock to keep them amid the scandal.&lt;/p&gt;
-&lt;p id="rivian-d2-robotaxi-for-uber"&gt;&lt;strong&gt;Rivian D2 robotaxi for Uber.&lt;/strong&gt; The Rivian D2, a modified R2 SUV purpose-built for driverless Uber rides, starts operating in 2028 under an agreement for up to 50,000 autonomous vehicles, rolling out first in San Francisco and Miami across 25 planned cities.&lt;/p&gt;
-&lt;p id="meta-s-universal-brain-model"&gt;&lt;strong&gt;Meta's Universal Brain Model.&lt;/strong&gt; Trained on 113,000 hours of recordings from more than 35,000 people across neuroimaging devices and conditions, the model aims to help with clinical questions and serve as a foundation for cognitive and clinical neuroscience; model, code and benchmarks are open to all.&lt;/p&gt;
-&lt;p id="what-agent-harnesses-are-missing"&gt;&lt;strong&gt;What agent harnesses are missing.&lt;/strong&gt; Harnesses should be legible and reverse-engineerable, without burying the model call under unnecessary abstractions; a clean harness with clearly bounded plugins lets the whole team contribute, not just engineers.&lt;/p&gt;
-&lt;p id="gpui-gets-its-own-repository"&gt;&lt;strong&gt;GPUI gets its own repository.&lt;/strong&gt; GPUI moved out of Zed's repository into its own under Apache 2.0, so both Zed and Delta can pull from it; the repo includes an AGENTS.md and coding-agent skills, with a new release on crates.io.&lt;/p&gt;
-&lt;p id="business-ai-spend-myths"&gt;&lt;strong&gt;Business AI spend myths.&lt;/strong&gt; Most AI usage is still employee-started and supervised during working hours, with token usage stable through the workweek and falling sharply at weekends — no evidence yet that around-the-clock ‘software factories’ have taken hold.&lt;/p&gt;
-&lt;p id="notable-stories-13"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"&gt;Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis'&lt;/a&gt; &amp;mdash; Gemini 4 Neon alongside Claude 5.5 and OpenAI&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899"&gt;Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges&lt;/a&gt; &amp;mdash; $1 salary through fiscal 2028&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/"&gt;Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides&lt;/a&gt; &amp;mdash; Up to 50,000 vehicles, from 2028&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://aidemos.atmeta.com/universal-brain/blog/"&gt;Universal Brain Model&lt;/a&gt; &amp;mdash; 113,000 hours, 35,000+ people, open&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://glass.ramp.com/news/what-every-agent-harness-is-missing"&gt;What every Agent Harness is missing&lt;/a&gt; &amp;mdash; Legible, reverse-engineerable harnesses&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://zed.dev/blog/gpui-own-repository"&gt;GPUI Has Its Own Repository&lt;/a&gt; &amp;mdash; Apache 2.0, out of Zed's repo&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://econlab.substack.com/p/ai-index-dec-2026"&gt;Addressing myths on business AI spend&lt;/a&gt; &amp;mdash; Weekday-supervised usage pattern&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/new-security-audit-skill"&gt;Open-sourcing the new security-audit skill&lt;/a&gt; &amp;mdash; Cloudflare; ~$15–$100 model spend per audit&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-tldr-2026-12-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>This Week in Rust — This Week in Rust #681</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-this-week-in-rust-681"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-this-week-in-rust-681</id>
-<published>2026-12-10T12:00:13Z</published>
-<updated>2026-12-10T12:00:13Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="rust-and-post-quantum-cryptography"&gt;&lt;strong&gt;Rust and post-quantum cryptography.&lt;/strong&gt; The Foundation section leads with “Rust, Post-Quantum Cryptography, and You” alongside an End of Year Rewind of RustConf 2026 (link-list issue; titles as published).&lt;/p&gt;
-&lt;p id="rust-in-production"&gt;&lt;strong&gt;Rust in production.&lt;/strong&gt; Observations include Rust in production from embedded systems to the cloud, a year of Apache DataSketches in Rust, moving busiest endpoints to Laravel Rust, and rewriting Shopify's storefront renderer in Rust.&lt;/p&gt;
-&lt;p id="compiler-and-runtime-work"&gt;&lt;strong&gt;Compiler and runtime work.&lt;/strong&gt; Items include making rustc faster with TPDE, a warning that Tokio users should override the default allocator, EuroRust 2026 on what's next for Rust's type system, and a KVM-to-running-VM walkthrough inside Cloud Hypervisor.&lt;/p&gt;
-&lt;p id="walkthroughs"&gt;&lt;strong&gt;Walkthroughs.&lt;/strong&gt; Tutorials cover handling business errors, writing unsafe Rust, embedded Rust from scratch, opt-in at the type level, traits, and reading the MacBook accelerometer from Rust without root or a permission prompt.&lt;/p&gt;
-&lt;p id="crate-of-the-week-rateguard"&gt;&lt;strong&gt;Crate of the week: rateguard.&lt;/strong&gt; This week's crate is rateguard, a fast distributed rate limiter, self-suggested by Vladimir Konov. No calls for testing were issued this week by Rust, Cargo, Rustup or the RFCs.&lt;/p&gt;
-&lt;p id="project-updates"&gt;&lt;strong&gt;Project updates.&lt;/strong&gt; 641 pull requests were merged in the last week across compiler, library, Cargo, rustdoc, rustfmt, Clippy and rust-analyzer. Compiler performance triage switched benchmarks to the next trait solver — better in some cases, worse in others — with 4 regressions, 10 improvements and 18 mixed results in 195 artifact comparisons; the sole approved RFC fixes a typo in RFC 2094.&lt;/p&gt;
-&lt;p id="notable-stories-14"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/"&gt;Rust, Post-Quantum Cryptography, and You&lt;/a&gt; &amp;mdash; Foundation&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://shopify.engineering/rust"&gt;Rewriting Shopify’s Storefront Renderer in Rust (2026)&lt;/a&gt; &amp;mdash; Production use&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://technop.org/blog/tpde/"&gt;Making rustc faster with TPDE&lt;/a&gt; &amp;mdash; Compiler performance&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"&gt;If you use Tokio, you should override the default allocator&lt;/a&gt; &amp;mdash; Allocator contention&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=KwaHjopoDzo"&gt;What's next for Rust's type system - lcnr | EuroRust 2026&lt;/a&gt; &amp;mdash; Video&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://andygauge.github.io/2026/12/07/writing-unsafe-rust.html"&gt;Writing unsafe Rust&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce"&gt;Reading the MacBook accelerometer from Rust, without root or a permission prompt&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/donmiro/rateguard"&gt;rateguard&lt;/a&gt; &amp;mdash; Crate of the week: fast distributed rate limiter&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-this-week-in-rust-681"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Python Weekly — Python Weekly - Issue 774</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-python-weekly-774"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-python-weekly-774</id>
-<published>2026-12-10T12:00:14Z</published>
-<updated>2026-12-10T12:00:14Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="python-doesn-t-have-to-be-slow"&gt;&lt;strong&gt;Python doesn't have to be slow.&lt;/strong&gt; Leland McInnes shows PyNNDescent, a Numba-accelerated Python vector-search library, outperforming optimized C++ implementations in search speed and index construction across most benchmarks, approaching native Rust performance via JIT compilation, memory-layout optimization, quantization and parallelism.&lt;/p&gt;
-&lt;p id="pep-440-s-messy-abstraction"&gt;&lt;strong&gt;PEP 440's messy abstraction.&lt;/strong&gt; Python's PEP 440 version specifiers contain edge cases with pre-releases, local versions and comparison operators; a pip and packaging maintainer traces more than 11 years of implementation fixes and proposes simpler version-matching rules.&lt;/p&gt;
-&lt;p id="rce-on-www-google-com"&gt;&lt;strong&gt;RCE on www.google.com.&lt;/strong&gt; Simon Koeck chained Django server-side template injection in Google Formbox into arbitrary code execution, harvesting a Datastore token and inserting a self-deleting form evaluated with eval; Google fixed the template escaping and paid a $75,000 bounty.&lt;/p&gt;
-&lt;p id="agent-harnesses-compared"&gt;&lt;strong&gt;Agent harnesses compared.&lt;/strong&gt; Maarten Grootendorst compares TinyAgent, Pi, OpenCode, Hermes and OpenClaw to show how the harness shapes an identical LLM, across memory architecture, compaction and subagents, steering, code-based orchestration and multi-channel gateways.&lt;/p&gt;
-&lt;p id="theta-a-foundation-model-of-neural-networks"&gt;&lt;strong&gt;Theta, a foundation model of neural networks.&lt;/strong&gt; Weight Space Labs' Theta is a 3-billion-parameter model trained on the weights of 50,000 neural networks to embed, reconstruct and optimize models in a shared latent space, showing 2× weight compression and up to 2.8× fewer training steps than Adam in early experiments.&lt;/p&gt;
-&lt;p id="new-projects-pick-fastapi-httpx-and-typer"&gt;&lt;strong&gt;New projects pick FastAPI, httpx and Typer.&lt;/strong&gt; PyPI dependency data from 2018 to 2026 shows newer libraries increasingly favored by new projects while established ones stick with Django, Flask, requests and Click; fewer than 3% of existing projects switched libraries in most comparisons.&lt;/p&gt;
-&lt;p id="releases"&gt;&lt;strong&gt;Releases.&lt;/strong&gt; Python 3.15.3 and 3.14.11 are out with approximately 423 and 362 fixes respectively; PyPy v8.1.1 updates its Python 2.7 and 3.12 interpreters, drops Python 3.11, and improves CPython C API compatibility.&lt;/p&gt;
-&lt;p id="notable-stories-15"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Python doesn’t have to be slow&lt;/strong&gt; &amp;mdash; PyNNDescent vs C++; no headline link in export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;PEP 440 Specifiers: A messy abstraction that took &amp;gt; 11 years to implement correctly&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;How I Found an RCE on www.google.com&lt;/strong&gt; &amp;mdash; $75,000 bounty; no headline link in export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;A Visual Guide to Agent Harnesses&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Introducing Theta. The first foundation model of neural networks&lt;/strong&gt; &amp;mdash; 3B parameters, 50,000 networks; no headline link in export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer&lt;/strong&gt; &amp;mdash; No headline link in export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Catching a blocking call in asyncio while it's still running&lt;/strong&gt; &amp;mdash; asyncio-block-detector; no headline link in export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Python 3.15.3 and 3.14.11 are out&lt;/strong&gt; &amp;mdash; ~423 and ~362 fixes; no headline link in export&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.pythonweekly.com/"&gt;Python Weekly&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-python-weekly-774"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

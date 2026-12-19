@@ -4,8 +4,77 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-biology-medicine.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-biology-medicine.xml</id>
-<updated>2026-12-17T12:00:00Z</updated>
+<updated>2026-12-18T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>STAT Morning Rounds — The strange biological 'conjectures' made by Anthropic's AI</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-stat-morning-rounds-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-stat-morning-rounds-dec-18</id>
+<published>2026-12-18T12:00:05Z</published>
+<updated>2026-12-18T12:00:05Z</updated>
+<category term="Biology/Medicine"/>
+<content type="html">&lt;p id="hawai-i-cancer-care"&gt;&lt;strong&gt;Hawai'i cancer care.&lt;/strong&gt; Angus Chen reports that cancer patients in Hawai'i often must fly to Honolulu for treatment and diagnostics and to the U.S. mainland for clinical trials, adding financial and logistical burdens to a diagnosis. The University of Hawai'i Cancer Center's new Ho'ōla Early Phase Clinical Research Center will administer early trials with local health systems, potentially easing the doctor shortage, attracting biotech interest given the population's uniqueness, and letting patients stay home — a development driven by advocacy from patients who did not live to see it.&lt;/p&gt;
+&lt;p id="sunscreen-cancer-myth"&gt;&lt;strong&gt;Sunscreen cancer myth.&lt;/strong&gt; A viral claim last summer that sunscreen causes skin cancer — it does not — linked to a real paper associating more sunscreen use with higher skin-cancer rates. Christine Mehta chronicles how that misleading take became mainstream and how real science gets twisted into health falsehoods.&lt;/p&gt;
+&lt;p id="claude-s-biological-conjectures"&gt;&lt;strong&gt;Claude's biological 'conjectures'.&lt;/strong&gt; Two years after CEO Dario Amodei predicted AI could 10X field-altering biological discoveries, Anthropic released potential discoveries from Claude: viruses possibly using eight- or 16-letter genetic codes, an unseen gene active in the human brain, giant viruses with their own gene-editing machinery, new shark smell receptors, unusual hippo antibodies, and jumping genes. Anthropic stresses these are 'conjectures' — more than hypotheses, not yet experimentally confirmed — and outside scientists were split between excitement and seeing overhyped guesses, with Yale's Farren Isaacs cautiously optimistic.&lt;/p&gt;
+&lt;p id="ai-radiology-consults"&gt;&lt;strong&gt;AI radiology consults.&lt;/strong&gt; Corbin Pomeranz warns in First Opinion that asking ChatGPT or Grok to read a scan risks confusion and unnecessary anxiety amid a radiologist shortage and long waits, and that easy chatbot access may distract from systemic solutions to that shortage.&lt;/p&gt;
+&lt;p id="hhs-holiday-time-off"&gt;&lt;strong&gt;HHS holiday time off.&lt;/strong&gt; Health Secretary Robert F. Kennedy Jr. and chief counselor Chris Klomp awarded HHS employees three extra days off between Christmas and New Year's, an unusually generous allowance that surprised staff, Margaret Manto reports.&lt;/p&gt;
+&lt;p id="jama-havana-syndrome-concern"&gt;&lt;strong&gt;JAMA 'Havana syndrome' concern.&lt;/strong&gt; After NIH Director Jay Bhattacharya said two agency papers on brain injuries among U.S. diplomats were not to be trusted — alleging manipulation by part of the intelligence community with NIH scientists — JAMA published an expression of concern over the studies it originally published, which had found no unifying cause.&lt;/p&gt;
+&lt;p id="notable-stories-6"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A paradise without cancer care&lt;/strong&gt; &amp;mdash; HubSpot tracking link returned bot-check page; Angus Chen on Hawai'i cancer care and Ho'ōla center&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A sunscreen cancer scare created by influencers&lt;/strong&gt; &amp;mdash; HubSpot tracking link unresolved; Christine Mehta on making of a health myth&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Claude 'conjectures' some very weird biology&lt;/strong&gt; &amp;mdash; HubSpot tracking links unresolved; Anthropic conjectures not yet experimentally confirmed&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Asking AI for a radiology consult? Not so fast&lt;/strong&gt; &amp;mdash; HubSpot tracking link unresolved; First Opinion by Corbin Pomeranz&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HHS workers are getting extra time off this holiday season&lt;/strong&gt; &amp;mdash; HubSpot tracking link unresolved; three extra days between Christmas and New Year's&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;JAMA expresses concern over 'Havana syndrome' investigations&lt;/strong&gt; &amp;mdash; HubSpot tracking links unresolved; expression of concern after Bhattacharya comments&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.statnews.com/"&gt;STAT Morning Rounds&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-stat-morning-rounds-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>BioSpace GenePool — FDA clears Novo's CargiSema, 1st amylin combo for weight loss</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-biospace-genepool-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-biospace-genepool-dec-18</id>
+<published>2026-12-18T12:00:06Z</published>
+<updated>2026-12-18T12:00:06Z</updated>
+<category term="Biology/Medicine"/>
+<content type="html">&lt;p id="novo-s-glemway-cleared"&gt;&lt;strong&gt;Novo's Glemway cleared.&lt;/strong&gt; The FDA cleared Novo Nordisk's Glemway, formerly CagriSema, as the first amylin combination for weight loss. Novo plans U.S. availability in January, with an initial dose costing $149 and $299 thereafter.&lt;/p&gt;
+&lt;p id="gsk-buys-clement"&gt;&lt;strong&gt;GSK buys Clement.&lt;/strong&gt; GSK is acquiring Clement Therapeutics for up to $1.4B, gaining bispecific antibody CMT-133, which targets underlying inflammation in respiratory conditions such as asthma and COPD, to bolster its respiratory pipeline.&lt;/p&gt;
+&lt;p id="zealand-suspends-gip-trial"&gt;&lt;strong&gt;Zealand suspends GIP trial.&lt;/strong&gt; Zealand Pharma paused a Phase 1 study of ZP6590, a long-acting GIP agonist designed to pair with other peptides, for 'strategic reasons' per a federal database, following lukewarm obesity readouts for its other assets.&lt;/p&gt;
+&lt;p id="stocks-to-watch-in-2027"&gt;&lt;strong&gt;Stocks to watch in 2027.&lt;/strong&gt; After a strong biotech year, analysts pick five biopharma stocks to watch in 2027, ranging from Eli Lilly to Ultragenyx.&lt;/p&gt;
+&lt;p id="more-news-roundup"&gt;&lt;strong&gt;More news roundup.&lt;/strong&gt; Headlines include EyePoint and Adicet Bio layoffs and two professionals' layoff stories; kidney cancer as a 'gating event' for Merck and Moderna's mRNA vaccine while a bladder-cancer trial continues; Airfield raising $285M around an I&amp;I bispecific licensed from a China biotech; C-suite shakeups across biopharma; and J&amp;J's trispecific driving a 100% overall response rate in multiple myeloma. Sponsored/partner items were excluded.&lt;/p&gt;
+&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Novo gains FDA clearance for Glemway, the first amylin combo for weight loss&lt;/strong&gt; &amp;mdash; No article href in email export; $149 initial dose, $299 thereafter, January U.S. launch&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GSK buys Clement for up to $1.4B to bolster respiratory pipeline&lt;/strong&gt; &amp;mdash; No article href in email export; bispecific CMT-133 for asthma/COPD&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zealand suspends long-acting GIP trial for 'strategic reasons'&lt;/strong&gt; &amp;mdash; No article href in email export; Phase 1 ZP6590 paused&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;5 biopharma stocks to watch in 2027&lt;/strong&gt; &amp;mdash; No article href in email export; Eli Lilly to Ultragenyx&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Airfield takes off with $285M, I&amp;amp;I bispecific licensed from China biotech&lt;/strong&gt; &amp;mdash; Headline only, no href in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;J&amp;amp;J's trispecific drives 100% overall response rate in multiple myeloma&lt;/strong&gt; &amp;mdash; Headline only, no href in export&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.biospace.com/"&gt;BioSpace GenePool&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-biospace-genepool-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>BioPharma Dive — Dec. 18 - Biotech’s top co-investors, an obesity drug price war and Genmab’s big year</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-biopharma-dive-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-biopharma-dive-dec-18</id>
+<published>2026-12-18T12:00:07Z</published>
+<updated>2026-12-18T12:00:07Z</updated>
+<category term="Biology/Medicine"/>
+<content type="html">&lt;p id="biotech-co-investors-in-charts"&gt;&lt;strong&gt;Biotech co-investors in charts.&lt;/strong&gt; BioPharma Dive tracked 26 prolific venture firms over six years and visualized which investors most frequently join forces; RA Capital Management, involved in 184 of 842 funding rounds tracked since 2021, figures in many of the most frequent co-pairings in the updated funding tracker.&lt;/p&gt;
+&lt;p id="novo-undercuts-lilly-on-obesity-price"&gt;&lt;strong&gt;Novo undercuts Lilly on obesity price.&lt;/strong&gt; Glemway, FDA-approved Thursday, could not match Lilly's Zepbound in a high-stakes head-to-head trial, so Novo hopes a lower price will win market share.&lt;/p&gt;
+&lt;p id="genmab-s-potential-turnaround"&gt;&lt;strong&gt;Genmab's potential turnaround.&lt;/strong&gt; Genmab's revenue is mostly royalties, but three 'landmark' trial readouts have triggered what could be a blockbuster shift from royalties to clinical riches.&lt;/p&gt;
+&lt;p id="tenaya-eyepoint-merck-and-pfizer-roundup"&gt;&lt;strong&gt;Tenaya, EyePoint, Merck and Pfizer roundup.&lt;/strong&gt; Tenaya aims to partner/offload two heart-disease gene therapies ready for pivotal testing and EyePoint is cutting more staff; elsewhere Merck boosted the case for its cholesterol pill and Pfizer again tapped Novavax vaccine technology.&lt;/p&gt;
+&lt;p id="moderna-merck-bladder-cancer-signal"&gt;&lt;strong&gt;Moderna–Merck bladder-cancer signal.&lt;/strong&gt; Intismeran cleared an interim study threshold in bladder cancer, suggesting the mRNA vaccine could be useful beyond melanoma and adding billions to both companies' stock prices.&lt;/p&gt;
+&lt;p id="what-we-re-reading"&gt;&lt;strong&gt;What We're Reading.&lt;/strong&gt; Bloomberg Law on the FDA acting chief saying she won't impose vaccine views on the agency; The Washington Post on brain cells in space possibly holding secrets to new Alzheimer's treatments; and MIT Technology Review on why people aren't always onboard with longevity research. Sponsored Content and custom-content library items were excluded.&lt;/p&gt;
+&lt;p id="notable-stories-8"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;This week in charts: Which biotech VCs team up the most?&lt;/strong&gt; &amp;mdash; No article href in email export; 26 firms tracked over six years&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Biotech startups are built on venture capital. Track funding rounds here.&lt;/strong&gt; &amp;mdash; No article href in export; RA Capital in 184 of 842 rounds since 2021&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab's future&lt;/strong&gt; &amp;mdash; No article href in export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tenaya to offload gene therapy work; EyePoint cuts more staff&lt;/strong&gt; &amp;mdash; No article href in export; news roundup&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Moderna, Merck vaccine shows 'early signal' of activity in bladder cancer&lt;/strong&gt; &amp;mdash; No article href in export; intismeran interim threshold cleared&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.bloomberglaw.com/health-law-and-business/fda-acting-chief-says-she-wont-impose-vaccine-views-on-agency"&gt;FDA Acting Chief Says She Won't Impose Vaccine Views on Agency&lt;/a&gt; &amp;mdash; Bloomberg Law, via What We're Reading favicon domain parameter&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.washingtonpost.com/health/2026/12/16/brain-cells-space-may-hold-secret-new-alzheimers-treatments/"&gt;Brain cells in space may hold the secret to new Alzheimer's treatments&lt;/a&gt; &amp;mdash; The Washington Post, via What We're Reading favicon domain parameter&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.biopharmadive.com/"&gt;BioPharma Dive&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-biopharma-dive-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>STAT Morning Rounds — The outrageous ways health insurers pad their bottom lines</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-stat-morning-rounds-dec-17"/>
@@ -482,94 +551,5 @@
 &lt;li&gt;&lt;strong&gt;Sanofi departs oncology, neurology as new CEO’s vision comes into focus&lt;/strong&gt; &amp;mdash; More News headline&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.biospace.com"&gt;BioSpace GenePool&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#full-biospace-genepool-dec-11"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>STAT Morning Rounds — How AI could reshape IVF treatments</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-stat-morning-rounds-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-stat-morning-rounds-dec-10</id>
-<published>2026-12-10T12:00:08Z</published>
-<updated>2026-12-10T12:00:08Z</updated>
-<category term="Biology/Medicine"/>
-<content type="html">&lt;p id="bhattacharya-on-running-nih"&gt;&lt;strong&gt;Bhattacharya on running NIH.&lt;/strong&gt; NIH Director Jay Bhattacharya vowed Wednesday to step down if political pressure prevented him from making space for scientists to do their best work, amid Trump administration efforts including federal officials weighing in on individual grants, OMB holding up NIH policy documents, and a proposed rewrite of a bedrock federal-contracts policy.&lt;/p&gt;
-&lt;p id="health-ai-oversight-puzzle"&gt;&lt;strong&gt;Health AI oversight puzzle.&lt;/strong&gt; White House, FDA, and Utah officials at a Salt Lake City panel did not resolve whether "AI doctor" products performing clinical tasks autonomously should be regulated by states or the FDA, and clarity is unlikely soon.&lt;/p&gt;
-&lt;p id="earlier-measles-vaccination-for-infants"&gt;&lt;strong&gt;Earlier measles vaccination for infants.&lt;/strong&gt; The American Academy of Pediatrics recommended considering MMR vaccination at 6 to 11 months for babies living in or traveling to outbreak areas, and possibly for long-distance domestic travel, after nearly 7,000 U.S. measles cases in 2026, almost all in unvaccinated people or those with uncertain history.&lt;/p&gt;
-&lt;p id="down-syndrome-and-alzheimer-s-trials"&gt;&lt;strong&gt;Down syndrome and Alzheimer's trials.&lt;/strong&gt; People with Down syndrome have a more than 90% chance of developing Alzheimer's and Alzheimer's is the leading cause of death over 35 in this population, yet they were excluded from research for decades; an NIH-funded trial and startup efforts now target slowing cognitive decline specifically in Down syndrome patients.&lt;/p&gt;
-&lt;p id="ai-sperm-selection-for-ivf"&gt;&lt;strong&gt;AI sperm selection for IVF.&lt;/strong&gt; The BAIBYS automated AI-and-robotics system independently selected and isolated sperm with 95% agreement with a human expert at Hôpital des Diaconesses in Paris, leading to two embryos and one pregnancy; mother and child were well three months after the September delivery. Up to 96% of sperm in a typical sample are abnormal.&lt;/p&gt;
-&lt;p id="mouse-pregnancy-in-a-dish"&gt;&lt;strong&gt;Mouse pregnancy in a dish.&lt;/strong&gt; Two teams — one in China and another in the U.S. and Israel — reproduced a mouse pregnancy from fertilization until organ formation in a dish, clearing the implantation barrier, according to preprints posted to bioRxiv last month; near-term value is insight into early development and prenatal disease origins.&lt;/p&gt;
-&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;'Everyone in town thinks that they should run the NIH instead of me'&lt;/strong&gt; &amp;mdash; Bhattacharya interview&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight&lt;/strong&gt; &amp;mdash; Utah panel&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Experts update measles vaccination recs for infants&lt;/strong&gt; &amp;mdash; AAP; nearly 7,000 U.S. cases in 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;90%: Down syndrome and Alzheimer's research&lt;/strong&gt; &amp;mdash; NIH-funded trial&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AI is coming for your sperm&lt;/strong&gt; &amp;mdash; BAIBYS; 95% agreement with human expert&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"&gt;The miracle of life — in a dish&lt;/a&gt; &amp;mdash; Mouse embryos to organ formation&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.statnews.com"&gt;STAT Morning Rounds&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-stat-morning-rounds-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BioPharma Dive — Dec. 10 - Bristol’s end-of-year buyout, a shelved Alzheimer’s drug and an Argenx threat</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-biopharma-dive-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-biopharma-dive-dec-10</id>
-<published>2026-12-10T12:00:09Z</published>
-<updated>2026-12-10T12:00:09Z</updated>
-<category term="Biology/Medicine"/>
-<content type="html">&lt;p id="bristol-to-buy-halia-for-1-8b"&gt;&lt;strong&gt;Bristol to buy Halia for $1.8B.&lt;/strong&gt; Bristol Myers' first purchase since late last year, described by one analyst as "savvy," complements its lucrative existing franchise for myelodysplastic syndromes.&lt;/p&gt;
-&lt;p id="voyager-shelves-alzheimer-s-drug"&gt;&lt;strong&gt;Voyager shelves Alzheimer's drug.&lt;/strong&gt; VY7523, a tau-directed antibody, didn't slow growth of brain lesions, forcing Voyager to halt development and focus on a gene therapy that has just entered human testing.&lt;/p&gt;
-&lt;p id="dianthus-challenges-argenx"&gt;&lt;strong&gt;Dianthus challenges Argenx.&lt;/strong&gt; New results suggested to some analysts that Dianthus' autoimmune therapy could be superior to a closely watched Argenx medicine; elsewhere Cytokinetics sank on a partnership deal, a biotech's shares collapsed, and GSK formed a major academic alliance.&lt;/p&gt;
-&lt;p id="china-licensing-tracker-updated"&gt;&lt;strong&gt;China licensing tracker updated.&lt;/strong&gt; Sobi could pay Suzhou Ribo Life Science up to $4.4 billion in a broad alliance involving as many as 10 nucleic acid-based drugs for an array of diseases.&lt;/p&gt;
-&lt;p id="sanofi-r-d-reset"&gt;&lt;strong&gt;Sanofi R&amp;D reset.&lt;/strong&gt; Sanofi is trimming about a fifth of its clinical research, won't pursue new investments in common brain diseases, and plans to accelerate China dealmaking, executives told analysts Wednesday.&lt;/p&gt;
-&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Bristol to buy Halia for $1.8B in bid for a better blood disease drug&lt;/strong&gt; &amp;mdash; Myelodysplastic syndromes franchise&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Voyager shelves tau-targeting Alzheimer’s drug following disappointing results&lt;/strong&gt; &amp;mdash; VY7523 halted&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Dianthus challenges Argenx; Cytokinetics sinks on partnership deal&lt;/strong&gt; &amp;mdash; News roundup&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Drugs from China are reshaping biotech. Track the licensing deals here.&lt;/strong&gt; &amp;mdash; Sobi/Ribo up to $4.4B&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Sanofi cuts down drug pipeline in an ‘R&amp;amp;D reset’&lt;/strong&gt; &amp;mdash; About a fifth of clinical research trimmed&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices"&gt;As drug prices spiral higher, patients face sobering choices&lt;/a&gt; &amp;mdash; What We're Reading (NPR)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03918-y"&gt;China is the global leader in clinical trials — and it’s changing what drugs get made&lt;/a&gt; &amp;mdash; What We're Reading (Nature)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.theatlantic.com/health/2026/12/great-estrogen-squeeze/689689/"&gt;The Great Estrogen Squeeze&lt;/a&gt; &amp;mdash; What We're Reading (The Atlantic)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.biopharmadive.com"&gt;BioPharma Dive&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-biopharma-dive-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BioSpace GenePool — 'Same franchise, new blood': BMS buys Halia for $1.8B</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-biospace-genepool-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-biospace-genepool-dec-10</id>
-<published>2026-12-10T12:00:10Z</published>
-<updated>2026-12-10T12:00:10Z</updated>
-<category term="Biology/Medicine"/>
-<content type="html">&lt;p id="bms-buys-halia-for-1-8b"&gt;&lt;strong&gt;BMS buys Halia for $1.8B.&lt;/strong&gt; Bristol Myers Squibb's acquisition of Halia Therapeutics brings a new myelodysplastic syndromes program to complement its Reblozyl franchise.&lt;/p&gt;
-&lt;p id="voyager-drops-alzheimer-s-asset"&gt;&lt;strong&gt;Voyager drops Alzheimer's asset.&lt;/strong&gt; VY7523 engaged its target, lowering tau in cerebrospinal fluid by over 70%, but failed to slow pathological tau accumulation in an early-stage trial — a result H.C. Wainwright called a "biomarker disconnect."&lt;/p&gt;
-&lt;p id="sobi-ribo-sirna-deal"&gt;&lt;strong&gt;Sobi-Ribo siRNA deal.&lt;/strong&gt; Sobi pays $100M for access to Ribocure Pharmaceuticals' siRNA assets in a deal that could reach $4.4 billion across 10 programs in hematology, nephrology, and cardiometabolic disease.&lt;/p&gt;
-&lt;p id="sanofi-r-d-revamp"&gt;&lt;strong&gt;Sanofi R&amp;D revamp.&lt;/strong&gt; Sanofi will examine its global footprint under a newly announced R&amp;D restructure building a "home for drug hunters"; it is not sharing news of any layoffs at this time, but its footprint could change dramatically.&lt;/p&gt;
-&lt;p id="more-news-headlines"&gt;&lt;strong&gt;More news headlines.&lt;/strong&gt; Kiniksa bets up to $750M for AC Immune's oral NLRP3 inhibitors; the rare epilepsy space ramps up as Jazz, Xenon, and others present data at AES; and an SEC ruling gives biopharma dealmakers a new play, the CVR spin.&lt;/p&gt;
-&lt;p id="notable-stories-11"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Kiniksa bets up to $750M for AC Immune’s oral NLRP3 inhibitors&lt;/strong&gt; &amp;mdash; More News&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rare epilepsy space ramps up as Jazz, Xenon, more present data at AES&lt;/strong&gt; &amp;mdash; More News&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;SEC ruling gives biopharma dealmakers a new play: the CVR spin&lt;/strong&gt; &amp;mdash; More News&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.biospace.com"&gt;BioSpace GenePool&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-biospace-genepool-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review The Checkup — Is AI making IVF worse?</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-checkup-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-checkup-dec-10</id>
-<published>2026-12-10T12:00:11Z</published>
-<updated>2026-12-10T12:00:11Z</updated>
-<category term="Biology/Medicine"/>
-<content type="html">&lt;p id="is-ai-making-ivf-worse"&gt;&lt;strong&gt;Is AI making IVF worse?&lt;/strong&gt; AI and automation are being explored to screen sperm, analyze eggs, aid fertilization, and personalize fertility treatment, with supporters hoping for more effective, cheaper, more consistent IVF — but whether AI improves outcomes is unproven, and it might be making them worse, per the Progress Educational Trust annual conference in London.&lt;/p&gt;
-&lt;p id="ivy-embryo-tool-failed-its-trial"&gt;&lt;strong&gt;Ivy embryo tool failed its trial.&lt;/strong&gt; Christos Venetis's AI tool Ivy looked "suspiciously good" at predicting pregnancy from embryo videos, but in a randomized trial of 1,066 people pregnancy rates were 46.5% with the tool versus 48.2% without it, and non-inferiority to human embryologists could not be proven.&lt;/p&gt;
-&lt;p id="biocreep-risk"&gt;&lt;strong&gt;'Biocreep' risk.&lt;/strong&gt; Repeatedly adopting tools shown only to be non-inferior within a slim margin could ratchet efficacy downward: after a few such steps, Venetis warned, "you actually end up with an AI model that is significantly inferior to [what you started with]."&lt;/p&gt;
-&lt;p id="chatbot-fertility-hallucinations"&gt;&lt;strong&gt;Chatbot fertility hallucinations.&lt;/strong&gt; In an unpublished study, 15 bots asked prospective-patient questions about pregnancy chances had an 85% hallucination rate, seeming to pull numbers out of thin air.&lt;/p&gt;
-&lt;p id="women-s-health-model-comparison"&gt;&lt;strong&gt;Women's-health model comparison.&lt;/strong&gt; Helen O'Neill said her team's model, trained on data from close to a million women plus evidence-weighted published research, doesn't make things up, while Google's Mistral and Anthropic's Claude made up evidence 59% and 83% of the time respectively when asked about women's health symptoms in a comparison study.&lt;/p&gt;
-&lt;p id="automation-leaders-urge-caution"&gt;&lt;strong&gt;Automation leaders urge caution.&lt;/strong&gt; Jacques Cohen of Conceivable Life Sciences, which aims to automate almost the entire IVF process and has had success at a clinic in Mexico, repeatedly cautioned that improved outcomes have not been proven: "We are still very early days."&lt;/p&gt;
-&lt;p id="notable-stories-12"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Is AI making IVF worse?&lt;/strong&gt; &amp;mdash; The Checkup essay; biocreep&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"&gt;Mouse embryos have been grown outside the body up to organ development (STAT)&lt;/a&gt; &amp;mdash; From around the web&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nature.com/articles/d41586-026-03969-1"&gt;NIH proposes funded scientists make findings freely accessible on preprint servers (Nature)&lt;/a&gt; &amp;mdash; From around the web&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.propublica.org/article/health-misinformation-spread-cdc-hhs-trump"&gt;HHS system to counter misinformation dismantled under Trump administration (ProPublica)&lt;/a&gt; &amp;mdash; From around the web&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/"&gt;Smoking cannabis “probably” causes cancer, WHO says (Reuters)&lt;/a&gt; &amp;mdash; From around the web&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857327"&gt;A year after Australia's social-media age restrictions, many teenagers still have accounts (JAMA Pediatrics)&lt;/a&gt; &amp;mdash; From around the web&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com"&gt;MIT Technology Review The Checkup&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-mit-checkup-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

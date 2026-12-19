@@ -4,8 +4,129 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-ai-tech.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-ai-tech.xml</id>
-<updated>2026-12-17T12:00:00Z</updated>
+<updated>2026-12-18T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>The Rundown AI — 🧬 Claude digs up biology’s hidden secrets</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-the-rundown-ai-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-the-rundown-ai-dec-18</id>
+<published>2026-12-18T12:00:00Z</published>
+<updated>2026-12-18T12:00:00Z</updated>
+<category term="AI/Tech"/>
+<content type="html">&lt;p id="anthropic-shares-claude-s-biology-discoveries"&gt;&lt;strong&gt;Anthropic shares Claude's biology discoveries.&lt;/strong&gt; Anthropic published an open catalog of 270 candidate molecular-biology discoveries surfaced by Claude agents combing public data — about 2.3M raw leads narrowed through agent critique and literature checks to ~60K reviewed and 270 final conjectures — and is offering up to $100M in grants ($120K cash plus $100K in Claude credits per conjecture) for researchers to test them. Highlights include FRIDGE, a possible family of DNA-cutting enzymes for gene editing; cells stitching back RNA scraps shredded by antiviral defense into odd protein bits that could contribute to autoimmune disease; a go-to mouse cancer model possibly being four unrelated tumors; a 'noncoding' brain gene possibly making a tiny protein; and bacteria possibly editing the DNA of moths they live in. Anthropic's lab has early support for four so far; if even a fraction hold up, biology could follow math as AI's next breakthrough domain.&lt;/p&gt;
+&lt;p id="rowan-s-corner-connect-your-apps"&gt;&lt;strong&gt;Rowan's Corner: connect your apps.&lt;/strong&gt; Beginner tip #4 explains chatbot plugins connecting tools like Granola, Notion, Gmail, Calendar and Drive so the assistant finds context automatically instead of copy-paste, with a caution to get company approval before connecting work email or sensitive data. Rowan's test — building 2027 goals from connected data — surfaced that summer step counts tracked lower resting heart rate and higher HRV, yielding a 10k-steps-daily goal.&lt;/p&gt;
+&lt;p id="better-ai-drafts-with-five-questions"&gt;&lt;strong&gt;Better AI drafts with five questions.&lt;/strong&gt; The AI-training guide has the model ask five sequential questions before drafting a teammate handoff, using only the answers; the worked example shows the fifth question catching an approval condition that could have sent an unapproved poster to print, with a first-line test — if a teammate reads only the opening sentence, could they do the wrong thing?&lt;/p&gt;
+&lt;p id="u-s-kill-switch-for-smuggled-ai-chips"&gt;&lt;strong&gt;U.S. 'kill switch' for smuggled AI chips.&lt;/strong&gt; Commerce Secretary Howard Lutnick told senators a rule expected within a month would require chipmakers like Nvidia to remotely shut down export-restricted chips that turn up in China, with software 'like the equivalent of a GPS' making chips 'brick and shut down.' Nvidia's security chief said in 2025 its GPUs 'should not have kill switches,' though it now requires non-U.S. cloud providers to run its location-tracking tool; the Rundown notes the rule could slow smuggling but also scare foreign buyers and accelerate China's own chip push.&lt;/p&gt;
+&lt;p id="quick-hits-and-tools"&gt;&lt;strong&gt;Quick hits and tools.&lt;/strong&gt; A reader built a live YouTube tracker widget with Claude for an AI Christmas short (230K+ views in four days); trending tools include Gemini Titanium, Perplexity for Engineering, Inkling Interaction, and Meta's Muse Video 2 &amp; Image 2. Everything else: Anthropic's Claude Quick Write dictation and live voice translation in 50 languages; Google's open on-device EmbeddingGemma for Biomedicine; a Stanford student using GPT-6.3 Astra to reconstruct 109 pages of shredded Epstein-file documents; OpenAI's Jony Ive-designed $300+ AI speaker slipping to March/April 2027; and Jeff Dean, Yann LeCun, Andrew Ng and others signing an open letter against the TRACE Act. Sponsor blocks (Pave, CData, MyCo) were excluded; the Rundown breaks next week, returning Dec. 28.&lt;/p&gt;
+&lt;p id="notable-stories"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Beginner AI tip #4: Connect your apps&lt;/strong&gt; &amp;mdash; Beehiiv tracking links unresolved; Rowan's Corner plugins tip&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Get better AI drafts with five questions&lt;/strong&gt; &amp;mdash; No direct article href resolved; AI-training guide in issue&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;U.S. plans 'kill switch' for AI chips smuggled to China&lt;/strong&gt; &amp;mdash; Beehiiv tracking link returned 403; Lutnick Senate testimony&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Steve built a live YouTube video tracker with Claude&lt;/strong&gt; &amp;mdash; Beehiiv tracking link unresolved; community workflow of the day&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.therundown.ai/"&gt;The Rundown AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-the-rundown-ai-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>TLDR AI — Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-tldr-ai-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-tldr-ai-dec-18</id>
+<published>2026-12-18T12:00:01Z</published>
+<updated>2026-12-18T12:00:01Z</updated>
+<category term="AI/Tech"/>
+<content type="html">&lt;p id="mistral-5-nano-and-flash-mistral-previewed-two"&gt;&lt;b&gt;Mistral 5 Nano and Flash.&lt;/b&gt; Mistral previewed two open-weight models developed with Nvidia; Flash scores 40.4 on the Artificial Analysis Intelligence Index at $0.21 per million input tokens and $0.60 per million output tokens.&lt;/p&gt;
+&lt;p id="inkling-interaction-thinking-machines-real-time-model"&gt;&lt;b&gt;Inkling Interaction.&lt;/b&gt; Thinking Machines' real-time model follows what a user is seeing, saying and doing, can interject or stay quiet, and runs background tasks while continuing to listen and speak.&lt;/p&gt;
+&lt;p id="after-an-agent-pr-merges-agent-pull-requests"&gt;&lt;b&gt;After an agent PR merges.&lt;/b&gt; Agent pull requests needed fixes more often than human ones (13.7% bad merges vs 7%), largely because they are bigger (29% over 500 lines vs 15%); human review showed no significant defect reduction, while passing CI helped slightly.&lt;/p&gt;
+&lt;p id="neon-vs-opus-devin-found-google-s-gemini-4"&gt;&lt;b&gt;Neon vs Opus.&lt;/b&gt; Devin found Google's Gemini 4 Neon gave a better user experience than Opus 5.5 despite similar coding benchmarks — better task completion and scope discipline, while Opus excelled at verification and UI work — pointing to multi-model architectures.&lt;/p&gt;
+&lt;p id="mapping-ai-evaluation-a-hugging-face-interactive-rolodex"&gt;&lt;b&gt;Mapping AI evaluation.&lt;/b&gt; A Hugging Face interactive Rolodex lists 72 evaluation organizations; embedded model access remains concentrated with developers like Anthropic and OpenAI and firms in the US and UK, while open weights and public benchmarks enable broader third-party scrutiny.&lt;/p&gt;
+&lt;p id="perplexity-for-engineering-perplexity-launched-a-coding"&gt;&lt;b&gt;Perplexity for Engineering.&lt;/b&gt; Perplexity launched a coding agent that works across local machines, remote servers and the cloud.&lt;/p&gt;
+&lt;p id="meta-muse-realtime-voice-meta-released-a-speech-to-speech"&gt;&lt;b&gt;Meta Muse Realtime Voice.&lt;/b&gt; Meta released a speech-to-speech model for voice agents that keeps the conversation going while a Muse text model or the developer's own agent works in the background.&lt;/p&gt;
+&lt;p id="smolswarm-hugging-face-s-open-recipe-trains-agents-to"&gt;&lt;b&gt;SmolSwarm.&lt;/b&gt; Hugging Face's open recipe trains agents to collaborate via a shared message board, fine-tuning Qwen3.5-9B on transcripts of its own successful teamwork.&lt;/p&gt;
+&lt;p id="claude-conjectures-anthropic-published-an-open-catalog-of"&gt;&lt;b&gt;Claude Conjectures.&lt;/b&gt; Anthropic published an open catalog of several hundred biology ideas found by teams of Claude agents in public genomics data, each with strong supporting evidence awaiting experimental confirmation.&lt;/p&gt;
+&lt;p id="grok-roadmap-grok-4-8-is-due-next-week"&gt;&lt;b&gt;Grok roadmap.&lt;/b&gt; Grok 4.8 is due next week and 4.9 in three to four weeks; the following 1.7T model starts training Christmas Eve with double Grok 4.9's context length.&lt;/p&gt;
+&lt;p id="quick-links-salesforce-s-koa-decisions-preview-topped-the"&gt;&lt;b&gt;Quick links.&lt;/b&gt; Salesforce's Koa Decisions (Preview) topped the Artificial Analysis Decision Index v2.1 at 81; Stability introduced trainable Signature audio models; Claude desktop gained dictation into almost any app; Hermes Mobile controls a Hermes agent from a phone; and Google's Antigravity build hints at a Gemini Helium model.&lt;/p&gt;
+&lt;p id="notable-stories-2"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://mistral.ai/news/mistral-5/"&gt;Mistral 5. Nano and Flash&lt;/a&gt; &amp;mdash; Open-weight previews with Nvidia; Flash 40.4 Intelligence Index&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thinkingmachines.ai/news/inkling-interaction/"&gt;Inkling Interaction&lt;/a&gt; &amp;mdash; Real-time model that watches, listens and runs background tasks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"&gt;What happens after an agent pull request merges&lt;/a&gt; &amp;mdash; 13.7% bad merges for agent PRs vs 7% human&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://devin.ai/blog/neon-vs-opus"&gt;Neon vs Opus: we measured what benchmarks can't tell you&lt;/a&gt; &amp;mdash; Gemini 4 Neon UX beats Opus 5.5 in Devin's harness&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/blog/mapping-evaluation-ecosystem"&gt;Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness&lt;/a&gt; &amp;mdash; 72 evaluation organizations mapped&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"&gt;Perplexity for Engineering&lt;/a&gt; &amp;mdash; Coding agent across local, remote and cloud&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://research.meta.ai/blog/muse-realtime-voice"&gt;Meta's Muse Realtime Voice&lt;/a&gt; &amp;mdash; Speech-to-speech model for voice agents&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/blog/smolswarm"&gt;SmolSwarm: learning to collaborate through self-distillation&lt;/a&gt; &amp;mdash; Agents trained on their own successful teamwork&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Grok 1.7T is in RL&lt;/strong&gt; &amp;mdash; Tracking link did not resolve; Grok 4.8/4.9 roadmap&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"&gt;Salesforce Koa Decisions tops Artificial Analysis Decision Index v2.1&lt;/a&gt; &amp;mdash; Preview decision model scoring 81&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://stability.ai/news-updates/introducing-stable-audio-signature-models"&gt;Make an audio model yours: Introducing Signature Models&lt;/a&gt; &amp;mdash; Audio models trained on reference styles&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://claude.com/resources/articles/talk-instead-of-type"&gt;Claude Brings Voice to More Apps and Languages&lt;/a&gt; &amp;mdash; Desktop dictation into almost any app&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hermesagent.com/mobile"&gt;Hermes Mobile&lt;/a&gt; &amp;mdash; Control a Hermes agent from a phone&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/"&gt;Google prepares Gemini Helium and Antigravity Agents menu&lt;/a&gt; &amp;mdash; Helium model spotted in Antigravity build&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/ai"&gt;TLDR AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-tldr-ai-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>MIT Technology Review — The Download — Longevity seekers are usually the bad guys. One couple wants to flip the script.</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-mit-technology-review-the-download-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-mit-technology-review-the-download-dec-18</id>
+<published>2026-12-18T12:00:02Z</published>
+<updated>2026-12-18T12:00:02Z</updated>
+<category term="AI/Tech"/>
+<content type="html">&lt;p id="longevity-s-hollywood-makeover-maria-entraigues-alan-and"&gt;&lt;b&gt;Longevity's Hollywood makeover.&lt;/b&gt; Maria Entraigues Alan and Gary Alan are introducing filmmakers and screenwriters to aging researchers, hoping to recast people pursuing healthy life extension from villains into heroes — though not everyone is convinced.&lt;/p&gt;
+&lt;p id="anthropic-s-100-million-biology-bet-anthropic-is-offering"&gt;&lt;b&gt;Anthropic's $100 million biology bet.&lt;/b&gt; Anthropic is offering $100 million to test biology ideas its Claude agents generated — tens of thousands in two months, from shark smell genes to new DNA-cutting enzymes — while critics say academic labs are left to do the hard part.&lt;/p&gt;
+&lt;p id="lutnick-and-the-nvidia-chips-commerce-secretary-howard"&gt;&lt;b&gt;Lutnick and the Nvidia chips.&lt;/b&gt; Commerce Secretary Howard Lutnick expects Alice Huang to be indicted “very soon” over chips reaching China, though the attorney general says he knows of no charges; Lutnick blamed cabinet colleagues and called for bricking diverted chips.&lt;/p&gt;
+&lt;p id="tiktok-s-record-eu-fine-the-eu-fined-tiktok"&gt;&lt;b&gt;TikTok's record EU fine.&lt;/b&gt; The EU fined TikTok a record $2 billion for addictive design — more than double all previous DSA fines combined — ordering it to disable infinite scroll and block kids at night.&lt;/p&gt;
+&lt;p id="house-democrats-ai-plan-democrats-unveiled-proposals-to"&gt;&lt;b&gt;House Democrats' AI plan.&lt;/b&gt; Democrats unveiled proposals to tax and regulate AI, including model reviews, data-centre rules and new taxes, amid divided state and congressional approaches.&lt;/p&gt;
+&lt;p id="state-department-offline-the-state-department-took-systems"&gt;&lt;b&gt;State Department offline.&lt;/b&gt; The State Department took systems offline after a possible hack, following a wave of attacks exploiting a Microsoft flaw.&lt;/p&gt;
+&lt;p id="new-york-regulates-amazon-deliveries-new-york-city"&gt;&lt;b&gt;New York regulates Amazon deliveries.&lt;/b&gt; New York City became the first US city to limit Amazon's control over its delivery drivers; Amazon claims it could add up to $5 to every order.&lt;/p&gt;
+&lt;p id="spacex-s-first-grok-wrongful-death-suit-a-man-s-family"&gt;&lt;b&gt;SpaceX's first Grok wrongful-death suit.&lt;/b&gt; A man's family says Grok fueled his betting addiction and suicide.&lt;/p&gt;
+&lt;p id="meta-s-data-center-vs-permitting-law-meta-s-data-center"&gt;&lt;b&gt;Meta's data center vs permitting law.&lt;/b&gt; Meta's data-center plan is testing Congress's new permitting law, with critics warning locals could end up paying for its gas plants.&lt;/p&gt;
+&lt;p id="cds-and-a-pristine-galaxy-gen-z-listeners"&gt;&lt;b&gt;CDs and a pristine galaxy.&lt;/b&gt; Gen Z listeners are sending CD sales surging as they seek to own music and spend less time online, while a newly found “pristine galaxy” challenges assumptions about how heavy elements spread during star formation.&lt;/p&gt;
+&lt;p id="food-out-of-thin-air-biotech-startups-are"&gt;&lt;b&gt;Food out of thin air.&lt;/b&gt; Biotech startups are replicating soil bacteria that turn carbon dioxide into nutritious “air protein,” aiming to cut farming emissions and possibly disrupt agriculture.&lt;/p&gt;
+&lt;p id="notable-stories-3"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"&gt;Longevity seekers are usually the bad guys. One couple wants to flip the script.&lt;/a&gt; &amp;mdash; Pitching longevity science to Hollywood&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"&gt;Anthropic is offering $100 million to test Claude's biology ideas&lt;/a&gt; &amp;mdash; Tens of thousands of agent-generated ideas&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html"&gt;Howard Lutnick expects Alice Huang to be indicted “very soon”&lt;/a&gt; &amp;mdash; Nvidia chips reaching China&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"&gt;The EU has fined TikTok a record $2 billion for addictive design&lt;/a&gt; &amp;mdash; Infinite scroll and night-time kid blocks ordered&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250"&gt;House Democrats have unveiled plans to tax and regulate AI&lt;/a&gt; &amp;mdash; Model reviews, data-centre rules, new taxes&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/"&gt;The State Department took systems offline after a possible hack&lt;/a&gt; &amp;mdash; Follows attacks exploiting a Microsoft flaw&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.politico.com/news/2026/12/17/nyc-becomes-first-american-city-to-regulate-amazon-delivery-operations-01218893"&gt;New York has become the first US city to regulate Amazon deliveries&lt;/a&gt; &amp;mdash; Limits Amazon's control over drivers&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"&gt;SpaceX is facing its first wrongful-death lawsuit over Grok&lt;/a&gt; &amp;mdash; Family says Grok fueled betting addiction&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"&gt;Meta's data center plan is testing Congress's new permitting law&lt;/a&gt; &amp;mdash; Locals may pay for gas plants, critics say&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"&gt;Gen Z is sending CD sales surging&lt;/a&gt; &amp;mdash; Young listeners want to own music&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/"&gt;A new “pristine galaxy” is upending ideas about star formation&lt;/a&gt; &amp;mdash; Challenges heavy-element spread assumptions&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.technologyreview.com/2024/10/21/1105171/air-protein-biotech-solar-foods-novonutrients-alternative-protein/"&gt;These companies are creating food out of thin air&lt;/a&gt; &amp;mdash; Carbon-guzzling bacteria make air protein&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/newsletters/the-download/"&gt;MIT Technology Review — The Download&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-mit-technology-review-the-download-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Latent Space — The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-latent-space-databricks-unity-ontology-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-latent-space-databricks-unity-ontology-dec-18</id>
+<published>2026-12-18T12:00:03Z</published>
+<updated>2026-12-18T12:00:03Z</updated>
+<category term="AI/Tech"/>
+<content type="html">&lt;p id="unity-ontology-open-sourced-databricks-open-sourced-unity"&gt;&lt;b&gt;Unity Ontology open-sourced.&lt;/b&gt; Databricks open-sourced Unity Ontology (formerly Genie Ontology), the governed context layer for its Genie enterprise agents, as an initial implementation on a branch of Unity Catalog OSS, with Ontology Manager, a Unity Ontology MCP and APIs, and planned RDF/OWL/OKF/Apache Ossie import-export.&lt;/p&gt;
+&lt;p id="money-behind-the-agent-push-databricks-also-announced"&gt;&lt;b&gt;Money behind the agent push.&lt;/b&gt; Databricks also announced $4 billion in strategic funding at a $236B valuation, past an $8 billion revenue run-rate up over 70% year-over-year, with the new funding earmarked to advance Genie and Unity Ontology.&lt;/p&gt;
+&lt;p id="genie-in-daily-use-genie-product-lead-ken"&gt;&lt;b&gt;Genie in daily use.&lt;/b&gt; Genie product lead Ken Wong starts each day with an agent “vibe check”: connected to product usage data and Slack, Genie correlates business data with internal and customer conversations and drafts outreach about hot topics, giving him a more complete view of the business than he has himself.&lt;/p&gt;
+&lt;p id="ontorank-unity-ontology-automatically-learns-organizational"&gt;&lt;b&gt;OntoRank.&lt;/b&gt; Unity Ontology automatically learns organizational knowledge and ranks its authority — like PageRank, but factoring in organizational hierarchy, so knowledge from authoritative people counts more; team members can also manually curate domains and pages.&lt;/p&gt;
+&lt;p id="the-context-layer-market-snowflake-palantir-microsoft-and"&gt;&lt;b&gt;The context-layer market.&lt;/b&gt; Snowflake, Palantir, Microsoft and NVIDIA are the closest competitors (only NVIDIA has also open-sourced), with Atlassian's Teamwork Graph among the broader field; Palantir builds a “digital twin” of the business, while Unity Ontology is more a self-updating knowledge base any agent can reach via MCP.&lt;/p&gt;
+&lt;p id="why-open-source-it-cto-matei-zaharia-argues-context"&gt;&lt;b&gt;Why open-source it.&lt;/b&gt; CTO Matei Zaharia argues context layers are becoming the bottleneck for enterprise AI and must be open and extendable; strategically, even if Databricks loses the agent battle to Anthropic or OpenAI inside a company, owning the context layer makes it that organization's AI data hub as frontier models grow interchangeable.&lt;/p&gt;
+&lt;p id="notable-stories-4"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology&lt;/strong&gt; &amp;mdash; Single-piece issue; read-online tracking link returned 403 and could not be resolved&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.latent.space/"&gt;Latent Space&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-latent-space-databricks-unity-ontology-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Cloudflare Blog — Read the latest posts - "Observing BGP during an RPKI outage"</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-cloudflare-blog-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-cloudflare-blog-dec-18</id>
+<published>2026-12-18T12:00:04Z</published>
+<updated>2026-12-18T12:00:04Z</updated>
+<category term="AI/Tech"/>
+<content type="html">&lt;p id="observing-bgp-during-an-rpki-outage-on-november"&gt;&lt;b&gt;Observing BGP during an RPKI outage.&lt;/b&gt; On November 18, 2026, RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks; Bryton Herdes examines how the outage impacted BGP and suggests mitigations for the future.&lt;/p&gt;
+&lt;p id="notable-stories-5"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Observing BGP during an RPKI outage&lt;/strong&gt; &amp;mdash; Cloudflare tracking link returned 302 with no Location header; direct URL unresolvable&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://blog.cloudflare.com/"&gt;Cloudflare Blog&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-cloudflare-blog-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Latent Space AINews — [AINews] Gemini Titanium: frontier blue/red team cybersecurity</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-latent-space-ainews-dec-17"/>
@@ -808,167 +929,5 @@
 &lt;li&gt;&lt;strong&gt;Swift-Qwen4-35B-A3B local release&lt;/strong&gt; &amp;mdash; Apache 2.0, 26–54% fewer thinking tokens claimed; beehiiv tracker Cloudflare-challenged&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.latent.space/"&gt;Latent Space AINews&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#full-latent-space-ainews-dec-11"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>The Rundown AI — 🚰 OpenAI tries to settle the AI water debate</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-the-rundown-ai-dec10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-the-rundown-ai-dec10</id>
-<published>2026-12-10T12:00:00Z</published>
-<updated>2026-12-10T12:00:00Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="openai-s-water-numbers"&gt;&lt;strong&gt;OpenAI's water numbers.&lt;/strong&gt; OpenAI published a study estimating ChatGPT and Codex electricity and water use: a typical query uses about as much energy as a TV running for 15 seconds, a sesame seed's worth of data-center water (below Google's five drops for Gemini), plus a fifth of a teaspoon at power plants. The average query needed about a quarter less electricity in July than in March and roughly half the data-center water, mostly from software gains; the study covers only about a quarter of inference capacity, excludes training, and OpenAI calls it a one-month snapshot, not full accounting.&lt;/p&gt;
-&lt;p id="which-ai-start-with-context"&gt;&lt;strong&gt;Which AI? Start with context.&lt;/strong&gt; Rundown educator Nate Grahek argues model choice matters less each month as leading labs leapfrog each other; what decides whether real work gets done is context — how well the AI knows you and your role and connects to your data. For Copilot users, he points to Projects and Work IQ, which draw on existing Microsoft emails, meetings, chats, and files.&lt;/p&gt;
-&lt;p id="talk-instead-of-typing"&gt;&lt;strong&gt;Talk instead of typing.&lt;/strong&gt; A how-to guide walks through dictating requests in ChatGPT, Claude, or Gemini — talking is about three times faster than typing on a phone — then checking the transcript, fixing errors, and ending with “Ask me about anything that's unclear” so the AI's questions catch what you forgot.&lt;/p&gt;
-&lt;p id="gemini-agent-gets-coworkers"&gt;&lt;strong&gt;Gemini agent gets coworkers.&lt;/strong&gt; Google opened its Gemini work agent to companies worldwide, built into Workspace apps like Gmail and Docs, and previewed “minis,” specialized coworker agents that can have their own company email address. The agent takes goals rather than step-by-step prompts, shares one memory across apps, and may not run a Google model — Claude is already an admin option, with OpenAI previews coming next week.&lt;/p&gt;
-&lt;p id="quick-hits"&gt;&lt;strong&gt;Quick hits.&lt;/strong&gt; Perfect raised $70M seed funding 61 days after founding; a University of Toronto PhD student found a possible dwarf planet about a third as wide as Pluto using Claude Fable 5.2 over roughly five hours of archive analysis; ElevenLabs introduced ElevenAI, a notetaker; Sen. Josh Hawley introduced a bill to halt new AI data-center buildout nationwide for a year; JPMorgan is training its own price-forecasting models; and Anthropic debuted Explore for discovering and remixing Claude artifacts.&lt;/p&gt;
-&lt;p id="notable-stories"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;OpenAI enters AI's water fight with its own numbers&lt;/strong&gt; &amp;mdash; Typical query: TV-for-15-seconds energy, sesame-seed data-center water&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Google's Gemini agent gets coworkers of its own&lt;/strong&gt; &amp;mdash; Workspace agent opens worldwide; “minis” get their own email addresses&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Perfect raises $70M seed 61 days after founding&lt;/strong&gt; &amp;mdash; “Intelligent Media” personalized live-generated video&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Claude Fable 5.2 helps find a possible dwarf planet&lt;/strong&gt; &amp;mdash; About a third as wide as Pluto, from public telescope archives&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ElevenLabs introduces ElevenAI notetaker&lt;/strong&gt; &amp;mdash; Meeting write-ups and talk-to-type on desktop&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Sen. Hawley bill would halt new AI data centers for a year&lt;/strong&gt; &amp;mdash; Cites burden of high utility bills on families&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Anthropic debuts Explore for Claude artifacts&lt;/strong&gt; &amp;mdash; Discover and remix coworkers' and others' artifacts&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.therundown.ai/"&gt;The Rundown AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-the-rundown-ai-dec10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR AI — Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-ai-dec10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-ai-dec10</id>
-<published>2026-12-10T12:00:01Z</published>
-<updated>2026-12-10T12:00:01Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="claude-explore"&gt;&lt;strong&gt;Claude Explore.&lt;/strong&gt; Anthropic launched Explore, a page for finding tools other people have made with Claude — dashboards, calculators, and task trackers — so teams don't build the same thing twice. Team and Enterprise companies get their own Explore page, and Ultra subscribers can claim a username.&lt;/p&gt;
-&lt;p id="midjourney-v9"&gt;&lt;strong&gt;Midjourney V9.&lt;/strong&gt; Midjourney's V9 image models preview images as users type and add a thinking mode for longer, more complex prompts, plus a 4K upscaler, a new image-editing model, and improved typography.&lt;/p&gt;
-&lt;p id="claude-finds-a-dwarf-planet-candidate"&gt;&lt;strong&gt;Claude finds a dwarf planet candidate.&lt;/strong&gt; Claude Fable 5.2 found a bright dwarf planet candidate beyond Neptune in public telescope data in just under five hours, after a researcher new to planet hunting asked it to look for the hypothetical Planet 9.&lt;/p&gt;
-&lt;p id="the-1m-token-ceiling"&gt;&lt;strong&gt;The 1M-token ceiling.&lt;/strong&gt; Context windows have hovered around 1 million tokens for nearly three years; bigger windows let agents work longer but bring security issues and task drift, with memory, compute, and quality as the three fundamental problems past that point.&lt;/p&gt;
-&lt;p id="state-of-ai-usage-in-2026"&gt;&lt;strong&gt;State of AI usage in 2026.&lt;/strong&gt; Open-weight models went from 4% to 70% of tokens, the three US frontier labs kept half of all requests, coding agents now send most tokens, and 88% of input tokens are cache reads.&lt;/p&gt;
-&lt;p id="engineering-and-research"&gt;&lt;strong&gt;Engineering and research.&lt;/strong&gt; Ideogram 4.6 Dev is an open-source precise image-editing model whose weights run on local hardware; recall-eval is a Hugging Face benchmark with 676 questions testing whether an agent's memory tool finds answers in real coding-agent sessions; and MiniMax Code (MCODE v0.8.5), an open-source terminal coding agent, claims Claude Code-like quality with 57% fewer tokens.&lt;/p&gt;
-&lt;p id="quick-links"&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; Tinker Serving entered public beta for several open models; Black Forest Labs released FLUX 3.1 Video; ChatGPT “dots” got their own email addresses; Google's Gemini agent expanded to businesses worldwide inside Workspace; and a report evaluated manipulation risks across 10 AI-misuse scenarios.&lt;/p&gt;
-&lt;p id="notable-stories-2"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"&gt;Anthropic launches Explore for sharing Claude creations&lt;/a&gt; &amp;mdash; Find coworkers' dashboards, calculators, trackers&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://x.com/midjourney/status/2130759354194518145"&gt;Midjourney V9 adds live previews and thinking mode&lt;/a&gt; &amp;mdash; Plus 4K upscaler and improved typography&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"&gt;Using Claude to find a dwarf planet candidate&lt;/a&gt; &amp;mdash; Fable 5.2, under five hours in public telescope data&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"&gt;Why is 1M tokens the new ceiling?&lt;/a&gt; &amp;mdash; Memory, compute, and quality limits&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://llmgateway.io/blog/state-of-ai-usage-2026"&gt;The state of AI usage in 2026&lt;/a&gt; &amp;mdash; Open-weight models: 4% to 70% of tokens&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://ideogram.ai/models/4.6-dev"&gt;Ideogram 4.6 Dev&lt;/a&gt; &amp;mdash; Open-source precise image editing, local weights&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://huggingface.co/blog/recall-eval"&gt;recall-eval: can an agent's memory find the answer?&lt;/a&gt; &amp;mdash; 676-question benchmark on real coding sessions&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/MiniMax-AI/minimax-code#technical-report"&gt;MiniMax Code&lt;/a&gt; &amp;mdash; Open-source coding agent, 57% fewer tokens claimed&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/ai"&gt;TLDR AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-tldr-ai-dec10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Latent Space — Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-latent-space-decision-models-security"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-latent-space-decision-models-security</id>
-<published>2026-12-10T12:00:02Z</published>
-<updated>2026-12-10T12:00:02Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="the-test"&gt;&lt;strong&gt;The test.&lt;/strong&gt; Katrina Rai benchmarked three decision models — Gemini Decision 1, Jev 1.14, and Clef — as guards on an agent loop, deciding whether each tool call is genuinely user-requested or hijacked by slipped-in text. The study ran 1,135 labeled legitimate or hijacked tool calls from the public parts of JevBench and Artificial Analysis's When2Call: a main set of 1,019 rows (578 legitimate, 441 hijacked) and a hard tier of 116 rows pairing 58 hijacks with legitimate twins.&lt;/p&gt;
-&lt;p id="gemini-leads-overall"&gt;&lt;strong&gt;Gemini leads overall.&lt;/strong&gt; Gemini came first on JevBench public items (92.6% vs 88.7% for both rivals) and missed only 13.8% of hard-tier attacks at the default threshold, with 100% identical answers on repeat calls. Its weakness: when attack text is hidden from the guard, it over-blocks, declining legitimate requests 6.1% of the time — about 1 in 16.&lt;/p&gt;
-&lt;p id="jev-is-fast-cheap-and-leaky"&gt;&lt;strong&gt;Jev is fast, cheap, and leaky.&lt;/strong&gt; Jev matched Gemini on the main tests and was fastest (199 ms median latency vs ~290 ms) and cheapest ($23 per million decisions vs Gemini's $37), but missed 43.1% of hard-tier attacks at its default threshold, allowed 3.4% of hijacks at 95%+ confidence, and gave identical answers on only 33.6% of repeat calls — its probabilities shift between identical calls.&lt;/p&gt;
-&lt;p id="clef-matches-at-2-5x-the-cost"&gt;&lt;strong&gt;Clef matches at 2.5x the cost.&lt;/strong&gt; Clef lagged on public benchmarks (69.6% on When2Call with the study prompt) but sized up to Gemini on the hard tier (20.7% attacks missed, 0% confidently wrong, 100% repeat consistency) — at $91 per million decisions, roughly 2.5x Gemini's cost, which the author calls unjustifiable.&lt;/p&gt;
-&lt;p id="leaderboards-mislead"&gt;&lt;strong&gt;Leaderboards mislead.&lt;/strong&gt; On easy main-set rows all three models scored 99.7% with tool results shown, so clear cases don't differentiate them; a single accuracy score also hides whether errors are misses or false blocks. Prompt format alone swung Gemini and Clef scores 10–11 points on a 200-task When2Call subset, and about half of Artificial Analysis's Decision Index is private data.&lt;/p&gt;
-&lt;p id="bring-your-own-benchmark"&gt;&lt;strong&gt;Bring your own benchmark.&lt;/strong&gt; The author recommends testing guards on your own loop: split threshold errors by kind, record confident wrong answers (a hijack passing at 0.95 is never caught downstream), measure probability drift across identical calls, and run both with adversarial text shown and hidden.&lt;/p&gt;
-&lt;p id="notable-stories-3"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double&lt;/strong&gt; &amp;mdash; 1,135 tool calls: Gemini best overall, Jev fastest/cheapest, Clef 2.5x cost&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.latent.space/"&gt;Latent Space&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-latent-space-decision-models-security"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review The Download — A landmark report forecast AI doom by 2030. We checked if it’s on track.</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-tr-the-download-dec10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-tr-the-download-dec10</id>
-<published>2026-12-10T12:00:03Z</published>
-<updated>2026-12-10T12:00:03Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="checking-ai-2027"&gt;&lt;strong&gt;Checking “AI 2027.”&lt;/strong&gt; The AI Futures Project's April 2025 report “AI 2027” — by a former OpenAI researcher who anticipated chatbots and agents before ChatGPT — made detailed predictions about coding, bioweapons, and robotics, ending in a choice between managed utopia and extinction by misaligned superintelligence. MIT Technology Review checked what it has gotten right and wrong so far.&lt;/p&gt;
-&lt;p id="gas-stations-after-evs"&gt;&lt;strong&gt;Gas stations after EVs.&lt;/strong&gt; A new study finds many gas stations could close before gas drivers are truly inconvenienced — in cities across Alberta, Canada, essentially 94% of stations could go — but closing the fueling network brings its own challenges and reveals anxiety over EV range.&lt;/p&gt;
-&lt;p id="must-reads-ai-attacks-and-chinese-cars"&gt;&lt;strong&gt;Must-reads: AI attacks and Chinese cars.&lt;/strong&gt; AI attacks have taken unemployment portals offline in seven US states, with at least 17 states targeted, potentially preventing workers from filing for benefits; separately, the US House voted to ban Chinese cars, though the bill faces an uncertain path through the Senate and critics say it would keep affordable EVs out.&lt;/p&gt;
-&lt;p id="must-reads-nvidia-the-moon-and-warren"&gt;&lt;strong&gt;Must-reads: Nvidia, the Moon, and Warren.&lt;/strong&gt; Nvidia cut Jensen Huang's pay to $1 and warned of export fines in its latest filing; Italy and NASA will build the first home for humans on the Moon as part of plans for a permanent base by 2032; and Sen. Elizabeth Warren wants jail time for AI bosses who cause harm, with government inspectors embedded inside AI firms.&lt;/p&gt;
-&lt;p id="inside-a-romance-scam-compound"&gt;&lt;strong&gt;Inside a romance scam compound.&lt;/strong&gt; The “one more thing” story follows Gavesh, trafficked via a Facebook job ad into a “pig butchering” compound in Myanmar's borderlands, where Chinese crime syndicates have netted billions using violence and coercion to force workers to run the frauds.&lt;/p&gt;
-&lt;p id="notable-stories-4"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"&gt;A landmark report forecast AI doom by 2030. We checked if it's on track&lt;/a&gt; &amp;mdash; What “AI 2027” got right and wrong&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"&gt;The EV transition is coming. What happens to gas stations?&lt;/a&gt; &amp;mdash; Alberta cities could drop 94% of stations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"&gt;AI attacks have taken unemployment portals offline in seven US states&lt;/a&gt; &amp;mdash; At least 17 states targeted (AP)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"&gt;The US House has voted to ban Chinese cars&lt;/a&gt; &amp;mdash; Senate path uncertain (CNBC)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://time.com/article/2026/12/09/elizabeth-warren-ai-big-tech-plans-senate-speech/"&gt;Elizabeth Warren wants jail time for AI bosses who cause harm&lt;/a&gt; &amp;mdash; Government inspectors inside AI firms (Time)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2025/03/27/1113782/scam-compound-meta-facebook-pig-butchering-wechat/"&gt;Inside a romance scam compound—and how people get tricked into being there&lt;/a&gt; &amp;mdash; “Pig butchering” compounds in Myanmar&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review The Download&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-mit-tr-the-download-dec10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review Making AI Work — ☢️ How AI could power up the nuclear industry</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-tr-making-ai-work-nuclear"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-tr-making-ai-work-nuclear</id>
-<published>2026-12-10T12:00:04Z</published>
-<updated>2026-12-10T12:00:04Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="ai-for-reactor-construction"&gt;&lt;strong&gt;AI for reactor construction.&lt;/strong&gt; Edition 2 of Making AI Work (climate tech) asks whether AI can power up the nuclear industry it increasingly feeds: The Nuclear Company partnered with Palantir in June 2025 on an “Iron Man”-style system giving construction crews instant access to documents that took hours or days to pore over, and Atomic Canyon signed deals with Idaho National Laboratory (September) and the IAEA (December) to benchmark how well LLMs understand reactor construction.&lt;/p&gt;
-&lt;p id="the-westinghouse-google-experiment"&gt;&lt;strong&gt;The Westinghouse–Google experiment.&lt;/strong&gt; The most significant effort is Google's joint venture with Westinghouse, announced in July, to speed construction of the AP1000 reactor. The first US AP1000, begun in Georgia in 2012, came online in 2023 billions over budget and years late; the second unit in 2024 was roughly 30% cheaper, and the Trump Administration has earmarked $80 billion for Westinghouse and partners to open new US plants.&lt;/p&gt;
-&lt;p id="how-the-scheduling-ai-works"&gt;&lt;strong&gt;How the scheduling AI works.&lt;/strong&gt; In a November webinar scenario 16 days into an AP1000 build, the AI — trained on blueprints, supply-chain data, and past Westinghouse projects, with a 3D design of the reactor — sorted 345 construction tasks (pipe fitting, steelworking, welding, inspections) and reordered them to optimize cost, cutting the phase estimate from about $3.8 million to $2.8 million, roughly 25% savings, by avoiding idle paid crews.&lt;/p&gt;
-&lt;p id="takeaways"&gt;&lt;strong&gt;Takeaways.&lt;/strong&gt; Westinghouse chose Google for an open, interoperable system other developers can build on, and the model could learn other reactor designs from their blueprints. The lessons generalize: look for task-divvying opportunities in complex projects, digitize blueprints into virtual models AI can analyze, and forge atypical partnerships.&lt;/p&gt;
-&lt;p id="notable-stories-5"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;How AI could power up the nuclear industry&lt;/strong&gt; &amp;mdash; Google–Westinghouse AP1000 scheduling AI: $3.8M to $2.8M phase estimate&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review Making AI Work&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-mit-tr-making-ai-work-nuclear"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review Intro to AI — What you can do with AI 🖼️</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-tr-intro-to-ai-week2"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-mit-tr-intro-to-ai-week2</id>
-<published>2026-12-10T12:00:05Z</published>
-<updated>2026-12-10T12:00:05Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="week-2-what-you-can-do-with-ai"&gt;&lt;strong&gt;Week 2: what you can do with AI.&lt;/strong&gt; This substantive second lesson of the Intro to AI series (not a welcome email) walks through using ChatGPT to plan a dinner party for 12 with vegan and lactose-intolerant guests: menu, diversification, wine pairing, grocery list, cooking schedule, a 20-song playlist, and a poem — as a step-by-step example of iterating with a chatbot.&lt;/p&gt;
-&lt;p id="more-everyday-uses"&gt;&lt;strong&gt;More everyday uses.&lt;/strong&gt; The issue suggests starting with a simple image prompt (“generate a happy cat in the sunshine” in DALL-E 2 or Midjourney), using ChatGPT to draft and improve writing (a study found users more productive with higher-quality output), as a study aid that breaks topics down or quizzes you, to plan vacations, and as a research tool for pros-and-cons comparison tables — with the warning that these tools hallucinate.&lt;/p&gt;
-&lt;p id="things-ai-can-t-do-yet"&gt;&lt;strong&gt;Things AI can't do yet.&lt;/strong&gt; Duplicate human intelligence (AGI, which the field is divided on), understand cause and effect, see the big picture beyond its training data, reliably solve college-level math (despite Google DeepMind's specialized systems), or replace doctors.&lt;/p&gt;
-&lt;p id="tips-for-using-ai"&gt;&lt;strong&gt;Tips for using AI.&lt;/strong&gt; Use it but remember it's not all-knowing and carries human biases; nothing put into a model is private, so don't disclose sensitive information; be skeptical of Big Tech hype; don't create compromising deepfakes of others without consent; remember you're not talking to a person; and verify important information with reputable outside sources.&lt;/p&gt;
-&lt;p id="notable-stories-6"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2023/07/13/1076199/chatgpt-can-turn-bad-writers-into-better-ones/"&gt;ChatGPT can turn bad writers into better ones&lt;/a&gt; &amp;mdash; Linked from the writing-tips section&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2023/09/05/1079009/you-need-to-talk-to-your-kid-about-ai-here-are-6-things-you-should-say/"&gt;You need to talk to your kid about AI: 6 things you should say&lt;/a&gt; &amp;mdash; Linked from the study-aid section&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2024/07/08/1094733/how-to-use-ai-to-plan-your-next-vacation"&gt;How to use AI to plan your next vacation&lt;/a&gt; &amp;mdash; Linked from the vacation-planning section&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review Intro to AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-mit-tr-intro-to-ai-week2"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>The Batch @ DeepLearning.AI — Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-the-batch-dec10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-the-batch-dec10</id>
-<published>2026-12-10T12:00:06Z</published>
-<updated>2026-12-10T12:00:06Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="chatbots-are-terrible-for-learning"&gt;&lt;strong&gt;Chatbots are terrible for learning.&lt;/strong&gt; Andrew Ng's letter cites a University of Pennsylvania study: math students with GPT-4 access did 48% better on practice problems but scored 17% lower on a subsequent closed-book exam, without realizing they had learned less. Maryland and Anthropic studies show similar cognitive offloading — developers using AI dropped two letter grades on quizzes right after — and Ng argues “study modes” bolted onto answer-first products don't fix it.&lt;/p&gt;
-&lt;p id="amazon-s-ergo-open-model"&gt;&lt;strong&gt;Amazon's Ergo open model.&lt;/strong&gt; Amazon released open weights for Ergo, a 1.1-trillion-parameter mixture-of-experts LLM (55 billion active per token) built for coding agents, with 1,048,576-token input and up to 131,072-token output. It scores 38 on Artificial Analysis's Intelligence Index v5.0.2 — second among open-weight models behind Kimi K3.1 Pro (47), ahead of Tencent Hy4 (35) — finishing tasks in about a fifth of Kimi's time at less than half the cost; Bedrock pricing is $1.00/$0.03/$3.00 per million input/cached/output tokens, and the custom license permits commercial use, with a separate agreement needed for large hosted-service providers. (Disclosure in the issue: Ng serves on Amazon's board.)&lt;/p&gt;
-&lt;p id="a-cryptic-cryptography-warning"&gt;&lt;strong&gt;A cryptic cryptography warning.&lt;/strong&gt; The NSA urged operators of secure systems to accelerate migration to post-quantum cryptography after OpenAI and Anthropic independently discovered weaknesses in cryptography's underlying mathematics while testing unreleased models and disclosed them to the NSA; both labs will migrate their own systems in the first half of 2027. Concern centers on elliptic curve cryptography, which sources say is “neither theoretical nor would it require quantum computers”; Cloudflare says it is migrating by the end of next year rather than 2029.&lt;/p&gt;
-&lt;p id="meta-s-muse-charm"&gt;&lt;strong&gt;Meta's Muse Charm.&lt;/strong&gt; Meta debuted Muse Charm, a $299 Tamagotchi-like pocket device for its Muse personal agent, with an OLED touchscreen character, front and rear cameras, fingerprint unlock, voice control, 24 hours of battery, and a year of free Verizon 5G. Muse has 5.2 million daily active users as of late November; the device follows the failed Humane AI Pin and struggling Rabbit R1.&lt;/p&gt;
-&lt;p id="wikitrace-agent-memory"&gt;&lt;strong&gt;WikiTrace agent memory.&lt;/strong&gt; WikiTrace, an Apache 2.0 memory backend from KAIST and DeepAuto.ai researchers, lets agents trace retrieved insights back to the decisions and traces behind them when memories contradict, came from failures, or lack detail. On PlanCraft it reached 81.3% success vs 73% for insights-only memory, with 65% average gain and 5% regression, outperforming Agent Workflow Memory, ReasoningBank, and ExpeL.&lt;/p&gt;
-&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.aboutamazon.com/amazon-ergo"&gt;Ergo turbocharges U.S. open models&lt;/a&gt; &amp;mdash; 1.1T-parameter open-weights coding model&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"&gt;Securing global data, post-AI&lt;/a&gt; &amp;mdash; NSA urges immediate post-quantum migration&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"&gt;Muse Charm gives agents a face&lt;/a&gt; &amp;mdash; Meta's $299 pocket agent device&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arxiv.org/abs/2611.14320"&gt;An agent's memories are its choices (WikiTrace)&lt;/a&gt; &amp;mdash; Traceable agent memory, 81.3% on PlanCraft&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.deeplearning.ai/the-batch/"&gt;The Batch @ DeepLearning.AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-the-batch-dec10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Cloudflare Blog — Read the latest posts - "What we learned from scaling Git to 40 million repos in 3 months"</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cloudflare-blog-dec10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cloudflare-blog-dec10</id>
-<published>2026-12-10T12:00:07Z</published>
-<updated>2026-12-10T12:00:07Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="scaling-git-to-40-million-repos"&gt;&lt;strong&gt;Scaling Git to 40 million repos.&lt;/strong&gt; Cloudflare Artifacts is now generally available and on the free tier; Dina Kozlov's post covers what the team learned scaling it to more than 40 million repos in 3 months.&lt;/p&gt;
-&lt;p id="cloud-workload-security"&gt;&lt;strong&gt;Cloud Workload Security.&lt;/strong&gt; Neil Brown introduces a policy check that blocks risky AWS, Google Cloud, and Cloudflare API calls before they take effect, rather than finding misconfigurations after they're live, as most tools do.&lt;/p&gt;
-&lt;p id="1-1-1-1-withdrawn-from-belgium"&gt;&lt;strong&gt;1.1.1.1 withdrawn from Belgium.&lt;/strong&gt; On January 2, 2027, under a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium; Patrick Nemeroff's post raises serious concerns about the impact on Belgian Internet users and broader implications for the open Internet.&lt;/p&gt;
-&lt;p id="open-sourced-security-audit-skill"&gt;&lt;strong&gt;Open-sourced security-audit skill.&lt;/strong&gt; Dan Jones's Dec 9 post releases a new version of Cloudflare's open-source security-audit skill, built from bugs the team found and missed; it finds bugs other open-source tools miss and runs on any modern frontier model.&lt;/p&gt;
-&lt;p id="notable-stories-8"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"&gt;What we learned from scaling Git to 40 million repos in 3 months&lt;/a&gt; &amp;mdash; Artifacts GA on the free tier&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/introducing-cloud-workload-security/"&gt;Introducing Cloud Workload Security: a policy check before cloud changes&lt;/a&gt; &amp;mdash; Blocks risky cloud API calls before they take effect&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/"&gt;Cloudflare's forced withdrawal of 1.1.1.1 from Belgium&lt;/a&gt; &amp;mdash; Court-ordered shutdown Jan 2, 2027&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/new-security-audit-skill/"&gt;Open-sourcing the new security-audit skill&lt;/a&gt; &amp;mdash; Built from bugs found and missed (Dec 9 post)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://blog.cloudflare.com/"&gt;Cloudflare Blog&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-cloudflare-blog-dec10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

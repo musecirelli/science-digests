@@ -4,8 +4,163 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-security.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-security.xml</id>
-<updated>2026-12-17T12:00:00Z</updated>
+<updated>2026-12-18T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Dark Reading — Dec. 18 - Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-dark-reading-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-dark-reading-dec-18</id>
+<published>2026-12-18T12:00:19Z</published>
+<updated>2026-12-18T12:00:19Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="abbott-breach-and-recall"&gt;&lt;strong&gt;Abbott breach and recall.&lt;/strong&gt; The healthcare giant is juggling cyber incidents across two separate divisions — a data breach affecting 14M+ people and a Class 1 device recall — affecting millions of people in total.&lt;/p&gt;
+&lt;p id="what-we-missed-chinese-code-in-platform-one"&gt;&lt;strong&gt;What We Missed: Chinese code in Platform One.&lt;/strong&gt; Dark Reading editors discuss news they didn't cover this week in a video, including Chinese code found in the Air Force's Platform One, a major breach at HashiCorp, and a new Microsoft warning regarding AI safety.&lt;/p&gt;
+&lt;p id="hackers-for-hire-in-the-gulf"&gt;&lt;strong&gt;Hackers for hire in the Gulf.&lt;/strong&gt; A mysterious threat group working on behalf of unknown clients is targeting UAE and Saudi institutions, collecting policy and investment strategy data in the Gulf region.&lt;/p&gt;
+&lt;p id="nist-privacy-framework-update"&gt;&lt;strong&gt;NIST privacy framework update.&lt;/strong&gt; Rapid adoption of AI has introduced data privacy risks many organizations are still unprepared to handle, and NIST has updated its privacy framework to make managing them easier.&lt;/p&gt;
+&lt;p id="cyber-insurers-and-ai-defense"&gt;&lt;strong&gt;Cyber insurers and AI defense.&lt;/strong&gt; Dark Reading Confidential Episode 23 has cyber insurers describing a new divide between AI defense ‘haves’ and ‘have nots,’ with mounting challenges pressuring both sides of the policy.&lt;/p&gt;
+&lt;p id="access-reviews-as-compliance-theater"&gt;&lt;strong&gt;Access reviews as compliance theater.&lt;/strong&gt; A commentary argues most of today's access reviews focus on compliance rather than effectiveness, and lays out what actually reduces risk instead.&lt;/p&gt;
+&lt;p id="elsewhere-doj-emergency-alert-breach"&gt;&lt;strong&gt;Elsewhere: DOJ emergency alert breach.&lt;/strong&gt; Cybersecurity Dive reports hackers breached the Justice Department's emergency alert system with the NemesIIS exploit.&lt;/p&gt;
+&lt;p id="elsewhere-iranian-espionage-campaign"&gt;&lt;strong&gt;Elsewhere: Iranian espionage campaign.&lt;/strong&gt; Iru reports a campaign using fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors.&lt;/p&gt;
+&lt;p id="elsewhere-lowe-s-magecart-skimming"&gt;&lt;strong&gt;Elsewhere: Lowe's Magecart skimming.&lt;/strong&gt; TechTarget reports a Lowe's website hack showing Magecart is still alive and skimming payment cards.&lt;/p&gt;
+&lt;p id="notable-stories-20"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Abbott Suffers 14M+ Data Breach &amp;amp; Class 1 Device Recall&lt;/strong&gt; &amp;mdash; Lead story; no article link in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;What We Missed: Chinese Code Found in Air Force’s Platform One&lt;/strong&gt; &amp;mdash; Video; no article link in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;UAE, Saudi Institutions Targeted by Hackers for Hire&lt;/strong&gt; &amp;mdash; DR Global; no article link in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Privacy Is Hard. NIST Updates Framework to Make It Easier&lt;/strong&gt; &amp;mdash; The Edge; no article link in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cyber Insurers See New Divide: AI Defense ‘Haves’ &amp;amp; ‘Have Nots’&lt;/strong&gt; &amp;mdash; Podcast ep. 23; no article link in email export&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Access Reviews Are Compliance Theater; Here’s What Actually Reduces Risk&lt;/strong&gt; &amp;mdash; Commentary; no article link in email export&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/"&gt;Hackers breach DOJ emergency alert system with NemesIIS exploit&lt;/a&gt; &amp;mdash; Elsewhere in cyber; Cybersecurity Dive&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.iru.com/blog/randapp-iranian-espionage-campaign"&gt;Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors&lt;/a&gt; &amp;mdash; Elsewhere in cyber; Iru&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.techtarget.com/news/lowes-website-hack-shows-magecart-still-alive-and-skimming/886240/"&gt;Lowe’s website hack shows Magecart still alive and skimming&lt;/a&gt; &amp;mdash; Elsewhere in cyber; TechTarget&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.darkreading.com"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-dark-reading-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Vulnerable U — 🎓️ Vulnerable U | #199</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-vulnerable-u-199-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-vulnerable-u-199-dec-18</id>
+<published>2026-12-18T12:00:20Z</published>
+<updated>2026-12-18T12:00:20Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="dynamic-weird-machine-programming"&gt;&lt;strong&gt;Dynamic Weird Machine Programming.&lt;/strong&gt; The NGINX2Root bug looked unexploitable because a scripted exploit kept hitting unexpected memory on a busy server; Dave Aitel at OpenAI instead left GPT-6 Cyber in the loop with the bug's live memory leak and the nginx source, and it got code execution on every run under the same load without being told the distro — Johansen argues this fundamentally changes exploitation-likelihood risk calculus, distinct from AI-driven attack tooling like ARTEX.&lt;/p&gt;
+&lt;p id="1password-breach-via-fake-job-interview"&gt;&lt;strong&gt;1Password breach via fake job interview.&lt;/strong&gt; A fake recruiter's malware-laden “live coding challenge” on a developer's personal computer led via SSH to their work Linux machine (missing part of the security tooling), a stolen GitHub token, source-code access, and a malicious release shipped to production with no review within five days; it was live 24 minutes and pulled account records for some US-region users, while vaults remained fine and affected customers were notified.&lt;/p&gt;
+&lt;p id="nemesiis-gets-a-worm"&gt;&lt;strong&gt;NemesIIS gets a worm.&lt;/strong&gt; ESET found “NemesIIS Autohunt,” which scans random chunks of a chosen country's IP space for IIS servers and pulls a second stage; Microsoft says it persists via scheduled tasks and seeks Defender exclusions, Huntress counted 3,722 affected servers by Tuesday (up from 3,004) with ransomware joining, Infrawatch counted backdoors on 81 US government servers in under 13 hours, and the Justice Department confirmed a breach of a legacy emergency-alert system — remediation needs both the Dec 8 .NET and Dec 10 IIS updates plus a full reboot, webshell hunting, and machine-key rotation.&lt;/p&gt;
+&lt;p id="hcp-terraform-back-after-six-days"&gt;&lt;strong&gt;HCP Terraform back after six days.&lt;/strong&gt; The service returned Tuesday after the HashiCorp CI-secrets breach; Thursday's bulletin found no evidence customer data was reached via platform compromise, but did find potentially malicious use of customers' own API tokens at a small subset of orgs, with how the tokens leaked still unknown — after 50+ hours of silence that co-founder Mitchell Hashimoto called “absolutely horrible.”&lt;/p&gt;
+&lt;p id="gpt-6-3-astra-viral-demos-debunked"&gt;&lt;strong&gt;GPT-6.3 Astra viral demos debunked.&lt;/strong&gt; Johansen calls the viral PIN-guessing-from-video (4 of 5 within ten tries, vs. 85%+ in 2014 research), document-unshredding (DARPA paid $50K for it in 2011), and lip-reading (Oxford/DeepMind beat a pro in 2016) demos nothingburgers: the threat model hasn't changed, only out-of-the-box availability amid ubiquitous cameras.&lt;/p&gt;
+&lt;p id="magecart-hits-lowe-s-and-userway"&gt;&lt;strong&gt;Magecart hits Lowe's and UserWay.&lt;/strong&gt; Report URI caught a card skimmer in a React file on Lowe's own CDN that for ~9.5 hours stole card numbers, CVVs, names, addresses, emails, and phone numbers, exfiltrating over WebRTC so it never appeared as a normal web request; the same operator then turned up in the UserWay accessibility widget with skimmers custom-built for at least ten businesses — advice: integrity hashes on all scripts including your own CDN, and CSPs naming specific hosts.&lt;/p&gt;
+&lt;p id="xqc-rage-prompting-games"&gt;&lt;strong&gt;xQc rage-prompting games.&lt;/strong&gt; Streamer xQc has been vibe-coding games by screaming at swarms of AI agents, this week in a full mocap suit for a table tennis game, overcoming walls by sourcing buzzwords from experts and feeding them into prompts — entertaining, and instructive about non-technical users of these tools.&lt;/p&gt;
+&lt;p id="node-js-26-15-1-critical-json-parse-fix"&gt;&lt;strong&gt;Node.js 26.15.1 critical JSON.parse fix.&lt;/strong&gt; CVE-2026-143945 lets anyone who can send JSON crash a Node 26 app with a malformed blob, no login needed and uncatchable; the Node team also reproduced code execution under narrower conditions — the fix shipped Dec 12 as a regular release, so upgrade to 26.15.1 and restart everything including containers on old base images.&lt;/p&gt;
+&lt;p id="php-patches-five-criticals"&gt;&lt;strong&gt;PHP patches five criticals.&lt;/strong&gt; For the third month running PHP shipped critical fixes, but all five need non-default configs or uncommon setups with no reported exploitation; the ones to check are 2003/2005-era mod_php bugs reaching command execution in testing, and PHP 8.2 support ends Dec 31.&lt;/p&gt;
+&lt;p id="notable-stories-21"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Dynamic Weird Machine Programming&lt;/strong&gt; &amp;mdash; AI-in-the-loop NGINX2Root exploitation; beehiiv redirect unresolvable (Cloudflare 403)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1Password breach: fake job interview led to backend hack&lt;/strong&gt; &amp;mdash; beehiiv redirect unresolvable (Cloudflare 403)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HCP Terraform is back online after a breach kept it down for six days&lt;/strong&gt; &amp;mdash; beehiiv redirect unresolvable (Cloudflare 403)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OpenAI's new GPT-6.3 Astra can guess your phone PIN just by watching you type&lt;/strong&gt; &amp;mdash; beehiiv redirect unresolvable (Cloudflare 403)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Streamer xQc Is 'Rage-Prompting' a Video Game With OpenAI's Help&lt;/strong&gt; &amp;mdash; beehiiv redirect unresolvable (Cloudflare 403)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Node.js 26.15.1 fixes a critical vulnerability in JSON.parse&lt;/strong&gt; &amp;mdash; CVE-2026-143945; beehiiv redirect unresolvable (Cloudflare 403)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module&lt;/strong&gt; &amp;mdash; beehiiv redirect unresolvable (Cloudflare 403)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.vulnu.com/"&gt;Vulnerable U&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-vulnerable-u-199-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>CISA Known Exploited Vulnerabilities — CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-cisa-kev-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-cisa-kev-dec-18</id>
+<published>2026-12-18T12:00:21Z</published>
+<updated>2026-12-18T12:00:21Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="10-new-kev-entries"&gt;&lt;strong&gt;10 new KEV entries.&lt;/strong&gt; On Dec 18 CISA added 10 vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.&lt;/p&gt;
+&lt;p id="mitel-micollab-mivoice-cluster-8"&gt;&lt;strong&gt;Mitel MiCollab/MiVoice cluster (8).&lt;/strong&gt; Eight of the additions are Mitel flaws: MiCollab SQL injection (CVE-2026-146857), four MiCollab OS command injections (CVE-2026-146859, CVE-2026-146888, CVE-2026-155111, CVE-2026-155112), MiCollab/MiVoice unrestricted upload of a dangerous file type (CVE-2026-146868), MiCollab hard-coded credentials (CVE-2026-146879), and MiCollab improper input validation privilege escalation (CVE-2026-155117).&lt;/p&gt;
+&lt;p id="acronis-backup-pair-2"&gt;&lt;strong&gt;Acronis Backup pair (2).&lt;/strong&gt; The remaining two are Acronis Backup improper authorization (CVE-2026-152070) and OS command injection (CVE-2026-152079).&lt;/p&gt;
+&lt;p id="bod-26-04-prioritization"&gt;&lt;strong&gt;BOD 26-04 prioritization.&lt;/strong&gt; Binding Operational Directive 26-04 requires federal civilian agencies to prioritize rapid remediation of KEV-listed CVEs on publicly exposed assets that grant total control post-exploitation, defer lower-risk ones, and check for pre-patch compromise; CISA encourages all organizations to adopt the same risk-based approach.&lt;/p&gt;
+&lt;p id="notable-stories-22"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-146857"&gt;CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-146859"&gt;CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-146868"&gt;CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-146879"&gt;CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-146888"&gt;CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-152070"&gt;CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-152079"&gt;CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-155111"&gt;CVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-155112"&gt;CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-155117"&gt;CVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability&lt;/a&gt; &amp;mdash; KEV addition Dec 18&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"&gt;CISA Known Exploited Vulnerabilities&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-cisa-kev-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>NIST SI RMF 2.0 — Recording Available | NIST SI RMF 2.0 Webinar</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-nist-si-rmf-2-0-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-nist-si-rmf-2-0-dec-18</id>
+<published>2026-12-18T12:00:22Z</published>
+<updated>2026-12-18T12:00:22Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="webinar-recording-available"&gt;&lt;strong&gt;Webinar recording available.&lt;/strong&gt; NIST posted the recording of Tuesday's informational webinar on the draft Super Intelligence Risk Management Framework 2.0 (SI RMF 2.0).&lt;/p&gt;
+&lt;p id="successor-to-ai-rmf-1-0"&gt;&lt;strong&gt;Successor to AI RMF 1.0.&lt;/strong&gt; Draft Framework 2.0 updates NIST's voluntary guidelines for managing risk in SI technologies, succeeding the AI Risk Management Framework 1.0.&lt;/p&gt;
+&lt;p id="what-changed"&gt;&lt;strong&gt;What changed.&lt;/strong&gt; Drawing on more than three years of adoption, user feedback, community engagement, and lessons from applying 1.0 plus new SI technologies since, the draft is easier to use than the 2023 version and reflects the latest SI developments, with no changes to its overall structure.&lt;/p&gt;
+&lt;p id="comments-open-until-feb-8-2027"&gt;&lt;strong&gt;Comments open until Feb 8, 2027.&lt;/strong&gt; NIST is accepting comments on the draft at siframework@nist.gov for a 60-day period ending February 8, 2027.&lt;/p&gt;
+&lt;p id="notable-stories-23"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si"&gt;NIST Informational Webinar on Draft Updates to the SI Risk Management Framework (recording)&lt;/a&gt; &amp;mdash; Recording page&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nist.gov/itl/ai-risk-management-framework"&gt;Super Intelligence Risk Management Framework 2.0 (draft)&lt;/a&gt; &amp;mdash; Framework page; comments due Feb 8, 2027&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"&gt;AI Risk Management Framework 1.0&lt;/a&gt; &amp;mdash; Predecessor framework PDF&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si"&gt;NIST SI RMF 2.0&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-nist-si-rmf-2-0-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Unsupervised Learning NO. 554 — Unsupervised Learning NO. 554</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-unsupervised-learning-554-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-unsupervised-learning-554-dec-18</id>
+<published>2026-12-18T12:00:23Z</published>
+<updated>2026-12-18T12:00:23Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="openai-skydive-2"&gt;&lt;strong&gt;OpenAI Skydive:&lt;/strong&gt; Miessler calls Skydive the biggest thing in AI since ChatGPT — you talk to it and it sees and operates your Mac in real time, taking typed or voice instructions while you guide it. He also flags a video of Astra 6.3 figuring out what someone is fake-typing on a table, and notes an open-source alternative (OpenSky) that he does not expect to be nearly as good.&lt;/p&gt;
+&lt;p id="a-jev-as-a-unit-of-ai-time"&gt;&lt;strong&gt;A 'Jev' as a unit of AI time:&lt;/strong&gt; Miessler proposes the Jev — roughly a week and a half — for how fast a genuinely impressive release gets replicated into irrelevance. In the same updates section he recommends Gurwinder's essay &lt;em&gt;The Most Enlightening Words You'll Never Read&lt;/em&gt;, on why AI writes the opposite of informative text and why humans prefer it, which he has read three times.&lt;/p&gt;
+&lt;p id="72-hour-bags"&gt;&lt;strong&gt;72-hour bags:&lt;/strong&gt; With 2027 potentially going 'a little or a lot crazy,' Kai put together three bug-out bag tiers at $98, $224 and $441 — water filtration, first aid, food, shelter, light and a radio, every item on Amazon and in stock as of Dec. 16.&lt;/p&gt;
+&lt;p id="model-in-the-loop-exploitation"&gt;&lt;strong&gt;Model-in-the-loop exploitation:&lt;/strong&gt; Clint Gibler's team at OpenAI demonstrated dynamic weird-machine programming: instead of one exploit that must work across every version, configuration and OS — work that can take weeks or months of expert time — an attacker generates exploits adapted per target. Their recommendation is to fold AI-assisted testing into vulnerability triage.&lt;/p&gt;
+&lt;p id="artex-taken-apart"&gt;&lt;strong&gt;ARTEX, taken apart:&lt;/strong&gt; Miessler published his own defender's teardown of ARTEX, the open-source agentic attack harness — how it is built, what it has done, what it leaves behind, and the controls that would have stopped each real intrusion.&lt;/p&gt;
+&lt;p id="gemini-titanium-and-offsec-model-access"&gt;&lt;strong&gt;Gemini Titanium and offsec model access:&lt;/strong&gt; Google gave researchers 48 hours with its Gemini Titanium cybersecurity model; five researchers and groups found over 100 zero-days, and it found five times as many verified Chromium vulnerabilities as comparable models. Miessler's complaint: labs are not giving known, easily validated security people — Joseph Thacker is his example — quick, semi-permanent access to the best models, and verified defenders should get full access across all labs.&lt;/p&gt;
+&lt;p id="shellpanel-and-other-cyber-items"&gt;&lt;strong&gt;Shellpanel and other cyber items:&lt;/strong&gt; GitGuardian found Shellpanel using hijacked GitHub accounts to hunt vulnerable cPanel servers — a Go scanner with over 1,000 credential patterns that across 627 logged runs exploited 1,167 cPanel servers and collected 195,501 credentials. OpenSourceMalware found 1,381 live GitHub repos spreading the MIOU Windows infostealer through a fork farm, 1,354 still live five days after being reported. Apple is delaying Siri Recap and Live Rewind on Apple Watch after backlash over capturing strangers' conversations, with New Hampshire reviewing both. And Vladimir Mikhalev's prompt-injection evals: two of six open-weights models acted on planted instructions in 6 of 12 tries in an isolated Kubernetes cluster, though the tool server blocked every outside email.&lt;/p&gt;
+&lt;p id="artex-actor-hits-u-s-government-servers"&gt;&lt;strong&gt;ARTEX actor hits U.S. government servers:&lt;/strong&gt; A Chinese-speaking actor planted 123 web-shells on 81 U.S. government servers in under 13 hours, a day after Microsoft patched NemesIIS; its ARTEX agent ran at least 928 tasks and built 23 firewall-bypass variants. Infrawatch found the actor's open staging directory showing full system control on 31 servers.&lt;/p&gt;
+&lt;p id="national-security-roundup"&gt;&lt;strong&gt;National security roundup:&lt;/strong&gt; Trump ordered civilian agencies to use AI, with 30 days to list internet-facing systems and 90 days to assess cyber risks. Anthropic disrupted a network using Claude for Russian military recruitment — at least 12 accounts and 52 people luring foreigners with fake noncombat jobs. Taiwan is investigating 47 rooftop navigation units that could sharpen PLA missile and drone strikes. The UK sanctioned Russia's FSB Center 16 over a June cyberattack on its energy sector, saying impact was limited; the Kremlin called the claim baseless.&lt;/p&gt;
+&lt;p id="ai-and-tech-items"&gt;&lt;strong&gt;AI and tech items:&lt;/strong&gt; Unsloth fit DeepSeek-V4.1-Flash-1214's 233GB 1-bit GGUF into 64GB of RAM/VRAM by streaming the 110GB Engram table from SSD (Terminal-Bench 4.1 score 61.1, up from 39.2); Miessler ran it on his NVIDIA Sparcs at roughly Haiku level on Surface rating tasks. Claude Code's /eval-builder turns past pull requests with known bugs into code-review evals. Cloudflare signed a seven-year, $8.6B-plus dedicated AI computing deal with an unnamed U.S. AI company, estimating AI agents will outnumber humans online 1,000 to 1 within five years. And OpenAI submitted its in-house Jalapeño chip to AgentX, claiming up to 17x better performance per watt than NVIDIA's Vera Rubin NVL72, per SemiAnalysis.&lt;/p&gt;
+&lt;p id="humans"&gt;&lt;strong&gt;Humans:&lt;/strong&gt; Anthropic estimates AI added 0.3–1 percentage points a year to U.S. labor productivity growth since 2025, with stagnant real pay and a falling labor share — output per hour up over 20% in more-exposed industries versus 3% elsewhere, though total factor productivity has not clearly accelerated. Texas passed California in utility-scale solar in 2024 and added 8.7 GW in 2025 versus California's 1.6 GW, with $1.45/watt plants and 48-month median waits versus 80. Chinese users are merging American Starseed beliefs with Han nationalism through AI videos that viewers believe even when labeled AI. Matt Clancy's task-based model shows wages can collapse once enough tasks are automated relative to the capital-to-labor ratio, even if machines can't do everything. Meta will limit teens to two hours of scrolling a day from February under a state attorneys general settlement, with Night Mode blocking feeds midnight to 6AM.&lt;/p&gt;
+&lt;p id="ideas-and-discovery"&gt;&lt;strong&gt;Ideas and discovery:&lt;/strong&gt; Lionel Page argues the hard problem of consciousness resembles 19th-century vitalism — an intuition that minds are separate from bodies. Paul Graham expects AI to uncover bogus humanities and social-science papers, protected until now because no one reads them. The kana Rust pipeline translates Korean webtoons with AI agents — 40 chapters, zero manual image edits. An Austin court administrator resigned Dec. 9 after Claude flagged 83 city credit-card payments totaling $212,000 to a design studio state filings reportedly listed him as owning. The issue closes with a recommendation to build short periods of silence into 2027 and William H. Whyte's aphorism: 'The great enemy of communication, we find, is the illusion of it.'&lt;/p&gt;
+&lt;p id="notable-stories-24"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Unsupervised Learning NO. 554 — Model-in-the-Loop Exploitation, OpenAI Skydive Analysis, ARTEX Analysis, OffSec Model Access Issues&lt;/strong&gt; &amp;mdash; Single issue entry per instructions; beehiiv tracking links returned 403 and could not be resolved to a direct article URL&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://danielmiessler.com/"&gt;Unsupervised Learning NO. 554&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-unsupervised-learning-554-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Openwall oss-security — 11 posts, Dec 18 (folded mailing-list entry)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-openwall-oss-security-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-openwall-oss-security-dec-18</id>
+<published>2026-12-18T12:00:24Z</published>
+<updated>2026-12-18T12:00:24Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="apache-druid-rce-cve-2026-111799"&gt;&lt;strong&gt;Apache Druid RCE (CVE-2026-111799).&lt;/strong&gt; Druid 37.0.0-38.0.0: an authenticated user with read access to a datasource can execute arbitrary code as the Druid process via MSQ query-context parameters applied as JVM options/system properties when launching worker tasks. Upgrade to 39.0.0+.&lt;/p&gt;
+&lt;p id="mediatek-mt-wifi-auth-bypasses-persist"&gt;&lt;strong&gt;MediaTek mt_wifi auth bypasses persist.&lt;/strong&gt; Follow-up to the Dec 12 disclosure: GL.iNet firmware 4.11.5 (still mt_wifi 7.6.7.1) fixes most published WPA2/WPA3 attacks, but the researcher re-tested over the air and in emulation and some authentication bypasses still work, in GL.iNet's fixed firmware and in MediaTek's own source (7.6.6.1/7.6.7.2/7.6.7.3).&lt;/p&gt;
+&lt;p id="go-crypto-tls-ech-state-bug"&gt;&lt;strong&gt;Go crypto/tls ECH state bug.&lt;/strong&gt; A report that Encrypted Client Hello acceptance state set during HelloRetryRequest is not rolled back when the final ServerHello fails ECH confirmation, contrary to RFC 9849 section 6.1.5's MUST-terminate, with a PoC; a follow-up post updates the PoC (ECHConfig fetch added).&lt;/p&gt;
+&lt;p id="krb5-1-22-5-emergency-release"&gt;&lt;strong&gt;krb5 1.22.5 emergency release.&lt;/strong&gt; MIT Kerberos 1.22.5: realms that upgraded to 1.22.4 since Monday should upgrade post-haste — a kadmind denial-of-service fix in 1.22.4 inadvertently created a serious security regression.&lt;/p&gt;
+&lt;p id="webkitgtk-wpe-webkit-wsa-2026-0008"&gt;&lt;strong&gt;WebKitGTK / WPE WebKit WSA-2026-0008.&lt;/strong&gt; Seven CVEs fixed before 2.54.3, including malicious-web-content issues credited in part to OpenAI Codex Security.&lt;/p&gt;
+&lt;p id="vim-9-2-1540-1545"&gt;&lt;strong&gt;Vim 9.2.1540-1545.&lt;/strong&gt; Six medium-severity fixes: Ex command execution via newline in tags file names, out-of-bounds reads in terminal OSC and spell-file handling, untrusted pointer dereference, and netrw command injection via directory names.&lt;/p&gt;
+&lt;p id="apache-camel-karavan-cve-2026-148715-cvss-8-8"&gt;&lt;strong&gt;Apache Camel Karavan (CVE-2026-148715, CVSS 8.8).&lt;/strong&gt; Deactivating or deleting a Karavan user (4.14.2 before 4.22.3) did not revoke access: password login, existing sessions and API tokens all kept working with the account's roles.&lt;/p&gt;
+&lt;p id="apache-pinot-row-level-bypass-cve-2026-140125"&gt;&lt;strong&gt;Apache Pinot row-level bypass (CVE-2026-140125).&lt;/strong&gt; Pinot 1.4.0-1.5.1 does not enforce row-level filters for single-stage GAPFILL queries on offline/real-time physical tables; upgrade to 1.6.0.&lt;/p&gt;
+&lt;p id="prosody-13-0-9-security-release"&gt;&lt;strong&gt;Prosody 13.0.9 security release.&lt;/strong&gt; Fixes for the stable 13.0 branch, including DANE issues; less severe than 13.0.8 but upgrade urged as soon as possible.&lt;/p&gt;
+&lt;p id="net-ssleay-crlf-injection-cve-2026-92292"&gt;&lt;strong&gt;Net::SSLeay CRLF injection (CVE-2026-92292).&lt;/strong&gt; Net::SSLeay::Handle before 2.00 for Perl allows CRLF injection into the proxy CONNECT request via the host name in make_socket when a proxy is configured.&lt;/p&gt;
+&lt;p id="notable-stories-25"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/5"&gt;CVE-2026-111799: Apache Druid RCE by read-access users via MSQ query context&lt;/a&gt; &amp;mdash; Druid 37-38, upgrade 39+&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/6"&gt;MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypasses in GL.iNet's fixed firmware and MediaTek's source&lt;/a&gt; &amp;mdash; 4.11.5 fixes most, not all&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/7"&gt;[Golang] crypto/tls ECH HRR acceptance state not rolled back on final ServerHello rejection&lt;/a&gt; &amp;mdash; RFC 9849 MUST-terminate, PoC&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/19/3"&gt;Re: [Golang] crypto/tls ECH — updated PoC&lt;/a&gt; &amp;mdash; Follow-up with ECHConfig fetch&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/8"&gt;Fwd: krb5-1.22.5 is released&lt;/a&gt; &amp;mdash; 1.22.4 kadmind fix created serious regression&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/3"&gt;WebKitGTK and WPE WebKit Security Advisory WSA-2026-0008&lt;/a&gt; &amp;mdash; 7 CVEs, fixed in 2.54.3&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/4"&gt;[vim-security] security advisories for Vim&lt;/a&gt; &amp;mdash; Patches 9.2.1540-1545, medium&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/2"&gt;CVE-2026-148715: Apache Camel Karavan deactivated/deleted users keep access&lt;/a&gt; &amp;mdash; CVSS 8.8&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/19/1"&gt;CVE-2026-140125: Apache Pinot row-level security bypass in GAPFILL&lt;/a&gt; &amp;mdash; 1.4.0-1.5.1, upgrade 1.6.0&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/9"&gt;Fwd: [ANN] Prosody 13.0.9 security release&lt;/a&gt; &amp;mdash; Stable 13.0 branch&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/19/2"&gt;CVE-2026-92292: Net::SSLeay::Handle CRLF injection into proxy CONNECT&lt;/a&gt; &amp;mdash; Before 2.00&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-openwall-oss-security-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Dark Reading — Dec. 17 - US Government Agencies Hit by AI-Driven NemesIIS Attacks | Shai-Hulud Returns, This Time Targeting AI Agents</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-dark-reading-dec-17"/>
@@ -932,181 +1087,5 @@
 &lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/12/4"&gt;The GNU C Library security advisories update for 2026-12-11&lt;/a&gt; &amp;mdash; Archive-sourced; did not reach mailbox&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/11/"&gt;oss-security (Openwall mailing list)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#full-oss-security-dec-11"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading (09:01 ET Daily Edition) — Dec. 10 - Critical Microsoft ‘NemesIIS’ Flaw Under Active Exploitation</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-dark-reading-daily-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-dark-reading-daily-dec-10</id>
-<published>2026-12-10T12:00:23Z</published>
-<updated>2026-12-10T12:00:23Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="nemesiis-under-active-exploitation"&gt;&lt;strong&gt;NemesIIS under active exploitation.&lt;/strong&gt; CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.&lt;/p&gt;
-&lt;p id="claude-cowork-sandbox-escape"&gt;&lt;strong&gt;Claude Cowork sandbox escape.&lt;/strong&gt; A Linux bug reported at Black Hat Europe lets an AI agent be used by attackers to quietly run code on a user's machine while they are not looking.&lt;/p&gt;
-&lt;p id="fortra-cobalt-strike-attack"&gt;&lt;strong&gt;Fortra Cobalt Strike attack.&lt;/strong&gt; Fortra confirmed that an unspecified incident in which it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.&lt;/p&gt;
-&lt;p id="glucose-monitor-bugs"&gt;&lt;strong&gt;Glucose monitor bugs.&lt;/strong&gt; Diabetes monitors can be hacked and certain Chinese IoT vendors are not rushing to fix them, posing a real if not likely risk, especially for patients using automatic insulin pumps.&lt;/p&gt;
-&lt;p id="dolos-image-hidden-instructions"&gt;&lt;strong&gt;'Dolos' image-hidden instructions.&lt;/strong&gt; The steganographic attack hides malicious instructions inside images, described as the next obfuscated phase of prompt-injection-style attacks that can derail AI agents.&lt;/p&gt;
-&lt;p id="access-reviews-as-compliance-theater"&gt;&lt;strong&gt;Access reviews as compliance theater.&lt;/strong&gt; Commentary argues most access reviews focus on compliance rather than effectiveness and outlines what to do instead to reduce risk.&lt;/p&gt;
-&lt;p id="accountability-for-ai-agents"&gt;&lt;strong&gt;Accountability for AI agents.&lt;/strong&gt; Commentary argues an agent is not ready to deploy if no one can explain who authorized it, what it can change, how to stop it, and who owns the consequences.&lt;/p&gt;
-&lt;p id="notable-stories-24"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Critical Microsoft ‘NemesIIS’ Flaw Under Active Exploitation&lt;/strong&gt; &amp;mdash; CVE-2026-142748 IIS RCE&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Linux Bug Enables Sandbox Escape in Claude Cowork&lt;/strong&gt; &amp;mdash; Black Hat Europe&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Fortra Confirms Cobalt Strike Disruption Was a Cyberattack&lt;/strong&gt; &amp;mdash; Licenses revoked, download server offline&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Glucose Monitor Bugs Could Open Door to Fatal Overdoses&lt;/strong&gt; &amp;mdash; Black Hat Europe; insulin-pump risk&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;‘Dolos’ AI Attack Hides Malicious Instructions Inside Images&lt;/strong&gt; &amp;mdash; Steganographic prompt injection&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Access Reviews Are Compliance Theater; Here’s What Actually Reduces Risk&lt;/strong&gt; &amp;mdash; Commentary&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Who’s Responsible for the AI Agents Running in Your Network?&lt;/strong&gt; &amp;mdash; Commentary&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-trump-nominee-hearing/876906/"&gt;Trump’s national cyber director nominee awaits tough questions&lt;/a&gt; &amp;mdash; Elsewhere in cyber (Cybersecurity Dive)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com"&gt;Dark Reading (09:01 ET Daily Edition)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-dark-reading-daily-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading (11:01 ET Weekly Edition) — Dec. 10 - Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes | Critical ‘NemesIIS’ Flaw Under Active Exploitation</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-dark-reading-weekly-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-dark-reading-weekly-dec-10</id>
-<published>2026-12-10T12:00:24Z</published>
-<updated>2026-12-10T12:00:24Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="overlap-with-the-09-01-daily-plus-new-items"&gt;&lt;strong&gt;Overlap with the 09:01 Daily, plus new items.&lt;/strong&gt; This Weekly Edition repeats the NemesIIS, Claude Cowork, access-review, AI-agent accountability, and Elsewhere items from the 09:01 edition; the paragraphs below focus on what is new or expanded here.&lt;/p&gt;
-&lt;p id="microsoft-closes-2026-patch-tuesday"&gt;&lt;strong&gt;Microsoft closes 2026 Patch Tuesday.&lt;/strong&gt; December's release included more than 1,300 fixes, patches for two zero-days under active exploitation, and the critical .NET flaw dubbed "NemesIIS."&lt;/p&gt;
-&lt;p id="nemesiis-repeated-from-daily"&gt;&lt;strong&gt;NemesIIS (repeated from Daily).&lt;/strong&gt; CVE-2026-142748 is a remote code execution flaw affecting Microsoft IIS with potentially broad reach across the tech ecosystem.&lt;/p&gt;
-&lt;p id="lessons-from-the-outlook-outage"&gt;&lt;strong&gt;Lessons from the Outlook outage.&lt;/strong&gt; Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.&lt;/p&gt;
-&lt;p id="asian-financial-breaches"&gt;&lt;strong&gt;Asian financial breaches.&lt;/strong&gt; Threat actors hit South Korea, Singapore, and Hong Kong financial centers within days, prompting regulators to urge banks and consumers to shore up security.&lt;/p&gt;
-&lt;p id="fbi-on-artex-speed"&gt;&lt;strong&gt;FBI on Artex speed.&lt;/strong&gt; A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.&lt;/p&gt;
-&lt;p id="mirai-still-dominates-edge-payloads"&gt;&lt;strong&gt;Mirai still dominates edge payloads.&lt;/strong&gt; The decade-old botnet accounted for 92.9% of unique payloads against edge devices over a recent 12-month period, exposing persistent IoT/OT security gaps.&lt;/p&gt;
-&lt;p id="notable-stories-25"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes&lt;/strong&gt; &amp;mdash; Two exploited zero-days; NemesIIS&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Ready, Set, Remediate! Lessons From the Outlook Outage &amp;amp; Beyond&lt;/strong&gt; &amp;mdash; THE EDGE&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Linux Bug Enables Sandbox Escape in Claude Cowork&lt;/strong&gt; &amp;mdash; Repeat from 09:01 Daily&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;South Korea, Singapore, Hong Kong Scramble Following Financial Breaches&lt;/strong&gt; &amp;mdash; DR GLOBAL&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;FBI: Artex Won’t Wait for Human-Speed Containment Measures&lt;/strong&gt; &amp;mdash; Automated revocation/isolation&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mirai’s IoT/OT Threat Dominance Exposes Persistent Security Gaps&lt;/strong&gt; &amp;mdash; 92.9% of unique edge payloads&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com"&gt;Dark Reading (11:01 ET Weekly Edition)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-dark-reading-weekly-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>tl;dr sec — [tl;dr sec] #357 - Mitigeddon, Patching Playbook, Sample ARTEX Dataset</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-sec-357"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-tldr-sec-357</id>
-<published>2026-12-10T12:00:25Z</published>
-<updated>2026-12-10T12:00:25Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="mitigeddon-exploitation-data"&gt;&lt;strong&gt;Mitigeddon exploitation data.&lt;/strong&gt; Datadog's public site aggregates osv.dev, CISA KEV, VulnCheck KEV, and Datadog telemetry to show exploitation timelines and real-world prevalence for impactful CVEs; CVE volume reached 105k in 2026 (up from 40k in 2024), only 0.6-0.8% are exploited in the wild, 17% of exploited flaws were exploited the same day as release and another 20% within a week, and median disclosure-to-exploitation fell to 33 days from 60 days in 2025 and 163 days in 2024.&lt;/p&gt;
-&lt;p id="artex-attacks-a-synthetic-fintech"&gt;&lt;strong&gt;ARTEX attacks a synthetic fintech.&lt;/strong&gt; In a lab, ARTEX on a self-hosted DeepSeek V4.1 Flash model went from one prompt and no credentials to Domain Admin in under 2 hours and Entra ID Global Admin in just over 4 hours against Mizan Chain, a synthetic 20-person Azure fintech; it ran 7,217 commands, wrote 722 scripts and payloads, and took the customer database 30 seconds in. A ~401 GB unlabelled dataset (AIR-DS-2026-001) was released on Hugging Face.&lt;/p&gt;
-&lt;p id="trail-of-bits-patching-playbook"&gt;&lt;strong&gt;Trail of Bits patching playbook.&lt;/strong&gt; Built from 500+ merged upstream fixes in projects such as PHP, Node.js, SQLite, and OpenSSL, the playbook uses threat modeling, reproduce-and-prove-fix testing, regression hunting (21 of 130+ merged patches broke something), and guided review; it helped Scapy maintainers merge 80 patches in three weeks.&lt;/p&gt;
-&lt;p id="electrong-open-sourced"&gt;&lt;strong&gt;ElectroNG open-sourced.&lt;/strong&gt; Doyensec open-sourced its commercial Electron SAST tool and core analysis engine under Apache 2.0, with ~60 security checks, a database of 650+ known Electron vulnerabilities, enhanced HTML/JavaScript/TypeScript parsing, version-aware detection, and a desktop triage UI.&lt;/p&gt;
-&lt;p id="cryptopocalypse-timeline"&gt;&lt;strong&gt;'Cryptopocalypse' timeline.&lt;/strong&gt; Notes on the December 2026 episode say the most likely explanation, shared by many cryptographers, is a newly found algorithm needing about 2^(n/3) operations, dropping P-256 from 128 to ~85 bits of security; whether that is practical is unclear, with breaking 85 bits estimated at $10 million to $1 billion.&lt;/p&gt;
-&lt;p id="agent-attribution-in-aws"&gt;&lt;strong&gt;Agent attribution in AWS.&lt;/strong&gt; Aidan Steele shows how AWS enhanced trusted identity propagation can distinguish CloudTrail activity by an engineer from that of an AI agent on their laptop, using a demo OIDC IdP, macOS App Attest, and Secure Enclave keys; detection is best-effort because a malicious agent could use a clean environment.&lt;/p&gt;
-&lt;p id="aws-re-invent-security-picks"&gt;&lt;strong&gt;AWS re:Invent security picks.&lt;/strong&gt; Wiz's Scott Piper highlights agent identity: sts:GetScopedCredentials, IAM Access Troubleshooter, Trusted Identity Propagation, SPIFFE-based workload identity, 90-day AWS Sign-in credentials with an encrypted Credential Daemon, and an aws signup command that lets agents create accounts outside an Org.&lt;/p&gt;
-&lt;p id="third-wave-agentic-offense"&gt;&lt;strong&gt;Third Wave agentic offense.&lt;/strong&gt; A Cloud Security Alliance white paper on Agentic Offensive Frameworks such as ARTEX and Cairn maps 20 risks to controls and recommends pre-approving security-team actions up to shutting down compromised production systems; one responder reported an ~18-hour attacker pause after edge responses told the attacker's model the activity was unauthorized.&lt;/p&gt;
-&lt;p id="notable-stories-26"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Introducing Mitigeddon: Real-world exploitation and prevalence data for impactful CVEs&lt;/strong&gt; &amp;mdash; 105k CVEs in 2026; 33-day median to exploitation&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Inside Mizan Chain: The Fintech I Built for ARTEX to Attack (Part 1)&lt;/strong&gt; &amp;mdash; Domain Admin in under 2 hours; ~401 GB dataset&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;A patching playbook built from 500+ merged fixes&lt;/strong&gt; &amp;mdash; Trail of Bits&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ElectroNG is now open source!&lt;/strong&gt; &amp;mdash; Doyensec Electron SAST, Apache 2.0&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cryptopocalypse (or lack thereof?)&lt;/strong&gt; &amp;mdash; P-256 possibly ~85 bits&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Agent attribution via Trusted Identity Propagation&lt;/strong&gt; &amp;mdash; AWS TIP demo&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Top AWS re:Invent Announcements for Security Teams in 2026&lt;/strong&gt; &amp;mdash; Wiz / Scott Piper&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The Third Wave: ARTEX and Agentic Offensive Frameworks&lt;/strong&gt; &amp;mdash; Cloud Security Alliance white paper&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldrsec.com"&gt;tl;dr sec&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-tldr-sec-357"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA Known Exploited Vulnerabilities — CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cisa-kev-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cisa-kev-dec-10</id>
-<published>2026-12-10T12:00:26Z</published>
-<updated>2026-12-10T12:00:26Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="four-kev-additions"&gt;&lt;strong&gt;Four KEV additions.&lt;/strong&gt; CISA added four vulnerabilities to its Known Exploited Vulnerabilities Catalog on Dec. 10, 2026, based on evidence of active exploitation.&lt;/p&gt;
-&lt;p id="cve-2026-0342-palo-alto-pan-os"&gt;&lt;strong&gt;CVE-2026-0342 — Palo Alto PAN-OS.&lt;/strong&gt; Improper Verification of Cryptographic Signature Vulnerability.&lt;/p&gt;
-&lt;p id="cve-2026-105519-microsoft-windows"&gt;&lt;strong&gt;CVE-2026-105519 — Microsoft Windows.&lt;/strong&gt; Improper Resolution of Path Equivalence Vulnerability.&lt;/p&gt;
-&lt;p id="cve-2026-136858-jetbrains-teamcity"&gt;&lt;strong&gt;CVE-2026-136858 — JetBrains TeamCity.&lt;/strong&gt; Authorization Bypass Through User-Controlled Key Vulnerability.&lt;/p&gt;
-&lt;p id="cve-2026-147577-fortinet"&gt;&lt;strong&gt;CVE-2026-147577 — Fortinet.&lt;/strong&gt; FortiAnalyzer and FortiManager Improper Authentication Vulnerability.&lt;/p&gt;
-&lt;p id="bod-26-04-context"&gt;&lt;strong&gt;BOD 26-04 context.&lt;/strong&gt; The directive requires Federal Civilian Executive Branch agencies to prioritize rapid remediation of high-risk KEV vulnerabilities on publicly exposed assets that grant total control post-exploitation, while deferring lower-risk ones, and sets expectations for checking compromise before patching; CISA encourages all organizations to adopt risk-based vulnerability management.&lt;/p&gt;
-&lt;p id="notable-stories-27"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-0342"&gt;CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&lt;/a&gt; &amp;mdash; KEV addition&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-105519"&gt;CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability&lt;/a&gt; &amp;mdash; KEV addition&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-136858"&gt;CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability&lt;/a&gt; &amp;mdash; KEV addition&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-147577"&gt;CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability&lt;/a&gt; &amp;mdash; KEV addition&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"&gt;CISA Adds Four Known Exploited Vulnerabilities to Catalog&lt;/a&gt; &amp;mdash; CISA alert&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"&gt;CISA Known Exploited Vulnerabilities&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-cisa-kev-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA ICS Advisories — CISA Releases Seven Industrial Control Systems Advisories</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cisa-ics-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cisa-ics-dec-10</id>
-<published>2026-12-10T12:00:27Z</published>
-<updated>2026-12-10T12:00:27Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="seven-ics-advisories-released"&gt;&lt;strong&gt;Seven ICS advisories released.&lt;/strong&gt; CISA released seven Industrial Control Systems advisories on Dec. 10, 2026, and encourages users and administrators to review them for technical details and mitigations; the email lists titles and links only, with no vulnerability details in the body.&lt;/p&gt;
-&lt;p id="icsa-26-344-01"&gt;&lt;strong&gt;ICSA-26-344-01.&lt;/strong&gt; Cirrus Link Solutions, LLC MQTT Engine module for Inductive Automation Ignition.&lt;/p&gt;
-&lt;p id="icsa-26-344-02"&gt;&lt;strong&gt;ICSA-26-344-02.&lt;/strong&gt; CyberPower Systems PowerPanel Business Edition (PPBE).&lt;/p&gt;
-&lt;p id="icsa-26-344-03"&gt;&lt;strong&gt;ICSA-26-344-03.&lt;/strong&gt; Dynon SkyView HDX EFIS.&lt;/p&gt;
-&lt;p id="icsa-26-344-04-and-05"&gt;&lt;strong&gt;ICSA-26-344-04 and -05.&lt;/strong&gt; Sungrow Logger1000A (ICSA-26-344-04) and Sunhillo Sureline (ICSA-26-344-05).&lt;/p&gt;
-&lt;p id="icsa-26-344-06-and-medical-advisory"&gt;&lt;strong&gt;ICSA-26-344-06 and medical advisory.&lt;/strong&gt; Systerel S2OPC (ICSA-26-344-06) and Mindray TE5, TE7, TE7 Max Ultrasound Machines (ICSMA-26-344-01).&lt;/p&gt;
-&lt;p id="notable-stories-28"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"&gt;ICSA-26-344-01 Cirrus Link Solutions MQTT Engine module for Inductive Automation Ignition&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"&gt;ICSA-26-344-02 CyberPower Systems PowerPanel Business Edition (PPBE)&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"&gt;ICSA-26-344-03 Dynon SkyView HDX EFIS&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"&gt;ICSA-26-344-04 Sungrow Logger1000A&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"&gt;ICSA-26-344-05 Sunhillo Sureline&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"&gt;ICSA-26-344-06 Systerel S2OPC&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"&gt;ICSMA-26-344-01 Mindray TE5, TE7, TE7 Max Ultrasound Machines&lt;/a&gt; &amp;mdash; ICS medical advisory&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/news-events/ics-advisories"&gt;CISA ICS Advisories&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-cisa-ics-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA ASP.NET/.NET advisory — Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cisa-aspnet-nemesiis-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-cisa-aspnet-nemesiis-dec-10</id>
-<published>2026-12-10T12:00:28Z</published>
-<updated>2026-12-10T12:00:28Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="nemesiis-requires-immediate-patching"&gt;&lt;strong&gt;NemesIIS requires immediate patching.&lt;/strong&gt; CVE-2026-142748 is a code-injection vulnerability in ASP.NET on Microsoft .NET Framework hosted on IIS that can allow unauthenticated remote code execution via a specially crafted HTTP request, including to default applications, potentially enabling data theft and service disruption.&lt;/p&gt;
-&lt;p id="affected-versions-and-kev-status"&gt;&lt;strong&gt;Affected versions and KEV status.&lt;/strong&gt; Depending on the Windows release, .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1 are affected; CISA added CVE-2026-142748 to the KEV Catalog on Dec. 9, 2026.&lt;/p&gt;
-&lt;p id="patch-and-restart"&gt;&lt;strong&gt;Patch and restart.&lt;/strong&gt; CISA urges applying the Dec. 8, 2026 .NET Framework security updates and restarting affected systems, prioritizing internet-facing IIS servers including default configurations, then verifying installation and version.&lt;/p&gt;
-&lt;p id="temporary-mitigations"&gt;&lt;strong&gt;Temporary mitigations.&lt;/strong&gt; If patching immediately is impossible, restrict access to internet-facing IIS where possible with WAF rules blocking known exploitation attempts; WAF rules are a temporary compensating control and do not replace patching. Third-party applications using vulnerable ASP.NET also need vendor updates, since the flaw is in the runtime compilation pipeline.&lt;/p&gt;
-&lt;p id="post-patch-hardening-and-hunting"&gt;&lt;strong&gt;Post-patch hardening and hunting.&lt;/strong&gt; After patching exposed IIS servers, rotate ASP.NET machine keys and restart IIS or the host, and review WAF, reverse-proxy, and IIS logs (including HTTPERR) for anomalous requests containing encoded quotation marks, Unicode punctuation variants, or line separators in URL paths.&lt;/p&gt;
-&lt;p id="notable-stories-29"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"&gt;Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching&lt;/a&gt; &amp;mdash; CISA alert&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#securityUpdates"&gt;.NET Framework Remote Code Execution Vulnerability (CVE-2026-142748)&lt;/a&gt; &amp;mdash; Microsoft guidance&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359"&gt;Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations&lt;/a&gt; &amp;mdash; Microsoft Azure WAF guidance&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.slcyber.io/research/nemesiis-writeup"&gt;NemesIIS: The Path to RCE in Microsoft IIS&lt;/a&gt; &amp;mdash; Searchlight Labs&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.aikido.dev/blog/nemesiis"&gt;NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it&lt;/a&gt; &amp;mdash; Aikido&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov"&gt;CISA ASP.NET/.NET advisory&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-cisa-aspnet-nemesiis-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>oss-security (Openwall mailing list) — 14 posts: orjson unpatched, Xen XSA-544–547, Samba, apple-zlib</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-oss-security-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-oss-security-dec-10</id>
-<published>2026-12-10T12:00:29Z</published>
-<updated>2026-12-10T12:00:29Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="unpatched-orjson-vulnerabilities"&gt;&lt;strong&gt;Unpatched orjson vulnerabilities.&lt;/strong&gt; Trail of Bits and OpenAI disclosed flaws in the orjson Python JSON library that can allow arbitrary code execution when serializing untrusted data and let attackers alter what an application reads when parsing untrusted JSON. There is no patched upstream release despite outreach since August 6; about 3,000 packages depend on orjson directly (17,000 indirectly, ~8 million downloads/day). Advice: migrate to the standard library json module or pydantic_core, or use the temporary meteorjson fork. A follow-up notes upstream disabled issues/PRs in January 2026.&lt;/p&gt;
-&lt;p id="xen-advisories-xsa-544-to-547-v2"&gt;&lt;strong&gt;Xen advisories XSA-544 to 547 (v2).&lt;/strong&gt; Four Linux Xen advisories: frontends and backends can trigger use-after-free in each other (CVE-2026-145923, CVE-2026-145927); pciback allows reads of unassigned PCI config space (CVE-2026-145924); possible memory corruption via multicast filter addresses (CVE-2026-145925); and a guest can trigger DoS via xen-netback (CVE-2026-145926).&lt;/p&gt;
-&lt;p id="openstack-cross-tenant-leaks"&gt;&lt;strong&gt;OpenStack cross-tenant leaks.&lt;/strong&gt; OSSA-2026-057: Skyline's Prometheus query API leaks metrics across projects (CVE-2026-131921). OSSA-2026-058: Mistral X-Target headers allow cross-tenant resource access (CVE-2026-144709).&lt;/p&gt;
-&lt;p id="apache-camel-kamelets-tls-verification-disabled"&gt;&lt;strong&gt;Apache Camel Kamelets TLS verification disabled.&lt;/strong&gt; CVE-2026-132172 (CVSS 7.4): spring-rabbitmq-source and spring-rabbitmq-sink in Camel Kamelets 4.4.0 before 4.24.0 disable TLS certificate and host name verification for amqps connections.&lt;/p&gt;
-&lt;p id="samba-rsyslog-zip4j-apple-zlib"&gt;&lt;strong&gt;Samba, rsyslog, zip4j, apple-zlib.&lt;/strong&gt; Samba 4.25.3 / 4.24.10 / 4.23.14 security releases are out. rsyslog's imfile lets local users crash rsyslogd through followed symlinks in watched directories (GHSA-cc95-63cx-9c9v). Upstream fixed zip4j's seven security issues in v2.12.0 with CVE IDs assigned. Project Zero found CVE-2026-28920, an uninitialized memory disclosure in inflate in Apple's zlib fork, via LLM-assisted fuzzing.&lt;/p&gt;
-&lt;p id="correction"&gt;&lt;strong&gt;Correction.&lt;/strong&gt; MITRE declined a CVE for the @shelf/aws-lambda-libreoffice OS command injection report; the function is not documented for untrusted input and sanitising is the caller's responsibility, so the advisory was reclassified as a usage note.&lt;/p&gt;
-&lt;p id="delivery-note"&gt;&lt;strong&gt;Delivery note.&lt;/strong&gt; The archive lists 11 posts for Dec 10 (UTC day); only 3 of those reached the mailbox (4 more mailbox posts were Dec 10 ET evening, filed under Dec 11 in the archive). The 8 archive-only posts are included above via archive links.&lt;/p&gt;
-&lt;p id="notable-stories-30"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/1"&gt;Re: @shelf/aws-lambda-libreoffice (npm) &amp;lt;= 8.0.5: OS command injection&lt;/a&gt; &amp;mdash; Correction: MITRE declined a CVE; function not documented for untrusted input and sanitising is caller's responsibility, advisory reclassified as usage note.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/2"&gt;Re: zip4j: Seven Security Issues&lt;/a&gt; &amp;mdash; Upstream fixed the seven zip4j security issues in v2.12.0; CVE IDs assigned.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/3"&gt;Samba 4.25.3, 4.24.10 and 4.23.14 Security Releases are available for Download&lt;/a&gt; &amp;mdash; Forwarded Samba security release announcement for 4.25.3, 4.24.10 and 4.23.14.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/4"&gt;CVE-2026-132172: Apache Camel Kamelets: spring-rabbitmq-source and spring-rabbitmq-sink disable TLS certificate and host name verification for amqps&lt;/a&gt; &amp;mdash; CVE-2026-132172 (CVSS 7.4): Camel Kamelets 4.4.0 before 4.24.0 disable TLS cert/hostname verification for amqps in spring-rabbitmq source/sink.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/5"&gt;rsyslog: imfile: local users can crash rsyslogd through followed symlinks in watched directories (GHSA-cc95-63cx-9c9v)&lt;/a&gt; &amp;mdash; GHSA-cc95-63cx-9c9v: local users can crash rsyslogd via followed symlinks in imfile watched directories; fix commit linked.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/6"&gt;[OSSA-2026-057] OpenStack Skyline: Skyline Prometheus query API leaks metrics across projects (CVE-2026-131921)&lt;/a&gt; &amp;mdash; OSSA-2026-057 / CVE-2026-131921: Skyline Prometheus query API leaks metrics across projects.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/7"&gt;[OSSA-2026-058] OpenStack Mistral: Mistral X-Target headers allow cross-tenant resource access (CVE-2026-144709)&lt;/a&gt; &amp;mdash; OSSA-2026-058 / CVE-2026-144709: Mistral X-Target headers allow cross-tenant resource access.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/8"&gt;Xen Security Advisory 544 v2 (CVE-2026-145923,CVE-2026-145927) - Linux: frontends and backends can trigger UAF in each other&lt;/a&gt; &amp;mdash; XSA-544 v2: Linux frontends and backends can trigger use-after-free in each other (CVE-2026-145923, CVE-2026-145927).&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/9"&gt;Xen Security Advisory 545 v2 (CVE-2026-145924) - Linux: pciback allows reads of unassigned PCI config space&lt;/a&gt; &amp;mdash; XSA-545 v2 / CVE-2026-145924: Linux pciback allows reads of unassigned PCI config space.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/10"&gt;Xen Security Advisory 546 v2 (CVE-2026-145925) - Linux: possible memory corruption via multicast filter addresses&lt;/a&gt; &amp;mdash; XSA-546 v2 / CVE-2026-145925: possible Linux memory corruption via multicast filter addresses.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/11"&gt;Xen Security Advisory 547 v2 (CVE-2026-145926) - Linux: guest can trigger DoS via xen-netback&lt;/a&gt; &amp;mdash; XSA-547 v2 / CVE-2026-145926: guest can trigger DoS via xen-netback.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/11/1"&gt;Unpatched vulnerabilities in orjson&lt;/a&gt; &amp;mdash; Trail of Bits/OpenAI: unpatched orjson flaws allow code execution serializing untrusted data; ~3,000 direct dependents, no patched release; migrate to stdlib json/pydantic_core. (Dec 10 ET evening; Dec 11 archive day)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/11/2"&gt;CVE-2026-28920 found in apple-zlib with LLM-assisted fuzzing&lt;/a&gt; &amp;mdash; Project Zero: uninitialized memory disclosure in inflate in Apple's zlib fork. (Dec 10 ET evening; Dec 11 archive day)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/11/3"&gt;Re: Unpatched vulnerabilities in orjson&lt;/a&gt; &amp;mdash; Eli Schwartz: upstream disabled issues/PRs in Jan 2026, a poor sign for dependability.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/10/"&gt;oss-security (Openwall mailing list)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-oss-security-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

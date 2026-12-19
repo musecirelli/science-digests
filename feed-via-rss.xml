@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-17T12:00:00Z</updated>
+<updated>2026-12-18T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — Top stories published Dec 18</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss-bleepingcomputer-top-stories-published-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#rss-bleepingcomputer-top-stories-published-dec-18</id>
+<published>2026-12-18T12:00:25Z</published>
+<updated>2026-12-18T12:00:25Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"&gt;Quest Diagnostics breach exposes health data of 2.45 million patients&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Quest's Dec 18 SEC 8-K puts the October Quanum Lab Services Manager breach at ~2.45 million people notified; exposed data may include SSNs, lab orders/diagnoses/results and insurance IDs. Mailed notices plus free Kroll identity monitoring.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"&gt;Deloitte data breach exposed info of nearly 390,000 employees&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;September intrusion into Deloitte US internal payroll records affected 389,450 people; names, SSNs, birth dates, compensation, bank account/routing and corporate card numbers. No client data, no claimant yet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"&gt;Polish energy giants hit by cyberattacks disrupting gas station sales&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Orlen's fuel-station card payments disrupted (distribution resumed ~8 hours later; energy minister said Orlen points to Russia, no definitive attribution) and Tauron's sales subsidiaries breached, possibly exposing a significant number of customers' personal data; no evidence the two attacks are connected.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"&gt;New Barracuda ESG vulnerability exploited in zero-day attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;CVE-2026-151754: unauthenticated command injection via a mail-log web endpoint in Email Security Gateway, exploited on a limited number of appliances (root, persistent files, deleted logs). Patch BNSF-40690 for 9.2-9.4.x; 9.1.x and earlier must upgrade to 9.4.0.033. CISA KEV, federal deadline Sunday.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"&gt;SonicWall warns of critical SMA1000 flaw targeted in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;CVE-2026-152654: authentication bypass in the SMA1000 management console REST API (6210/7210/8200v), suspected exploitation attempts, customer compromise unconfirmed. Upgrade to 12.4.3-04052+, restrict management interface and block inbound SSH meanwhile; ~400 appliances exposed online.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 19 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-19-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-19-morning</id>
+<published>2026-12-18T12:00:26Z</published>
+<updated>2026-12-18T12:00:26Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://murugappan.com/long-live-annas-archive/"&gt;Long Live Anna's Archive&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;1,233 points, 322 comments — the day's top HN story.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://project-elyx.github.io/ATor/"&gt;Anna's Archive Torrent Swarm Triage&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Triage of the Anna's Archive torrent swarm. 1,226 points, 333 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://enshittification.peng.ly/"&gt;Everything Is Shit Now&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Enshittification essay. 819 points, 488 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"&gt;Gemini Helium&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Google's Gemini Helium model announcement. 725 points, 589 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/jonathanmuller/NoModem"&gt;NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;LTE implemented on a $5 ESP32-S3 with no modem chip or SIM. 691 points, 182 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/rattle"&gt;Anthropic's Rattle Language&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Anthropic's Rattle language repo. 689 points, 401 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://dev.meta.ai/models/muse-glimmer"&gt;Muse Glimmer 1.5&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Meta's Muse Glimmer 1.5 model page. 580 points, 177 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;Expanding our safeguards on AI research&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Anthropic on expanding safeguards on AI research. 553 points, 582 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://hamel.dev/blog/posts/benchmarks/"&gt;Lies, damned lies, and AI benchmarks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Critique of AI benchmarks. 529 points, 188 comments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://portwatch-vi.xyz/"&gt;GTA VI Now Playable at 30 FPS on Linux&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;GTA VI playable at 30 FPS on Linux. 489 points, 429 comments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — Top stories published Dec 17</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss-bleepingcomputer-top-stories-published-dec-17"/>
@@ -257,42 +294,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://portablemarkdown.com"&gt;Portable Markdown – A PDF Alternative&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 11)&lt;/span&gt;&lt;br&gt;443 points, 202 comments on Hacker News.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-11.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top 5 published Dec 10</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#rss-bleepingcomputer-top-5-published-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#rss-bleepingcomputer-top-5-published-dec-10</id>
-<published>2026-12-10T12:00:30Z</published>
-<updated>2026-12-10T12:00:30Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"&gt;Exposed ransomware server reveals 238 compromised FortiGate firewalls&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10)&lt;/span&gt;&lt;br&gt;SOCRadar found an exposed ransomware staging server holding stolen admin sessions for 238 FortiGate firewalls in 27 countries, 60 exported configs and 'Contracon' encryptors; how admin access was first gained is unclear, and planted 'forticloud-sync' backdoor accounts were restored daily by automation rules.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"&gt;New Palo Alto Networks PAN-OS flaw actively targeted in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10)&lt;/span&gt;&lt;br&gt;CVE-2026-0342, an improper SAML signature verification flaw in PAN-OS 10.2-12.2, lets unauthenticated attackers DoS firewalls or make requests to internal services; Palo Alto says unpatched devices without mitigations are being targeted and fixes are out.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"&gt;New TurnTag ICS malware changed settings in attacks on water utilities&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10)&lt;/span&gt;&lt;br&gt;Dragos says the Python-based TurnTag malware, attributed to new group STRUVITE, manipulated tag values on internet-exposed Rockwell CompactLogix/ControlLogix controllers in a July campaign hitting 2,000+ PLCs in 24 countries and 100+ US water utilities, with no credentials or exploit needed.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"&gt;Microsoft releases emergency patch for new IIS zero-day exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10)&lt;/span&gt;&lt;br&gt;Microsoft shipped out-of-band updates for CVE-2026-105519 (CVSS 8.1), a critical IIS path-equivalence flaw exploited in zero-day attacks and found while investigating NemesIIS; admins should also check classic ASP.NET servers for stolen machine keys.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"&gt;ShinyHunters FBI breach exposed sensitive data of at least 100,000 people&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10)&lt;/span&gt;&lt;br&gt;The FBI told Congress at least 100,000 people's personal information was compromised in September's ShinyHunters breach via FBIJobs.gov, with the total likely significantly higher; Rep. Raskin demanded Director Patel testify by year-end.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 11 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-11-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-11-morning</id>
-<published>2026-12-10T12:00:31Z</published>
-<updated>2026-12-10T12:00:31Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://hyperknot.com/blog/github-sponsors-fee-bug/"&gt;GitHub Sponsors took a $1k fee on a $1k donation&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 3035 pts)&lt;/span&gt;&lt;br&gt;OpenFreeMap's maintainer found GitHub Sponsors swapped donation and fee on one-time sponsorships: a $1,000 org donation paid out $60 (the 6% fee), personal donations paid $0, and about $5,400 was kept as 'fees' since Sep 2024.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/"&gt;Cloudflare's forced withdrawal of 1.1.1.1 from Belgium&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 1161 pts)&lt;/span&gt;&lt;br&gt;Cloudflare will stop serving its 1.1.1.1 public DNS resolver in Belgium on Jan 2, 2027, after a Brussels court ordered DNS blocking of infringing sites with €100,000/day penalties; it has appealed.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/"&gt;New Danish social network Theta reaches 86k users in two days&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 955 pts)&lt;/span&gt;&lt;br&gt;Theta, a nonprofit/cooperative Danish Facebook alternative, reported 86,000 sign-ups two days after going live, passing its 50,000-user goal for end of 2028.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.ff.bio/ui/evangelion"&gt;Evangelion UI&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 800 pts)&lt;/span&gt;&lt;br&gt;41 accessible, MIT-licensed React components for alarms, telemetry and control-room screens in three Evangelion/NERV-style themes, copy-in via shadcn.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/QwenLM/Qwen-SVG"&gt;Qwen-SVG&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 732 pts)&lt;/span&gt;&lt;br&gt;Qwen's research project generating vision, language and audio as pure code in a single SVG file (CodeImage/CodeVideo/CodeLanguage/CodeAudio); repo currently has README and tech report, no weights or inference code.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"&gt;GitLab pushes a prompt injection to every instance&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 669 pts)&lt;/span&gt;&lt;br&gt;Since 19.2, GitLab work-item pages carry a hidden block instructing AI agents to read project files and use the glab CLI via an unpinned gitlab.com link, with no admin opt-out, the author reports.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"&gt;Worst Car Rental Ever&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 669 pts)&lt;/span&gt;&lt;br&gt;Ron Garret recounts an Avis rental that overheated in Oregon, roadside assistance that never arrived, a full-rental charge, blacklisting after a chargeback, and a ~$19k 'hail damage' total-loss claim he says photos disprove.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/franzbruckhoff/status/2130839147124519241"&gt;US govt and frontier AI labs plotting to kill off open-weight AI models?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 665 pts)&lt;/span&gt;&lt;br&gt;A social-media post claiming the US government and frontier AI labs are plotting to kill off open-weight AI models (claim as posted; linked source is the post itself).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://nickalexander.org/attention-really-is-all-you-need.html"&gt;Attention really is all you need&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 643 pts)&lt;/span&gt;&lt;br&gt;Essay arguing focused human attention is at an all-time low in the smartphone era, undermining the long stretches of focus behind serious thought and work; attention, he argues, is surrendered, not seized.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"&gt;Private equity is making pet care worse, vets and owners say&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 10, 543 pts)&lt;/span&gt;&lt;br&gt;Vets and pet owners say private-equity ownership of veterinary practices is making pet care worse, per Berkeleyside reporting.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

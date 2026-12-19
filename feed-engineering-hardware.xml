@@ -4,8 +4,23 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-17T12:00:00Z</updated>
+<updated>2026-12-18T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>National Institute of Standards and Technology (NIST) — NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-nist-hurricane-ian-wind-report-dec-18"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-nist-hurricane-ian-wind-report-dec-18</id>
+<published>2026-12-18T12:00:10Z</published>
+<updated>2026-12-18T12:00:10Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p id="hurricane-ian-wind-damage-report"&gt;&lt;strong&gt;Hurricane Ian wind-damage report.&lt;/strong&gt; NIST issued a technical report assessing how Hurricane Ian's winds and rain damaged houses in Florida when it tore through southwest Florida on Sept. 28, 2022 — flooding homes and toppling trees from Naples, Fort Myers and Cape Coral to inland towns near Orlando, in the deadliest storm to strike the state since 1935, killing 161 people in total across its path. The study identifies a need to better measure hurricane wind speeds and assess rainwater intrusion, and recommends ways to make roofs stronger and more wind-resistant against future storms.&lt;/p&gt;
+&lt;p id="in-case-you-missed-it-tornado-codes"&gt;&lt;strong&gt;In case you missed it: tornado codes.&lt;/strong&gt; NIST also resurfaces its July 9, 2024 piece on how tornado winds push and pull on buildings in unique ways, and how NIST research led to the first building-code provision for tornado resilience.&lt;/p&gt;
+&lt;p id="notable-stories-11"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;NIST Report Assesses Wind Damage From Hurricane Ian's Landfall in Florida&lt;/strong&gt; &amp;mdash; READ MORE link href absent from email export; recommendations for stronger, wind-resistant roofs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nist.gov/news-events/news/2024/07/tornadoes-are-deadly-these-new-building-codes-will-save-lives"&gt;Tornadoes Are Deadly. These New Building Codes Will Save Lives.&lt;/a&gt; &amp;mdash; GovDelivery embedded destination unwrapped; July 9, 2024&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;National Institute of Standards and Technology (NIST)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-nist-hurricane-ian-wind-report-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>IEEE Spectrum Tech Alert — Tech Alert: AI Models for the Rest of the World</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-ieee-spectrum-tech-alert-dec-17"/>
@@ -126,28 +141,5 @@
 &lt;li&gt;&lt;a href="https://www.manufacturingusa.com/reports/manufacturing-usa-program-strategic-plan"&gt;Manufacturing USA Program Strategic Plan&lt;/a&gt; &amp;mdash; Program goals for the next four years&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.manufacturingusa.com"&gt;Manufacturing USA&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#full-manufacturing-usa-year-in-review-dec-14"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>IEEE Spectrum Tech Alert — Tech Alert: Why Won’t Anthropic Fix Claude?</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-10.html#issue-ieee-spectrum-tech-alert-dec-10"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-10.html#issue-ieee-spectrum-tech-alert-dec-10</id>
-<published>2026-12-10T12:00:15Z</published>
-<updated>2026-12-10T12:00:15Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p id="claude-still-falls-for-old-jailbreaks"&gt;&lt;strong&gt;Claude still falls for old jailbreaks.&lt;/strong&gt; A computer security researcher who found huge flaws in leading LLMs several years ago says Anthropic's chatbot is still vulnerable to old jailbreak exploits, and Anthropic seems disinclined to fix things.&lt;/p&gt;
-&lt;p id="topological-conductors-for-transistor-wires"&gt;&lt;strong&gt;Topological conductors for transistor wires.&lt;/strong&gt; As chip interconnects shrink below the 10-nanometer threshold, the physics gets weird; topological conductors are proposed as the future of transistor interconnects.&lt;/p&gt;
-&lt;p id="chicago-metra-battery-trains"&gt;&lt;strong&gt;Chicago Metra battery trains.&lt;/strong&gt; A South Side line will be the first in North America to swap diesel for batteries alone as Metra prepares for battery-powered trains.&lt;/p&gt;
-&lt;p id="ai-riemann-hypothesis-proof"&gt;&lt;strong&gt;AI Riemann hypothesis proof.&lt;/strong&gt; An AI proof of the Riemann hypothesis raises questions about what constitutes a proof.&lt;/p&gt;
-&lt;p id="iodine-hall-effect-thruster"&gt;&lt;strong&gt;Iodine Hall-effect thruster.&lt;/strong&gt; With low-Earth orbit more crowded and a propellant crisis facing the space industry, startup ThrustMe's iodine-powered Hall-effect thruster prepares to go to space.&lt;/p&gt;
-&lt;p id="erector-set-inventor"&gt;&lt;strong&gt;Erector Set inventor.&lt;/strong&gt; Alfred C. Gilbert believed toys were transformative; his company made science and engineering fun and eventually became the world's top toy manufacturer.&lt;/p&gt;
-&lt;p id="notable-stories-16"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/anthropic-ipo-security"&gt;Anthropic’s Claude Still Falls for Old Jailbreak Exploits&lt;/a&gt; &amp;mdash; Lead story&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"&gt;The Future of Transistor Wires Is the Topological Conductor&lt;/a&gt; &amp;mdash; Sub-10-nm interconnects&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/chicago-metra-train-battery-electric"&gt;Chicago’s Metra Prepares for Battery-Powered Trains&lt;/a&gt; &amp;mdash; First in North America&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/riemann-ai-proof"&gt;The Proof That Shook Mathematics&lt;/a&gt; &amp;mdash; AI Riemann proof&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/iodine-hall-effect-thruster"&gt;An Iodine-Powered Hall-Effect Thruster Prepares to Go to Space&lt;/a&gt; &amp;mdash; ThrustMe&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/erector-set-inventor"&gt;The Inventor of the Erector Set Believed Toys Were Transformative&lt;/a&gt; &amp;mdash; Alfred C. Gilbert&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org"&gt;IEEE Spectrum Tech Alert&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-10.html#full-ieee-spectrum-tech-alert-dec-10"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
