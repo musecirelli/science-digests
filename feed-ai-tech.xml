@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-ai-tech.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-ai-tech.xml</id>
-<updated>2026-12-19T12:00:00Z</updated>
+<updated>2026-12-20T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>Weekend Reads from MIT Technology Review — Latest startup news 🎯</title>
@@ -828,35 +828,5 @@
 &lt;li&gt;&lt;a href="https://blog.cloudflare.com/programmable-flow-protection-ga/"&gt;Programmable Flow Protection is now generally available&lt;/a&gt; &amp;mdash; Dec 14 post&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://blog.cloudflare.com/"&gt;Cloudflare Blog&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#full-cloudflare-blog-dec-14"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review Weekend Reads — The most read breakthroughs from our curated lists</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-12.html#issue-mit-tr-weekend-reads-dec-12"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-12.html#issue-mit-tr-weekend-reads-dec-12</id>
-<published>2026-12-12T12:00:00Z</published>
-<updated>2026-12-12T12:00:00Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="curated-lists-most-read-breakthroughs"&gt;&lt;strong&gt;Curated lists, most-read breakthroughs.&lt;/strong&gt; Weekend Reads rounds up the most-read items from MIT Technology Review’s curated lists — the iconic 10 Breakthrough Technologies, the brand-new 10 Things That Matter in AI Right Now, and 10 Climate Tech Companies to Watch — snapshots of where we are and what to follow, from companies deploying real-world climate solutions to trends and advances in artificial intelligence.&lt;/p&gt;
-&lt;p id="mechanistic-interpretability"&gt;&lt;strong&gt;Mechanistic interpretability.&lt;/strong&gt; New techniques are giving researchers a glimpse at the inner workings of AI models.&lt;/p&gt;
-&lt;p id="agent-orchestration"&gt;&lt;strong&gt;Agent orchestration.&lt;/strong&gt; The assembly line upended manufacturing last century — could teams of agents do the same for white-collar work?&lt;/p&gt;
-&lt;p id="form-energy-and-its-iron-batteries"&gt;&lt;strong&gt;Form Energy and its iron batteries.&lt;/strong&gt; Form’s 100-hour batteries could make clean energy more weather-resilient and help power data centers.&lt;/p&gt;
-&lt;p id="humanoid-data"&gt;&lt;strong&gt;Humanoid data.&lt;/strong&gt; Robotics companies want tremendous amounts of data on how we move our hands and limbs, and their tactics are getting strange.&lt;/p&gt;
-&lt;p id="energy-dome-and-its-carbon-dioxide-batteries"&gt;&lt;strong&gt;Energy Dome and its carbon dioxide batteries.&lt;/strong&gt; Energy Dome is using the gas to deliver cheap long-duration energy storage for the grid.&lt;/p&gt;
-&lt;p id="sodium-ion-batteries"&gt;&lt;strong&gt;Sodium-ion batteries.&lt;/strong&gt; A cheaper, safer, and more abundant alternative to lithium is finally making its way into cars — and the grid.&lt;/p&gt;
-&lt;p id="brimstone-s-one-stop-process"&gt;&lt;strong&gt;Brimstone’s one-stop process.&lt;/strong&gt; The company says it can produce cleaner cement and critical minerals — all sorts of goods — from one type of rock, unlocking a new “industrial revolution.”&lt;/p&gt;
-&lt;p id="generative-coding"&gt;&lt;strong&gt;Generative coding.&lt;/strong&gt; AI coding tools are rapidly changing how we produce software, and the industry is embracing it — perhaps at the expense of entry-level coding jobs.&lt;/p&gt;
-&lt;p id="llms"&gt;&lt;strong&gt;LLMs+.&lt;/strong&gt; LLMs are evolving: the next generation of the world’s hottest technology will be cheaper, more efficient, and able to solve bigger problems without going off the rails.&lt;/p&gt;
-&lt;p id="notable-stories"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/01/12/1130003/mechanistic-interpretability-ai-research-models-2026-breakthrough-technologies/"&gt;Mechanistic interpretability&lt;/a&gt; &amp;mdash; Glimpse at the inner workings of AI models&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/04/21/1135654/agent-orchestration-ai-artificial-intelligence/"&gt;Agent orchestration&lt;/a&gt; &amp;mdash; Teams of agents as an assembly line for white-collar work&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/amp/"&gt;Form Energy and its iron batteries&lt;/a&gt; &amp;mdash; 100-hour batteries, weather-resilient clean energy, data centers&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/04/21/1135656/humanoid-data-robot-training-ai-artificial-intelligence/"&gt;Humanoid data&lt;/a&gt; &amp;mdash; Robotics firms collecting hand and limb movement data&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/10/06/1145032/2026-climate-tech-companies-to-watch-energy-dome-carbon-dioxide-batteries/"&gt;Energy Dome and its carbon dioxide batteries&lt;/a&gt; &amp;mdash; Cheap long-duration grid storage from CO2&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/01/12/1129991/sodium-ion-batteries-2026-breakthrough-technology/"&gt;Sodium-ion batteries&lt;/a&gt; &amp;mdash; Cheaper, safer, more abundant lithium alternative&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/10/06/1145172/2026-climate-tech-companies-to-watch-brimstone-one-stop-process-making-cleaner-cement-critical-minerals/"&gt;Brimstone and its one-stop process for making cleaner cement and critical minerals&lt;/a&gt; &amp;mdash; Cleaner cement and critical minerals from one rock&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/01/12/1130027/generative-coding-ai-software-2026-breakthrough-technology/"&gt;Generative coding&lt;/a&gt; &amp;mdash; AI coding tools vs entry-level coding jobs&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/04/21/1135645/llm-large-language-models-ai/"&gt;LLMs+&lt;/a&gt; &amp;mdash; Cheaper, more efficient, bigger problems&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com"&gt;MIT Technology Review Weekend Reads&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-12.html#full-mit-tr-weekend-reads-dec-12"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

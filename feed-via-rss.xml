@@ -4,8 +4,42 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-19T12:00:00Z</updated>
+<updated>2026-12-20T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — 2 news stories published Dec 20 (quiet Sunday)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss-bleepingcomputer-2-news-stories-published-dec-20-quiet-sunday"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-20.html#rss-bleepingcomputer-2-news-stories-published-dec-20-quiet-sunday</id>
+<published>2026-12-20T12:00:03Z</published>
+<updated>2026-12-20T12:00:03Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"&gt;Critical Keycloak flaw reportedly exploited to hijack accounts&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20)&lt;/span&gt;&lt;br&gt;A critical Keycloak authentication-bypass flaw (CVE-2026-127227, CVSS 9.6) in external identity-brokering setups is reportedly being exploited, letting attackers take over accounts — including administrators' — without passwords or MFA; incident responders are investigating suspected attacks, but Keycloak logging limits prevent conclusive confirmation, and a public PoC exists. Fixed upstream in Keycloak 26.8.3 (disclosed Dec 15).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"&gt;Hacker sentenced for Russian-backed attacks on U.S. energy sector&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20)&lt;/span&gt;&lt;br&gt;A hacker was sentenced to 100 months in prison for working with a Russian state-sponsored group to breach and disrupt systems at U.S. oil and gas infrastructure facilities.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 21 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-21-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-20.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-21-morning</id>
+<published>2026-12-20T12:00:04Z</published>
+<updated>2026-12-20T12:00:04Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LEXUGE/robotic"&gt;Block Anthropic traffic from your websites&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 1579 pts)&lt;/span&gt;&lt;br&gt;LEXUGE/robotic packages Anthropic's ASNs, published crawler IPs, and service ranges into nftables and Cloudflare WAF blocklists so site owners can block Anthropic's traffic in protest of its research restrictions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://verne.sh/goodbye-anthropic/"&gt;Goodbye, Anthropic&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 1461 pts)&lt;/span&gt;&lt;br&gt;A Claude power user who spent $5,945.90 since March 2024 cancels all Claude subscriptions, exports his data, and deletes the app over Anthropic's new safeguards blocking LLM research.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"&gt;It's already too late&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 828 pts)&lt;/span&gt;&lt;br&gt;George Hotz argues Anthropic's research limits are outrage-driven theater and that AI is driving the cost of everything digital to zero, ending intellectual property and IP-heavy businesses — Anthropic included.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://paul.koeck.dev/writeups/gemini-chat-titles"&gt;I got a live feed of everyone's Gemini chat titles&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 794 pts)&lt;/span&gt;&lt;br&gt;Researcher Paul Koeck found Gemini's per-user task notifications were marked public in Google's Punctual pub/sub service, so dropping the user-ID filter streamed other users' generated chat titles live, even signed out; Google fixed it Nov 19 and paid a $31,337 bounty.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;Cloudflare blocks users who try to avoid being fingerprinted&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 747 pts)&lt;/span&gt;&lt;br&gt;Screenshot post showing Cloudflare blocking users who attempt to avoid browser fingerprinting.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50977627"&gt;Ask HN: What are your predictions for 2027?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 633 pts)&lt;/span&gt;&lt;br&gt;Annual predictions thread; 1,293 comments as of query time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://danclark.org/blog/anthropic-verified-ai-guardrails"&gt;Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 569 pts)&lt;/span&gt;&lt;br&gt;Strategy assessment arguing Anthropic is moving from 'trust us, our AI is safe' to building laws, auditors, and zero-knowledge-proof tooling (FlashProve) so safety claims can be independently verified — potentially a regulatory moat.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://colinhacks.com/essays/typescript-content-mappers"&gt;TypeScript's new Content Mapper API is a big deal&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 565 pts)&lt;/span&gt;&lt;br&gt;Colin McDonnell on TypeScript 7.1 Content Mappers: a first-party compiler plugin system (JSON-RPC over stdio) letting tsc and editors type-check imported .sql, .vue, .graphql, .toml and other non-TS files without codegen watchers or wrapper compilers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"&gt;Anthropic to block Claude from being used to pretrain new AI models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 553 pts)&lt;/span&gt;&lt;br&gt;CNBC report on Anthropic's Dec 18 announcement that its next Opus model will refuse LLM-pretraining work (data, tokenizers, architectures, optimizers, scaling) for public users while internal research models stay unrestricted.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/hanoverr56/status/2134663585133412667"&gt;Anthropic's developer backlash has officially broken a GitHub record&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 529 pts)&lt;/span&gt;&lt;br&gt;X post reporting that a protest PR deleting all 13,271,239 lines of Anthropic's new Rattle language repo became the most-reacted-to PR in GitHub history (8,000+ reactions, 1,000+ comments).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — Top stories published Dec 19</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-19.html#rss-bleepingcomputer-top-stories-published-dec-19"/>
@@ -257,39 +291,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50876124"&gt;Ask HN: Best podcasts of 2026?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 13)&lt;/span&gt;&lt;br&gt;374 points, 429 comments on Hacker News.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-13.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top stories published Dec 12</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss-bleepingcomputer-top-stories-published-dec-12"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-12.html#rss-bleepingcomputer-top-stories-published-dec-12</id>
-<published>2026-12-12T12:00:08Z</published>
-<updated>2026-12-12T12:00:08Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;EVE Online data breach exposes players' real-world identities&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;Fenris Creations (formerly CCP Games) said an attacker obtained an internal login-service credential on Dec 5 and collected EVE Online account data — email addresses, usernames, character names, full names, and dates of birth — linking in-game characters to real-world identities; the breach was discovered Dec 9 and the credential revoked.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"&gt;AI-powered cyberattacks can be disrupted by Tetris, Breakout&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;In Tracebit's test, AI agents assessing a vulnerable AWS environment got fixated on game lures modeled after Tetris, Breakout, Space Invaders, Pong, NetHack, and Frogger, sometimes forgetting their attack objectives even when legitimate exploitation paths remained.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 13 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-13-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-12.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-13-morning</id>
-<published>2026-12-12T12:00:09Z</published>
-<updated>2026-12-12T12:00:09Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/"&gt;Search smuggling: AI rigs its research to prove its point&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;733 points, 205 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"&gt;The abc conjecture [pdf]&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;572 points, 529 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://science.caseyhandmer.com/alzheimers/"&gt;I found re-used images in Alzheimer's papers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;559 points, 256 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"&gt;Apple Store subscription trial sign-ups&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;482 points, 283 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50865757"&gt;Ask HN: What are your favorite niche books?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;414 points, 461 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://math.mit.edu/~drew/erh/"&gt;The extended Riemann hypothesis&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;386 points, 216 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/12/5"&gt;MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;357 points, 105 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/McFredward/TableTop-Beamer"&gt;TableTop-Beamer: Atmospheric projection mapping for tabletop board games&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;349 points, 71 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://neilmacintyre.com/posts/trace-act/"&gt;Notes on the TRACE Act&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;349 points, 146 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://pet-the-cat.pages.dev/"&gt;Cat Petting Simulator&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 12)&lt;/span&gt;&lt;br&gt;333 points, 108 comments on Hacker News.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-12.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
