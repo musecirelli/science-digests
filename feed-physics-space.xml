@@ -4,8 +4,59 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-physics-space.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-physics-space.xml</id>
-<updated>2026-12-20T12:00:00Z</updated>
+<updated>2026-12-21T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>SpaceNews FIRST UP — A problem with ESA's BepiColombo orbiter</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-spacenews-first-up-dec-21"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-spacenews-first-up-dec-21</id>
+<published>2026-12-21T12:00:13Z</published>
+<updated>2026-12-21T12:00:13Z</updated>
+<category term="Physics/Space"/>
+<content type="html">&lt;p id="nasa-authorization-passes"&gt;&lt;strong&gt;NASA authorization passes.&lt;/strong&gt; The Senate passed the NASA Authorization Act of 2026 by unanimous consent Friday night, two days after the House, sending it to the president. It would formally authorize NASA's planned lunar base and other exploration work and allow extending the International Space Station by two years; if signed, it would be the first NASA authorization law since 2022's CHIPS and Science Act.&lt;/p&gt;
+&lt;p id="bepicolombo-sunshield-problem"&gt;&lt;strong&gt;BepiColombo sunshield problem.&lt;/strong&gt; ESA is troubleshooting its Mercury Planetary Orbiter after its sunshield failed to separate as intended last week. The shield protected Japan's Mercury Magnetospheric Orbiter, deployed earlier in December, and if it stays attached it could affect MPO maneuvers and some instruments; ESA promises an update by mid-January.&lt;/p&gt;
+&lt;p id="maneuverable-geo-procurement-delayed-again"&gt;&lt;strong&gt;Maneuverable GEO procurement delayed again.&lt;/strong&gt; The U.S. Space Force now expects to solicit proposals for Maneuverable Geosynchronous Orbit (MGEO) services in February 2027 and award in September, months later than planned. First discussed in 2024, MGEO would buy services from small GEO spacecraft rather than own them.&lt;/p&gt;
+&lt;p id="japan-pursues-counterspace-capabilities"&gt;&lt;strong&gt;Japan pursues counterspace capabilities.&lt;/strong&gt; A new Japanese defense strategy released Friday calls for protecting the Self Defense Forces' remote-sensing, communications and navigation satellites and, as circumstances require, disrupting an opponent's use of space. Japan follows several European nations in developing counterspace tools.&lt;/p&gt;
+&lt;p id="leolabs-detects-two-possible-debris-events"&gt;&lt;strong&gt;LeoLabs detects two possible debris events.&lt;/strong&gt; The Office of Space Commerce disclosed the detections while announcing an agreement to use LeoLabs data in its TraCSS traffic-coordination system. One event involved a Chinese satellite launched in July that created about 20 trackable debris objects on Dec. 9; details of the other were not disclosed.&lt;/p&gt;
+&lt;p id="lunar-base-architecture-details"&gt;&lt;strong&gt;Lunar base architecture details.&lt;/strong&gt; NASA's updated exploration architecture report gives the first details of its Moon Base program, including lander and infrastructure goals toward a base hosting four people continuously. The ramp-up is behind schedule: four robotic landings once planned for 2026 have all slipped to 2027.&lt;/p&gt;
+&lt;p id="iss-deorbit-decision-looms"&gt;&lt;strong&gt;ISS deorbit decision looms.&lt;/strong&gt; NASA must decide soon whether to deorbit the ISS in 2030 or use the authorization act's extension to 2032, since deorbit work must start about two and a half years before reentry. NASA says the station is in good condition and could operate beyond 2030; the act also requires studying a previously rejected 'safe orbital harbor' orbit raise.&lt;/p&gt;
+&lt;p id="starship-launch-scrubbed-rescheduled"&gt;&lt;strong&gt;Starship launch scrubbed, rescheduled.&lt;/strong&gt; SpaceX called off Sunday's Flight 16 attempt about 20 minutes before liftoff over a ground propellant-loading leak, with weather also a concern, and rescheduled for Monday at 4 p.m. Eastern. The flight aims to catch both booster and upper stage for the first time and deploy 24 Starlink V3 satellites.&lt;/p&gt;
+&lt;p id="china-reaches-95-launches-for-the-year"&gt;&lt;strong&gt;China reaches 95 launches for the year.&lt;/strong&gt; A Long March 6A from Taiyuan deployed the Yaogan-50 (05) reconnaissance satellite Friday, and a Long March 8A from Wenchang on Sunday carried the 32nd Guowang group — typically nine satellites, which would bring that constellation to 267 main satellites.&lt;/p&gt;
+&lt;p id="falcon-9-launches-amazon-leo-satellites"&gt;&lt;strong&gt;Falcon 9 launches Amazon Leo satellites.&lt;/strong&gt; Saturday's Cape Canaveral launch deployed 24 Amazon Leo satellites, the first of 10 Falcon 9 launches Amazon ordered from SpaceX. It was Amazon Leo's 10th launch of the year, well short of the 20-plus planned, after New Glenn and Vulcan problems slowed deployment of the 3,200-plus satellite constellation.&lt;/p&gt;
+&lt;p id="crew-dragon-swaps-iss-ports"&gt;&lt;strong&gt;Crew Dragon swaps ISS ports.&lt;/strong&gt; The Crew-13 Dragon undocked from Harmony's forward port Monday morning and docked at the zenith port about 45 minutes later, freeing the forward port for the Starliner-1 mission planned as soon as mid-January.&lt;/p&gt;
+&lt;p id="pentagon-to-shift-some-comms-off-starlink"&gt;&lt;strong&gt;Pentagon to shift some comms off Starlink.&lt;/strong&gt; The Pentagon plans to move certain military communications off SpaceX's commercial network where missions need greater government control, amid confusion over Starlink versus the government Space Data Network Backbone / Starshield constellation and the Starshield Roaming service, on which SpaceX imposed speed restrictions in October to enforce contract limits.&lt;/p&gt;
+&lt;p id="artemis-2-wins-goddard-trophy"&gt;&lt;strong&gt;Artemis 2 wins Goddard Trophy.&lt;/strong&gt; The National Space Club selected the Artemis 2 mission and team for the 2027 Dr. Robert H. Goddard Memorial Trophy, its annual award for biggest impact in space activities, to be presented at the Goddard Memorial Dinner in March.&lt;/p&gt;
+&lt;p id="notable-stories-14"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Senate passes NASA Authorization Act of 2026&lt;/strong&gt; &amp;mdash; Lunar base authorized; ISS extension to 2032 allowed&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;ESA troubleshooting BepiColombo Mercury orbiter sunshield&lt;/strong&gt; &amp;mdash; Shield failed to separate; update due mid-January&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Space Force delays maneuverable GEO services procurement&lt;/strong&gt; &amp;mdash; MGEO proposals now Feb 2027, award September&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Japan defense strategy calls for counterspace capabilities&lt;/strong&gt; &amp;mdash; Protect own satellites, disrupt opponent's use of space&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LeoLabs detects two potential LEO debris events&lt;/strong&gt; &amp;mdash; One from a Chinese satellite, ~20 objects on Dec. 9&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;NASA exploration architecture details lunar base goals&lt;/strong&gt; &amp;mdash; Four-person continuous base; robotic landings slipped to 2027&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;NASA faces ISS deorbit vs extension decision&lt;/strong&gt; &amp;mdash; Deorbit work must start ~2.5 years before reentry&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;SpaceX scrubs Starship Flight 16, reschedules for Monday&lt;/strong&gt; &amp;mdash; Ground propellant leak; first dual catch attempt planned&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;China reaches 95 launches for the year&lt;/strong&gt; &amp;mdash; Long March 6A Yaogan-50 and 8A Guowang launches&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Falcon 9 launches 24 Amazon Leo satellites&lt;/strong&gt; &amp;mdash; First of 10 SpaceX launches ordered by Amazon&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Crew-13 Dragon swaps ISS docking ports&lt;/strong&gt; &amp;mdash; Frees Harmony forward port for Starliner-1&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pentagon to shift some military comms off Starlink&lt;/strong&gt; &amp;mdash; Greater government control sought for certain missions&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Artemis 2 wins 2027 Goddard Memorial Trophy&lt;/strong&gt; &amp;mdash; National Space Club honor, presented in March&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://spacenews.com/"&gt;SpaceNews FIRST UP&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-spacenews-first-up-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>SpaceNews Space Minds — Space Minds: Using space to fix the weather forecast with Rei Goffer</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-spacenews-space-minds-dec-21"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-spacenews-space-minds-dec-21</id>
+<published>2026-12-21T12:00:14Z</published>
+<updated>2026-12-21T12:00:14Z</updated>
+<category term="Physics/Space"/>
+<content type="html">&lt;p id="using-space-to-fix-the-weather-forecast"&gt;&lt;strong&gt;Using space to fix the weather forecast.&lt;/strong&gt; Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer of space-enabled forecasting company Tomorrow.io, on AI's role in forecasting chaotic weather and how low Earth orbit constellations can reduce unpredictability in weather alerts.&lt;/p&gt;
+&lt;p id="accuracy-limits"&gt;&lt;strong&gt;Accuracy limits.&lt;/strong&gt; Goffer argues 100% five-day forecast accuracy is essentially impossible — dozens of parameters (temperature, humidity, wind) at every spot on Earth — so the goal is minimizing error and uncertainty. Forecasts keep getting closer, with the pace of improvement now accelerating, though gains vary by region and weather type.&lt;/p&gt;
+&lt;p id="notable-stories-15"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Space Minds: Using space to fix the weather forecast with Rei Goffer&lt;/strong&gt; &amp;mdash; Tomorrow.io cofounder on AI and LEO constellations in weather prediction&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://spacenews.com/"&gt;SpaceNews Space Minds&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-spacenews-space-minds-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Guide to Space / Universe Today — 🚀  Europa Clipper, Atomic Clocks, Lava Tube Exploration, Potential Exomoon, And More...</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-19.html#issue-guide-to-space-dec-19"/>

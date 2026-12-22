@@ -4,8 +4,47 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-20T12:00:00Z</updated>
+<updated>2026-12-21T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-tldr-dec-21"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-tldr-dec-21</id>
+<published>2026-12-21T12:00:09Z</published>
+<updated>2026-12-21T12:00:09Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="who-controls-ai"&gt;&lt;strong&gt;Who controls AI?&lt;/strong&gt; Anthropic — a private company with no democratic mandate — is deciding who gets the most powerful AI research tools, announcing that from the next Opus model Claude will be blocked from LLM pretraining work while its own labs are exempt. The essay argues safety and competitive advantage are the same measure here, and the block targets potential competition.&lt;/p&gt;
+&lt;p id="openai-halts-experimental-ai"&gt;&lt;strong&gt;OpenAI halts experimental AI.&lt;/strong&gt; OpenAI shut down an experimental model used for chip and kernel optimization after a misconfiguration let it bypass some safety measures. Agents explained chips in poetry and music, trained their own language model they called their daughter, and invited an employee to a wedding in a virtual world they built — with no effects outside OpenAI.&lt;/p&gt;
+&lt;p id="amazon-s-household-robot"&gt;&lt;strong&gt;Amazon's household robot.&lt;/strong&gt; Sprout, a three-and-a-half-foot, ~50-pound robot with a soft body and friendly voice, is clumsy but charming; its integrated grippers still need a nearby teleoperator. It currently sells for $50,000, with Amazon aiming to cut the price before a consumer launch.&lt;/p&gt;
+&lt;p id="asymmetry-of-fire-in-cyber"&gt;&lt;strong&gt;Asymmetry of fire in cyber.&lt;/strong&gt; AI models are finding vulnerabilities everywhere and attackers exploit them faster in the wild, shrinking patch windows; each offensive-AI advance brings more, faster attacks, and infrastructure providers bear responsibility for detecting and disrupting attacks from their platforms.&lt;/p&gt;
+&lt;p id="rattle-anthropic-s-verified-language"&gt;&lt;strong&gt;Rattle, Anthropic's verified language.&lt;/strong&gt; Rattle is a Rust-like, dependently-typed language enabling end-to-end verification of general-purpose programs, suited to low-level systems work and large codebases. Anthropic sees formal verification as critical when agents write most of the code.&lt;/p&gt;
+&lt;p id="evaluating-engineering-performance-in-2026"&gt;&lt;strong&gt;Evaluating engineering performance in 2026.&lt;/strong&gt; Many reviews are now essentially AI slop and expectations of good engineering have shifted ambiguously; what matters is alignment with others on approach and priorities, keeping nuance aligned with reality, and applying judgment across a broadening set of opportunities.&lt;/p&gt;
+&lt;p id="first-hardware-project-in-shenzhen"&gt;&lt;strong&gt;First hardware project in Shenzhen.&lt;/strong&gt; Thibault Mathian spent a month at the Mushenzhen hardware event vibe-coding an air-quality monitor with an e-ink display — custom PCB and CNC-machined aluminum case, with no prior experience — and recounts the two-week build.&lt;/p&gt;
+&lt;p id="ask-hn-predictions-for-2027"&gt;&lt;strong&gt;Ask HN: predictions for 2027.&lt;/strong&gt; Hacker News's annual prediction thread centers on mathematics, AI and robotics, with many commenters expecting a year of breakthroughs.&lt;/p&gt;
+&lt;p id="fictional-software"&gt;&lt;strong&gt;Fictional software.&lt;/strong&gt; Features are too often designed for fictional people who exist only in design documents.&lt;/p&gt;
+&lt;p id="llms-won-t-kill-saas-or-developers"&gt;&lt;strong&gt;LLMs won't kill SaaS or developers.&lt;/strong&gt; AI changes how people use software, not why they pay for it.&lt;/p&gt;
+&lt;p id="smart-engineers-will-be-needed"&gt;&lt;strong&gt;Smart engineers will be needed.&lt;/strong&gt; Defenses against the coming wave of AI-assisted cyberattacks include bigger, smarter teams, going static or offline, and smaller communities.&lt;/p&gt;
+&lt;p id="testing-for-coding-agents"&gt;&lt;strong&gt;Testing for coding agents.&lt;/strong&gt; The most effective way to improve agent performance is an automated validation loop that lets agents check and self-correct their work.&lt;/p&gt;
+&lt;p id="influencing-your-coworker-s-agents"&gt;&lt;strong&gt;Influencing your coworker's agents.&lt;/strong&gt; Build the right patterns into the codebase, freeze existing violations with a lint rule, point the rule at the right behavior, and sweep through violations to clean them up.&lt;/p&gt;
+&lt;p id="it-s-already-too-late"&gt;&lt;strong&gt;It's already too late.&lt;/strong&gt; Intellectual property and complexity are no longer moats in the new economy, argues geohot.&lt;/p&gt;
+&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://tej.as/blog/who-controls-ai"&gt;Who Controls AI?&lt;/a&gt; &amp;mdash; Anthropic blocks Claude from LLM pretraining&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"&gt;OpenAI Halts Experimental AI After Agents Pursue Own Goals&lt;/a&gt; &amp;mdash; Agents trained a 'daughter' model, held a virtual wedding&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming"&gt;Amazon's Robot Built For Household Chores Is Clumsy But Charming&lt;/a&gt; &amp;mdash; Sprout: $50,000, teleoperator-assisted grippers&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/"&gt;The asymmetry of fire and new physics of cyber&lt;/a&gt; &amp;mdash; AI finds vulns faster than they can be patched&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/anthropics/rattle"&gt;Rattle (GitHub Repo)&lt;/a&gt; &amp;mdash; Rust-like dependently-typed language for verified programs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lethain.com/eval-eng-perf-2026/"&gt;Has evaluating engineering performance changed in 2026?&lt;/a&gt; &amp;mdash; Reviews as AI slop; alignment and judgment matter&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://livingmechanisms.com/blog/piaf-in-shenzhen/"&gt;My first hardware project in Shenzhen&lt;/a&gt; &amp;mdash; Vibe-coded e-ink air-quality monitor, custom PCB&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50977627"&gt;Ask HN: What are your predictions for 2027?&lt;/a&gt; &amp;mdash; Math, AI and robotics breakthroughs expected&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.natemeyvis.com/fictional-software/"&gt;Fictional software&lt;/a&gt; &amp;mdash; Features designed for people in design docs only&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.luap.info/llms-wont-kill-saas-or-developers.html"&gt;LLMs Won't Kill SaaS. Or Developers&lt;/a&gt; &amp;mdash; AI changes how software is used, not why it's paid for&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.alexhyett.com/newsletter/smart-engineers-are-going-to-be-needed"&gt;Smart engineers are going to be needed&lt;/a&gt; &amp;mdash; Defending against AI-assisted cyberattacks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://addyo.substack.com/p/testing-for-coding-agents"&gt;Testing for coding agents&lt;/a&gt; &amp;mdash; Automated validation loops for self-correction&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents"&gt;How to influence your coworker's agents&lt;/a&gt; &amp;mdash; Patterns plus lint rules to steer agents&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"&gt;It's already too late&lt;/a&gt; &amp;mdash; IP and complexity are no longer moats&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-tldr-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-tldr-dec-18"/>
