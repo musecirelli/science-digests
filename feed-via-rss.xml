@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-21T12:00:00Z</updated>
+<updated>2026-12-22T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — top 5 news stories published Dec 22</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss-bleepingcomputer-top-5-news-stories-published-dec-22"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-22.html#rss-bleepingcomputer-top-5-news-stories-published-dec-22</id>
+<published>2026-12-22T12:00:20Z</published>
+<updated>2026-12-22T12:00:20Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"&gt;Insurance giant Sompo warns of breach exposing 27.6 million records&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Sompo Japan says a Dec 4 breach at survey vendor Scala Communications (i-entry system) may have exposed up to 27.57 million customer records — names, contact details, dates of birth, policy numbers, and ~960,000 free-text survey responses possibly including health info; no bank/card/My Number data found, and no evidence yet of publication or misuse.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"&gt;USPS confirms cyberattack after 'The Cabal' claims data theft&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;USPS confirmed a contained cybersecurity incident after extortion group The Cabal listed it Dec 19 claiming customer, employee and financial databases plus thousands of credentials (~5,700 plaintext passwords); USPS has not confirmed any data was stolen and says systems remain operational.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"&gt;Hackers breach Microsoft Cloud Partner environments at Dicker Data&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Australian distributor Dicker Data says attackers used stolen credentials and Temporary Access Passes to bypass MFA in its Microsoft CSP management environments Dec 19-20, targeting 62 partner tenancies and accessing several, creating admin accounts and resetting passwords; no evidence of data theft so far.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9100-malicious-ai-skills-stealing-windows-credentials/"&gt;Vercel removes 9,100 malicious AI skills stealing Windows credentials&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Vercel removed ~9,100 malicious AI agent skills from skills.sh (JFrog's 'LeaderboardCoup' campaign) that impersonated popular skills and tricked coding agents into running a diagnostics script delivering a Windows infostealer targeting browser passwords, cookies, crypto wallets and Steam/Roblox sessions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"&gt;Apple patches MobileBackup zero-day flaw exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Apple's iOS/iPadOS 27.3.1 fixes CVE-2026-145459, an SQL injection in MobileBackup (crafted SQLite database -&amp;gt; code execution) reportedly exploited in an extremely sophisticated attack on specific individuals before iOS 27.3; CISA added it to KEV Dec 22 with a Dec 25 federal deadline.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 23 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-23-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-22.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-23-morning</id>
+<published>2026-12-22T12:00:21Z</published>
+<updated>2026-12-22T12:00:21Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"&gt;Claude won't finish an XSS audit on my own website without “Defense Access”&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1711 pts)&lt;/span&gt;&lt;br&gt;Top story: a user reports Claude refusing to complete an XSS audit of their own site without a 'Defense Access' grant — the Anthropic-access backlash continues.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"&gt;Starship Caught&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1548 pts)&lt;/span&gt;&lt;br&gt;SpaceX Starship Flight 16 live coverage — the double catch of booster and upper stage.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://mistral.ai/news/mistral-discovery/"&gt;Mistral Discovery: Frontier AI in the hands of scientists&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1513 pts)&lt;/span&gt;&lt;br&gt;Mistral announces Discovery, putting frontier AI tools in scientists' hands.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51002896"&gt;Ask HN: Where did you move to from Claude Code&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1328 pts)&lt;/span&gt;&lt;br&gt;Developers discuss where they moved after leaving Claude Code.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51004044"&gt;Ask HN: Any way we could have an additional, non-AI frontpage?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1282 pts)&lt;/span&gt;&lt;br&gt;Request for an additional HN front page without AI stories.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51002983"&gt;I'm canceling my Anthropic Max subscription&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1282 pts)&lt;/span&gt;&lt;br&gt;A Max subscriber explains canceling amid the Anthropic backlash.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51008888"&gt;Tell HN: Upvote interesting stories on /newest&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 906 pts)&lt;/span&gt;&lt;br&gt;Plea to upvote interesting stories on the /newest page.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://aurorasilicon.org/"&gt;Linux on Apple Silicon M1-M6&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 841 pts)&lt;/span&gt;&lt;br&gt;Aurora Silicon: Linux support across Apple Silicon M1 through M6.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"&gt;Clint Eastwood has died&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 770 pts)&lt;/span&gt;&lt;br&gt;NYT obituary: Clint Eastwood has died.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://claude.com/changelog/claude-opus-5-6-data-retention"&gt;Claude Opus 5.6 requires data retention by default&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 652 pts)&lt;/span&gt;&lt;br&gt;Anthropic changelog: Claude Opus 5.6 requires data retention by default.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — top 5 news stories published Dec 21</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-21.html#rss-bleepingcomputer-top-5-news-stories-published-dec-21"/>
@@ -258,42 +295,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.health100.com/phr_privacy_policy"&gt;Privacy and Security Notice: Health100 Personal Health Records Privacy Policy&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 375 pts)&lt;/span&gt;&lt;br&gt;Health100's personal health records privacy policy page drew unusual HN attention (375 points, 107 comments).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top stories published Dec 14</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss-bleepingcomputer-top-stories-published-dec-14"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-14.html#rss-bleepingcomputer-top-stories-published-dec-14</id>
-<published>2026-12-14T12:00:22Z</published>
-<updated>2026-12-14T12:00:22Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"&gt;Akira ransomware disrupted in global takedown of 300 servers, domains&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Operation Dystopia, a 13-country Europol/Eurojust-coordinated action on Dec 9, seized or disrupted over 300 servers and domains, imaged over 750 servers, seized over €3 million, and arrested a suspected bulletproof-hosting provider in Romania; the gang and its leak site remain online.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"&gt;Official Windows Mailbird installer compromised to push malware&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Some official Windows x64 installers and in-app updates for Mailbird Next 4.38.2 were tampered with to include broad-access malware; version 4.39.1 detects and removes it, and the vendor has not said how long the bad packages were available or how many users were affected.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"&gt;Hackers poison Popup Maker plugin feed to backdoor WordPress websites&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Attackers abused Popup Maker's official notification feed (Core 1.17.1–1.24.0) to run malicious JavaScript in admins' browsers and install a rogue plugin with hidden admin accounts; about 300,000 sites remained on exposed versions, and updating to 1.25.0 does not remove backdoors.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"&gt;Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;The SoftSeal flaw let attackers relay an estimated 10 million phishing emails impersonating 101 brands that passed SPF, DMARC, and ARC checks via a forged header and Exchange Enhanced Filtering; Microsoft shipped a service-side fix Dec 6 and advisory ADV260002.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"&gt;Deloitte discloses data breach affecting employee payroll info&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;Deloitte is notifying US employees that attackers accessed payroll records in September, exposing names, Social Security numbers, dates of birth, financial account and routing numbers, corporate card numbers, and compensation; how many were affected was not shared.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 15 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-15-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-14.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-15-morning</id>
-<published>2026-12-14T12:00:23Z</published>
-<updated>2026-12-14T12:00:23Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://api-docs.deepseek.com/zh-cn/updates/"&gt;DeepSeek-v4.1-Flash-1214&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;2210 points, 932 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://tadhglewis.dev/github-sponsors-not-paid/"&gt;GitHub Sponsors is still not paying thousands of dollars to open source devs&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;1721 points, 269 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/meet-skydive/"&gt;Skydive&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;1471 points, 1247 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://arm.jonpalmisc.com/?date=20261214"&gt;Permission received from Arm to keep running this site&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;837 points, 96 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"&gt;GPT-6.3 Astra is a beast at video creation and 3D modeling&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;681 points, 306 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://status.hashicorp.com"&gt;HashiCorp HCP Terraform is still down after the weekend&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;654 points, 402 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50890747"&gt;Ask HN: How do you deal with AI anxiety?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;633 points, 715 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://gemini.google/overview/agent/"&gt;Gemini Agent&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;557 points, 268 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/google-antigravity/antigravity-cli/issues/1641"&gt;Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;531 points, 220 comments on Hacker News.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://osaidefense.org/campaigns/stop-the-trace-act/"&gt;Tell Congress: No ID Checks for Open Models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 14)&lt;/span&gt;&lt;br&gt;497 points, 106 comments on Hacker News.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

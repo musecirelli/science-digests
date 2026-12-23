@@ -4,8 +4,47 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-21T12:00:00Z</updated>
+<updated>2026-12-22T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-tldr-dec-22"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-tldr-dec-22</id>
+<published>2026-12-22T12:00:07Z</published>
+<updated>2026-12-22T12:00:07Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="claude-opus-5-6-and-sonnet-5-6-launch"&gt;&lt;strong&gt;Claude Opus 5.6 and Sonnet 5.6 launch.&lt;/strong&gt; Anthropic launched both models at flat API prices with improved benchmarks across agentic coding, legal analysis, healthcare and robotics, debuted Claude 3D Builds (prompts/sketches to physics-tested 3D-printable designs, in beta), doubled holiday usage limits, and rolled out stricter safeguards plus constitution v2 rewriting alignment rules for autonomous multi-agent swarms.&lt;/p&gt;
+&lt;p id="meta-launches-muse-network"&gt;&lt;strong&gt;Meta launches Muse Network.&lt;/strong&gt; Users' personal Muse agents can now work with trusted people's agents to coordinate plans and share information, with user-control protections; available in the Muse app, WhatsApp soon.&lt;/p&gt;
+&lt;p id="spacex-catches-super-heavy-again"&gt;&lt;strong&gt;SpaceX catches Super Heavy again.&lt;/strong&gt; On Starship's 16th test flight, SpaceX caught the returning Super Heavy booster with the launch tower's chopstick arms minutes after liftoff in its second double-catch attempt, and will attempt upper-stage recovery too.&lt;/p&gt;
+&lt;p id="ai-drug-discovery-valuations-sky-high"&gt;&lt;strong&gt;AI drug-discovery valuations sky-high.&lt;/strong&gt; Startups promise to cut therapy time and cost by automating away years of wet-lab work, raising hundreds of millions at billion-dollar valuations before trials or proven efficacy, with results claimed behind corporate secrecy.&lt;/p&gt;
+&lt;p id="pdd-kit-proof-driven-development"&gt;&lt;strong&gt;PDD Kit: proof-driven development.&lt;/strong&gt; GitHub Next's kit gives coding agents tools to specify software behavior as logical rules, write proofs the code satisfies them, verify them, and enforce the checks in CI.&lt;/p&gt;
+&lt;p id="ask-hn-where-is-all-the-improvement"&gt;&lt;strong&gt;Ask HN: where is all the improvement?&lt;/strong&gt; A Hacker News thread asks why no big-tech product has significantly improved in the last year despite AI changing how companies work, pointing to unreleased work, legacy compatibility, and people building their own tools instead.&lt;/p&gt;
+&lt;p id="the-software-singularity"&gt;&lt;strong&gt;The software singularity.&lt;/strong&gt; Boris Cherny argues software is becoming faster to build than to plan: small teams can do an order of magnitude more work and tackle previously inaccessible problems, needing only machines that turn ideas into working software faster than humans decide what's next.&lt;/p&gt;
+&lt;p id="san-francisco-s-ai-gold-rush"&gt;&lt;strong&gt;San Francisco's AI gold rush.&lt;/strong&gt; A first-person account of living in a city of internal contradictions that this year feels weirder, more hyperbolic and more excessive than ever.&lt;/p&gt;
+&lt;p id="ai-giants-recruit-energy-experts"&gt;&lt;strong&gt;AI giants recruit energy experts.&lt;/strong&gt; Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft have all posted openings for energy traders, contract negotiators and engineers to meet massive AI power needs.&lt;/p&gt;
+&lt;p id="specialist-models-in-the-age-of-generalists"&gt;&lt;strong&gt;Specialist models in the age of generalists.&lt;/strong&gt; Specialist models are faster and cheaper and cover output gaps leading generalist models may have.&lt;/p&gt;
+&lt;p id="machines-i-built-in-my-sleep"&gt;&lt;strong&gt;Machines I Built in My Sleep.&lt;/strong&gt; One Useful Thing showcases projects completed with Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Carbon.&lt;/p&gt;
+&lt;p id="google-s-ai-answers-squeeze-its-ad-business"&gt;&lt;strong&gt;Google's AI answers squeeze its ad business.&lt;/strong&gt; Search queries are growing at the fastest rate in five years, but an increasing share of users aren't clicking ads in the results.&lt;/p&gt;
+&lt;p id="jensen-huang-vows-to-regain-trust"&gt;&lt;strong&gt;Jensen Huang vows to regain trust.&lt;/strong&gt; Nvidia's CEO promised in a holiday letter to work 'tirelessly' to regain trust, with shares down more than 40% since October's record.&lt;/p&gt;
+&lt;p id="security-saves-saas"&gt;&lt;strong&gt;Security saves SaaS?&lt;/strong&gt; Packaged AI SaaS secures a codebase once and spreads the cost across thousands of customers.&lt;/p&gt;
+&lt;p id="notable-stories-8"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"&gt;Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution&lt;/a&gt; &amp;mdash; Flat prices; 3D Builds beta; constitution v2 for multi-agent swarms&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"&gt;Meta launches Muse Network, letting users' personal AI agents work together&lt;/a&gt; &amp;mdash; Trusted people's agents coordinate; Muse app now, WhatsApp soon&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"&gt;SpaceX recovers Super Heavy booster in its second Starship double catch attempt&lt;/a&gt; &amp;mdash; Flight 16 booster caught by tower chopsticks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newcomer.co/p/drug-discovery-startups-aim-to-show"&gt;Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations &amp;amp; Valuations Are Sky-High&lt;/a&gt; &amp;mdash; Billion-dollar valuations before trials&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/githubnext/pdd-kit"&gt;PDD Kit (GitHub Repo)&lt;/a&gt; &amp;mdash; Proof-Driven Development Kit; formal verification for coding agents, CI checks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50993690"&gt;Ask HN: So, where is all the improvement?&lt;/a&gt; &amp;mdash; Why big-tech products haven't visibly improved&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://borischerny.com/ai/2026/12/21/software-singularity.html"&gt;We are entering the software singularity&lt;/a&gt; &amp;mdash; Software faster to build than to plan&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.startingfromnix.com/p/what-living-in-san-francisco-feels"&gt;San Francisco and the AI gold rush: what it feels like living here&lt;/a&gt; &amp;mdash; Living in SF during the AI gold rush&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom"&gt;AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs&lt;/a&gt; &amp;mdash; Energy traders/negotiators/engineers hired across Big Tech&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists"&gt;Specialist Models in the Age of Generalists&lt;/a&gt; &amp;mdash; Faster, cheaper, cover generalists' gaps&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"&gt;Machines I Built in My Sleep&lt;/a&gt; &amp;mdash; Projects with Opus 5.6, GPT-6.3 Astra, Gemini 4 Carbon&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1"&gt;Google's AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business&lt;/a&gt; &amp;mdash; Queries up fastest in 5 years; fewer ad clicks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"&gt;Nvidia CEO Jensen Huang vows to work ‘tirelessly' to regain trust. Here's his holiday letter to employees&lt;/a&gt; &amp;mdash; Shares down &amp;gt;40% since October record&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tomtunguz.com/security-saves-saas"&gt;Security Saves SaaS?&lt;/a&gt; &amp;mdash; Secure once, spread cost across thousands of customers&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-tldr-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-tldr-dec-21"/>
@@ -280,38 +319,5 @@
 &lt;li&gt;&lt;a href="https://jonathannen.com/principles-of-loop-engineering/"&gt;Principles of Loop Engineering&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-tldr-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-14.html#issue-tldr-dec-14"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-14.html#issue-tldr-dec-14</id>
-<published>2026-12-14T12:00:08Z</published>
-<updated>2026-12-14T12:00:08Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="openai-releases-gpt-6-3-astra-priced-the-same-as"&gt;&lt;b&gt;OpenAI releases GPT-6.3 Astra.&lt;/b&gt; Priced the same as its predecessor, with tripled usage limits on Plus/Pro/Business vs GPT-6.2, a 25% faster API, and a ‘persistent mode’ in the responses API and Codex — amid a year-end revenue push after trailing an internal target on mixed GPT-6.2 reviews.&lt;/p&gt;
-&lt;p id="apple-s-biggest-product-frenzy-ever-for-the-iphone-s"&gt;&lt;b&gt;Apple’s biggest product frenzy ever for the iPhone’s 20th birthday.&lt;/b&gt; For 2027 Apple plans major upgrades to nearly every device, the most new iPhones in a single year, with Siri AI as the unifying theme.&lt;/p&gt;
-&lt;p id="amazon-s-fauna-and-robots-for-everyone-its-sprout"&gt;&lt;b&gt;Amazon’s Fauna and ‘robots for everyone.’&lt;/b&gt; Its Sprout humanoids — 3.5 feet, 50 pounds, able to fetch a specified drink — are developer/lab-only with an SDK; Fauna sold Sprout for $50,000 before Amazon acquired it in March.&lt;/p&gt;
-&lt;p id="the-superhuman-era-in-quantum-computing-theory-scott"&gt;&lt;b&gt;The superhuman era in quantum computing theory.&lt;/b&gt; Scott Aaronson argues the ‘Mathocalypse’ has already cracked several longstanding open problems, with a tsunami of discoveries coming that could render much human activity potentially irrelevant.&lt;/p&gt;
-&lt;p id="a-language-for-nobody-developers-are-already-using"&gt;&lt;b&gt;A language for nobody.&lt;/b&gt; Developers are already using AI to build languages optimized for AI agents rather than designing them for humans — but human languages carry responsibility and community, and the new agent languages are unproven and probably not worth adopting yet.&lt;/p&gt;
-&lt;p id="ai-cyberattacks-will-be-good-for-software-engineers"&gt;&lt;b&gt;AI cyberattacks will be good for software engineers.&lt;/b&gt; Like stonemasons after gunpowder artillery forced fortifications to be rebuilt, engineers in the 2030s will be in demand as companies need standing armies for disaster recovery.&lt;/p&gt;
-&lt;p id="harvard-math-55-and-ai-the-world-s-hardest"&gt;&lt;b&gt;Harvard Math 55 and AI.&lt;/b&gt; The ‘world’s hardest math class’ hit record enrollment; its students, the first to take it as math is rewritten around them, are pondering the future of math itself.&lt;/p&gt;
-&lt;p id="the-most-interesting-question-in-the-world-right"&gt;&lt;b&gt;The most interesting question in the world right now.&lt;/b&gt; AI isn’t doing all knowledge work either for lack of diffusion or because models aren’t ready; diffusion companies will win by extracting knowledge-work data — until it runs out and synthetic tasks are the only training path.&lt;/p&gt;
-&lt;p id="quick-links-dozens-of-re-used-images-in-alzheimer-s"&gt;&lt;b&gt;Quick links.&lt;/b&gt; Dozens of re-used images in Alzheimer’s papers; how long AI Rust rewrites take (Bun 11 days, GitHub’s Copilot runtime 101); Portable Markdown; memory-safe Safe C/C++ subsets; AI’s unused gigawatts (utilities lined up power data centers barely use); and what hasn’t changed in startups despite LLMs.&lt;/p&gt;
-&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking"&gt;Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday&lt;/a&gt; &amp;mdash; 2027 roadmap, Siri AI theme&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"&gt;Amazon's Fauna wants to build ‘robots for everyone.' Its humanoids still have a way to go&lt;/a&gt; &amp;mdash; Sprout humanoid, developer-only&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://scottaaronson.blog/?p=10487"&gt;The Superhuman Era in Quantum Computing Theory&lt;/a&gt; &amp;mdash; Mathocalypse and open problems&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"&gt;A Language For Nobody&lt;/a&gt; &amp;mdash; Languages built by/for agents&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/"&gt;AI cyberattacks will be good for software engineers&lt;/a&gt; &amp;mdash; 2030s disaster-recovery demand&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"&gt;The World's Hardest Math Class Has a Brutal New Problem—and AI Can't Solve It&lt;/a&gt; &amp;mdash; Harvard Math 55 record enrollment&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://michaelrbock.com/most/"&gt;The most interesting question in the world right now&lt;/a&gt; &amp;mdash; Diffusion vs model readiness&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://science.caseyhandmer.com/alzheimers/"&gt;I found dozens of re-used images in Alzheimer's papers&lt;/a&gt; &amp;mdash; Quick link&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://genaipod.substack.com/p/migration-factory"&gt;How long does a Rust rewrite take with AI?&lt;/a&gt; &amp;mdash; Bun 11 days; GitHub 101 days&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://portablemarkdown.com/"&gt;Portable Markdown&lt;/a&gt; &amp;mdash; Text/styles/fonts/images format&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://safe-c-project.github.io/"&gt;Memory safe C and C++&lt;/a&gt; &amp;mdash; Verifiably safe subsets&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AI's Unused Gigawatts&lt;/strong&gt; &amp;mdash; No link in source issue; unresolved&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://lethain.com/everything-that-hasnt-changed/"&gt;Everything that hasn't changed&lt;/a&gt; &amp;mdash; Startup mechanisms intact despite LLMs&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#full-tldr-dec-14"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

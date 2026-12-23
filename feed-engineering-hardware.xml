@@ -4,8 +4,27 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-21T12:00:00Z</updated>
+<updated>2026-12-22T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Adafruit — New nEw NEWS: Gift Certificates Galore 🎁💸</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-adafruit-dec-22"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-adafruit-dec-22</id>
+<published>2026-12-22T12:00:08Z</published>
+<updated>2026-12-22T12:00:08Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p id="square-mipi-dsi-displays"&gt;&lt;strong&gt;Square MIPI DSI displays.&lt;/strong&gt; Two new 4-inch 480x480 square TFT modules with a 30-pin MIPI DSI interface join the shop, one with a bonded capacitive touchscreen and one without — aimed at hosts with native DSI support rather than everyday microcontrollers.&lt;/p&gt;
+&lt;p id="esp-mosaico-dev-kit"&gt;&lt;strong&gt;ESP-Mosaico dev kit.&lt;/strong&gt; Espressif's own ESP32-S31 interaction development kit is new in the shop, an expandable board with a square touch display, camera and microphone, sensors, and headers for external modules.&lt;/p&gt;
+&lt;p id="rf-jumper-cable"&gt;&lt;strong&gt;RF jumper cable.&lt;/strong&gt; A 3 cm w.FL-to-w.FL RF jumper cable (wFL / MHF3 / IPEX3) rounds out the four new products.&lt;/p&gt;
+&lt;p id="glowing-snowflake-ornament"&gt;&lt;strong&gt;Glowing snowflake ornament.&lt;/strong&gt; A project note points to making a glowing snowflake ornament for a tree or Christmas sweater using snowflake filament and items from the shop.&lt;/p&gt;
+&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.adafruit.com/product/6558"&gt;Square MIPI DSI 30-pin TFT Display - 4" 480x480 with Touchscreen&lt;/a&gt; &amp;mdash; New product; bonded capacitive touch&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.adafruit.com/product/6556"&gt;Square MIPI DSI 30-pin TFT Display - 4" 480x480 No Touchscreen&lt;/a&gt; &amp;mdash; New product; display module only&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.adafruit.com/product/6576"&gt;ESP-Mosaico - ESP32-S31 Interaction Development Kit&lt;/a&gt; &amp;mdash; Espressif-built expandable kit with touch display, camera, mic and sensors&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;w.FL to w.FL RF Jumper Cable - 3 cm Long - wFL / MHF3 / IPEX3&lt;/strong&gt; &amp;mdash; New product&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.adafruit.com/"&gt;Adafruit&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-adafruit-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>National Institute of Standards and Technology (NIST) — NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-nist-hurricane-ian-wind-report-dec-18"/>
@@ -107,39 +126,5 @@
 &lt;li&gt;&lt;strong&gt;ZX Spectrum emulator with Cassette Support on Fruit Jam&lt;/strong&gt; &amp;mdash; Tim's guide; Sinclair BASIC&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.adafruit.com/"&gt;Adafruit New nEw NEWS&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-adafruit-new-new-news-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Manufacturing USA — Manufacturing USA's 2026 Year-in-Review</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-14.html#issue-manufacturing-usa-year-in-review-dec-14"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-14.html#issue-manufacturing-usa-year-in-review-dec-14</id>
-<published>2026-12-14T12:00:09Z</published>
-<updated>2026-12-14T12:00:09Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p id="futuretex-established"&gt;&lt;strong&gt;FutureTEX established.&lt;/strong&gt; The Textile Futures Institute (FutureTEX) joined the Manufacturing USA network as a Department of War–sponsored institute, collaborating with U.S. manufacturers on digital infrastructure and emerging automation to build a more resilient, technology-driven domestic textile supply chain, advancing applied research, facility modernization, and workforce development.&lt;/p&gt;
-&lt;p id="imts-2026"&gt;&lt;strong&gt;IMTS 2026.&lt;/strong&gt; At the International Manufacturing Technology Show, the network engaged thousands of industry leaders, innovators, and future makers; America Makes, ARM Institute, CyManII, IACMI, LIFT, and MxD hosted Knowledge Bar sessions and stage presentations on cybersecurity, lightweight materials, robotics, and industrial automation, and over 2,000 students and educators were inspired at the SmartForce Student Summit.&lt;/p&gt;
-&lt;p id="invented-here-made-here"&gt;&lt;strong&gt;Invented Here. Made Here.&lt;/strong&gt; Manufacturing USA kicked off a new national initiative highlighting how the network bridges discovery and production, helping advanced technologies move from American labs to the factory floor, with a video, Impacts page, and Network@Work story.&lt;/p&gt;
-&lt;p id="workforce-framework"&gt;&lt;strong&gt;Workforce framework.&lt;/strong&gt; Two resources aim to accelerate advanced manufacturing adoption through a unified talent pipeline: the 2026 Advanced Manufacturing Occupation and Competency Framework update, giving job seekers, employers, educators, and institutes a common vocabulary and data for entry-level roles and transferable skills, and a companion analysis mapping vital entry-level occupations across network technology areas.&lt;/p&gt;
-&lt;p id="workforce-events"&gt;&lt;strong&gt;Workforce events.&lt;/strong&gt; Network representatives attended SkillsUSA's National Leadership and Skills Conference, the High Impact Technology Exchange Conference (HI-TEC), and the American Association of Community Colleges Annual Conference, focused on emerging and upskilling training providers, curriculum, and credentials.&lt;/p&gt;
-&lt;p id="mantech-s-70th-anniversary"&gt;&lt;strong&gt;ManTech's 70th anniversary.&lt;/strong&gt; The Department of War Manufacturing Technology Program celebrated 70 years as the department's only congressionally mandated program to resolve manufacturing challenges in the U.S. defense industrial base, including sponsorship of eight defense-specific Manufacturing USA institutes.&lt;/p&gt;
-&lt;p id="nasem-vision-study"&gt;&lt;strong&gt;NASEM vision study.&lt;/strong&gt; An independent National Academies consensus study, &lt;em&gt;A Vision for the Manufacturing USA Program in 2030 and 2035&lt;/em&gt;, recognized the network as a critical component of the nation's innovation infrastructure, validating its first decade and calling for scaling to accelerate U.S. manufacturing leadership.&lt;/p&gt;
-&lt;p id="2026-network-meeting"&gt;&lt;strong&gt;2026 network meeting.&lt;/strong&gt; Over 90 institute representatives gathered in Washington, DC, under the theme “Invented Here. Made Here.,” with a White House Office of Science and Technology Policy keynote and focus on innovation ecosystems, the talent pipeline, and the research-to-production connection.&lt;/p&gt;
-&lt;p id="techconnect"&gt;&lt;strong&gt;TechConnect.&lt;/strong&gt; Manufacturing USA sponsored and exhibited at TechConnect, which drew over 2,000 attendees; panel discussions with institute leaders including AFFOA CEO Sasha Stolyarov and PowerAmerica CEO Victor Veliadis showcased opportunities for innovators from start-up to scale.&lt;/p&gt;
-&lt;p id="reports-released"&gt;&lt;strong&gt;Reports released.&lt;/strong&gt; The 2025 Manufacturing USA Annual Report and the 2025 Program Strategic Plan were released — the plan sets program goals for the next four years, and the annual report highlights institute work across 2,900 member organizations on hundreds of collaborative applied R&amp;D projects and workforce building.&lt;/p&gt;
-&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/institutes/futuretex"&gt;FutureTEX (Textile Futures Institute) established&lt;/a&gt; &amp;mdash; New DOW-sponsored institute for domestic textile supply chain&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/news-events/news/2026/10/connection-innovation-and-insight-imts-2026"&gt;Connection, Innovation, and Insight: IMTS 2026&lt;/a&gt; &amp;mdash; Knowledge Bar sessions; 2,000+ students at SmartForce Summit&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/studies/invented-here-made-here-turning-innovation-commercial-impact"&gt;Invented Here. Made Here.: Turning Innovation into Commercial Impact&lt;/a&gt; &amp;mdash; Network@Work story for the new national initiative&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;2026 Advanced Manufacturing Occupation and Competency Framework | Analysis of the 2025 Framework&lt;/strong&gt; &amp;mdash; Framework update + companion analysis; no direct article link in the issue&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/news-events/news/2026/06/manufacturing-usa-highlights-career-pathways-and-training-opportunities"&gt;Manufacturing USA Highlights Career Pathways and Training Opportunities (SkillsUSA)&lt;/a&gt; &amp;mdash; SkillsUSA NLSC recap&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/news-events/news/2025/08/manufacturing-usa-advances-skilled-technical-workforce-development-2025-hi"&gt;Manufacturing USA Advances Skilled Technical Workforce Development (HI-TEC)&lt;/a&gt; &amp;mdash; HI-TEC recap&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/news-events/news/2026/04/advancing-workforce-partnerships-manufacturing-usa-aacc-2026"&gt;Advancing Workforce Partnerships: Manufacturing USA at AACC 2026&lt;/a&gt; &amp;mdash; AACC Annual Conference recap&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ManTech's 70th Anniversary&lt;/strong&gt; &amp;mdash; DOW ManTech 70 years; issue links only the program homepage&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/reports/national-academies-study-vision-manufacturing-usa-program-2030-and-2035"&gt;National Academies Study: A Vision for the Manufacturing USA Program in 2030 and 2035&lt;/a&gt; &amp;mdash; NASEM consensus study validates first decade, calls for scaling&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/news-events/news/2026/05/invented-here-and-made-here-2026-manufacturing-usa-network-meeting"&gt;Invented Here and Made Here: 2026 Manufacturing USA Network Meeting&lt;/a&gt; &amp;mdash; 90+ representatives in Washington, DC&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/news/innovating-together-manufacturing-usa-techconnect"&gt;Innovating Together: Manufacturing USA at TechConnect&lt;/a&gt; &amp;mdash; 2,000+ attendees; AFFOA/PowerAmerica panels&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/news/manufacturing-usa-releases-its-2025-annual-report"&gt;Manufacturing USA Releases Its 2025 Annual Report&lt;/a&gt; &amp;mdash; 2,900 member organizations, hundreds of R&amp;amp;D projects&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.manufacturingusa.com/reports/manufacturing-usa-program-strategic-plan"&gt;Manufacturing USA Program Strategic Plan&lt;/a&gt; &amp;mdash; Program goals for the next four years&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.manufacturingusa.com"&gt;Manufacturing USA&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-14.html#full-manufacturing-usa-year-in-review-dec-14"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
