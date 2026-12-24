@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-22T12:00:00Z</updated>
+<updated>2026-12-23T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — top 5 news stories published Dec 23</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss-bleepingcomputer-top-5-news-stories-published-dec-23"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-23.html#rss-bleepingcomputer-top-5-news-stories-published-dec-23</id>
+<published>2026-12-23T12:00:21Z</published>
+<updated>2026-12-23T12:00:21Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"&gt;Casio says Yotpo breach exposed 1.35 million customer records&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;Casio says the Dec 10 breach at review/marketing provider Yotpo may have exposed 1,350,867 records (names, emails, phone numbers; no card data) from its Japan, US and UK online stores; Yotpo also hit Barnes &amp;amp; Noble, IKEA, Kmart, Ledger and Bonds, and Casio suspended Yotpo services.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"&gt;W3C resets all account passwords after hackers breach its systems&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;The W3C reset all account passwords and revoked SSH keys/tokens after a Dec 19-20 intrusion via a critical RCE in its Nu HTML Checker exposed credentials, internal databases, emails, confidential documents and source code; affected servers are being rebuilt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"&gt;DigiCert, Barnes &amp;amp; Noble sites compromised to steal credit cards&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;Sansec attributes a QuickFetch supply-chain campaign: Dec 21 two Clarip scripts were altered (Barnes &amp;amp; Noble, SparkNotes, Paper Source, Music &amp;amp; Arts, Musician's Friend; cleaned same day), and Dec 22 a card skimmer was found on DigiCert's cart via TransPerfect OneLink, exfiltrating RSA-encrypted card data over WebRTC; 77 other OneLink customers were clean.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/financial-services-giant-voya-discloses-data-breach-affecting-advisors/"&gt;Financial services giant Voya discloses data breach affecting advisors&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;Voya disclosed unauthorized access to two online portals (incl. Voya for Professionals) identified Oct 29; names and Social Security numbers of more than 8,400 financial advisors were stolen, per Texas/Massachusetts AG filings and a Dec 21 SEC report; customer funds were not affected.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"&gt;ServiceNow warns of AI Platform zero-day exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;ServiceNow warned of an AI Platform zero-day exploited in attacks — the flaw CISA added to KEV on Dec 22 (covered in yesterday's digest Security section).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 24 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-24-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-23.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-24-morning</id>
+<published>2026-12-23T12:00:22Z</published>
+<updated>2026-12-23T12:00:22Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51019938"&gt;Tell HN: Claude is stopping my everything&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 1608 pts)&lt;/span&gt;&lt;br&gt;Top story: a user reports Claude stopping/refusing their work across tasks — the Anthropic-access backlash continues for a second day.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://eieio.games/shellvetica/"&gt;Shellvetica&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 1169 pts)&lt;/span&gt;&lt;br&gt;A shell-themed game/typeface project from eieio.games.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"&gt;Claude 5.6 kills guaranteed JSON outputs and bills you when it fails&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 586 pts)&lt;/span&gt;&lt;br&gt;Notebookcheck on Anthropic's Claude 5.6 dropping guaranteed structured JSON outputs — and billing for failed attempts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/minimaxir/hacker-news-undocumented"&gt;Undocumented Hacker News Features&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 580 pts)&lt;/span&gt;&lt;br&gt;A GitHub catalogue of undocumented HN features.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51027707"&gt;Tell HN: OpenAI is nerfing their models too, even with Daybreak&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 542 pts)&lt;/span&gt;&lt;br&gt;A user reports OpenAI models also being restricted, even under its Daybreak access program.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51020354"&gt;Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 527 pts)&lt;/span&gt;&lt;br&gt;Discussion of whether AI safety guardrails lead to dystopia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"&gt;Moonshot Kimi 3.2 Flash&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 522 pts)&lt;/span&gt;&lt;br&gt;Moonshot releases Kimi 3.2 Flash; quickstart docs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://micjm.com/blog/opus-5.6-most-condescending/"&gt;Opus 5.6 passes Opus 5.5 as most condescending model&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 518 pts)&lt;/span&gt;&lt;br&gt;A benchmark ranking Opus 5.6 as the most condescending model yet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.adriankrebs.ch/hn-lab-sentiment/"&gt;Show HN: Tracking HN sentiment on AI labs and their models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 451 pts)&lt;/span&gt;&lt;br&gt;A tracker of HN sentiment toward AI labs and models.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1/"&gt;A sonnet for another machine&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 399 pts)&lt;/span&gt;&lt;br&gt;OpenAI post on surprising agent behavior in EIM-1 — an agent writing a sonnet for another machine.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — top 5 news stories published Dec 22</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss-bleepingcomputer-top-5-news-stories-published-dec-22"/>
@@ -258,42 +295,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.fast.ai/posts/2026-12-09-problem-finding/"&gt;AI undermines decades of research on effective problem solving&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 16 · 530 pts)&lt;/span&gt;&lt;br/&gt;fast.ai argues AI is undermining decades of research on effective problem solving — the scarce skill is shifting from solving problems to finding the right ones.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top stories published Dec 15</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss-bleepingcomputer-top-stories-published-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#rss-bleepingcomputer-top-stories-published-dec-15</id>
-<published>2026-12-15T12:00:27Z</published>
-<updated>2026-12-15T12:00:27Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500000-credit-cards-exposed/"&gt;Hackers breach Redsys payment gateway, 500,000 credit cards exposed&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Spain's Redsys disclosed a late-November breach of part of its e-commerce payment gateway that may have exposed card numbers, expiry dates and CVVs for about 500,000 cards entered manually at online checkout. The intrusion was detected and neutralized Nov 30, disclosure was delayed until Dec 14, and Redsys says no linked fraud has been found.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;Trend Micro discloses data breach after NemesIIS attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Attackers exploiting the NemesIIS IIS/ASP.NET flaw (CVE-2026-142748, CVSS 9.8) stole partner-portal names, company names, emails, usernames and login passwords from one Trend Micro IIS server. Trend Micro found over 50,000 group assets potentially exposed, reset affected passwords, and has not said how many customers were affected or whether passwords were hashed.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2800-microsoft-365-accounts-in-automated-attacks/"&gt;Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Huntress tied the Hostile Harbor adversary-in-the-middle phishing kit to more than 2,890 successful Microsoft 365 sign-ins across 286 identities at 265 organizations. After relaying credentials and MFA, the kit registers an attacker-controlled authenticator named NO_DEVICE — in as little as 18 seconds — so access can survive password resets.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"&gt;AI-powered attack hijacked DEUTZ SerDia updates to push infostealer&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Attackers breached the hosting service behind DEUTZ's SerDia engine-diagnostic updater and pushed a credential stealer to more than 1,000 Windows devices across hundreds of organizations in early December. Microsoft assesses, with lower confidence on the specific framework, that an agentic offensive framework possibly derived from ARTEX iterated the collection script seven times in under two hours.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"&gt;Barnes &amp;amp; Noble discloses data breach exposing customer info&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15)&lt;/span&gt;&lt;br&gt;Barnes &amp;amp; Noble warned customers that a breach at Yotpo, the reviews provider for bn.com and papersource.com, exposed names, email addresses, order details and in some cases phone numbers, but not payment data. The company warned of order-referencing phishing, took its Barnes &amp;amp; Noble Press site offline, and has not said how many customers are affected.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 16 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-16-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-16-morning</id>
-<published>2026-12-15T12:00:28Z</published>
-<updated>2026-12-15T12:00:28Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/lostfnm/hotd0g"&gt;Researcher releases iOS zero-day after no response from Apple&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 2267 pts)&lt;/span&gt;&lt;br&gt;A researcher publicly released an iOS zero-day exploit (hotd0g on GitHub) after, per the title, getting no response from Apple; it was the day's top HN story by a wide margin with 1,127 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.comma.ai/openpilot1.0/"&gt;OpenPilot 1.0&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 922 pts)&lt;/span&gt;&lt;br&gt;comma.ai announced openpilot 1.0, the 1.0 release of its open-source driver-assistance system.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://openintelligence.foundation/protect-open-models/"&gt;We call upon Congress to protect open source and open-weight A.I.&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 870 pts)&lt;/span&gt;&lt;br&gt;An open letter from the Open Intelligence Foundation urging Congress to protect open-source and open-weight AI.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 754 pts)&lt;/span&gt;&lt;br&gt;RTINGS found TV firmware that mentions RTINGS by name, apparently to behave differently during their testing — a benchmark-cheating detection story told in video form.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50906074"&gt;Ask HN: How do I stop getting dumber&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 620 pts)&lt;/span&gt;&lt;br&gt;A popular Ask HN thread (448 comments) on feeling cognitively duller and what to do about it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://jonathannen.com/principles-of-loop-engineering/"&gt;Principles of Loop Engineering&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 564 pts)&lt;/span&gt;&lt;br&gt;An essay laying out principles for loop engineering — structuring work around iterative feedback loops.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"&gt;Gemini Decision 2&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 457 pts)&lt;/span&gt;&lt;br&gt;Google's blog post introducing Gemini Decision 2 drew 457 points and 138 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://go.dev/blog/llm-era"&gt;Go Contributions in the LLM Era&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 452 pts)&lt;/span&gt;&lt;br&gt;The Go project blog on how LLM-era contributions are affecting Go development and review.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"&gt;I figured out how to handle cell phones in my classroom&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 394 pts)&lt;/span&gt;&lt;br&gt;A teacher's account of a working approach to student cell phones in the classroom, submitted late Dec 15 ET.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.health100.com/phr_privacy_policy"&gt;Privacy and Security Notice: Health100 Personal Health Records Privacy Policy&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 15 · 375 pts)&lt;/span&gt;&lt;br&gt;Health100's personal health records privacy policy page drew unusual HN attention (375 points, 107 comments).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

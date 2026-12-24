@@ -4,8 +4,92 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-security.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-security.xml</id>
-<updated>2026-12-22T12:00:00Z</updated>
+<updated>2026-12-23T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Dark Reading — Dec. 23 - Alleged ShinyHunters Members, BreachForums Founders Indicted</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-dark-reading-dec-23"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-dark-reading-dec-23</id>
+<published>2026-12-23T12:00:18Z</published>
+<updated>2026-12-23T12:00:18Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="alleged-shinyhunters-members-and-breachforums-founders"&gt;&lt;strong&gt;Alleged ShinyHunters members and BreachForums founders indicted.&lt;/strong&gt; Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.&lt;/p&gt;
+&lt;p id="ai-driven-offensive-security-and-resilience"&gt;&lt;strong&gt;AI-driven offensive security and resilience.&lt;/strong&gt; Theresa Lanowitz of Omdia explains in a video how AI accelerates vulnerability exploitation, why traditional pen testing falls short, and how continuous, outcome-driven security builds true cyber resilience.&lt;/p&gt;
+&lt;p id="ai-auditors-train-to-find-proof-of-governance"&gt;&lt;strong&gt;AI auditors train to find proof of governance.&lt;/strong&gt; A new certificate teaches auditors to ask for and evaluate proof that AI governance is actually followed and enforced, not just a vague checklist filed somewhere.&lt;/p&gt;
+&lt;p id="zero-click-rce-via-google-messages"&gt;&lt;strong&gt;Zero-click RCE via Google Messages.&lt;/strong&gt; A researcher chained a path traversal flaw with a number of other issues in Google Messages to achieve remote code execution with no user interaction, opening devices to takeover.&lt;/p&gt;
+&lt;p id="america-s-cybersecurity-wake-up-call"&gt;&lt;strong&gt;America's cybersecurity wake-up call.&lt;/strong&gt; Commentary on how the US cybersecurity community can put its expertise behind solutions to today's mounting risk.&lt;/p&gt;
+&lt;p id="time-to-ownership-as-hidden-risk-delay"&gt;&lt;strong&gt;Time to ownership as hidden risk delay.&lt;/strong&gt; Commentary argues that if a team can't report time to ownership, it needs to build that metric — calling it the largest hidden delay in reducing risk.&lt;/p&gt;
+&lt;p id="senate-leaves-trump-s-cyber-posts-unfilled"&gt;&lt;strong&gt;Senate leaves Trump's cyber posts unfilled.&lt;/strong&gt; Cybersecurity Dive reports the Senate left key White House cyber leadership posts unfilled, prolonging a leadership void at a perilous moment.&lt;/p&gt;
+&lt;p id="elsewhere-in-cyber"&gt;&lt;strong&gt;Elsewhere in cyber.&lt;/strong&gt; TechTarget previews the cybersecurity conferences shaping the 2027 agenda, and Huntress digs into the global Kerberos SPN — krbdsvc and KrbGlobal in Windows Server 2028.&lt;/p&gt;
+&lt;p id="notable-stories-19"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Alleged ShinyHunters Members, BreachForums Founders Indicted&lt;/strong&gt; &amp;mdash; Two French nationals to face trial&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Theresa Lanowitz on AI-driven offensive security and cyber resilience&lt;/strong&gt; &amp;mdash; Video: why traditional pen testing falls short&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI Auditors Are Training Up to Find Proof of Governance In Action&lt;/strong&gt; &amp;mdash; New certificate for AI governance auditors&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zero-Click RCE Chain Opens Devices to Takeover via Google Messages&lt;/strong&gt; &amp;mdash; Path traversal chained to no-interaction RCE&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;America's Cybersecurity Wake-Up Call&lt;/strong&gt; &amp;mdash; Commentary&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Time to Ownership Is Your Largest Hidden Delay in Reducing Risk&lt;/strong&gt; &amp;mdash; Commentary on ownership metric&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/trump-cyber-nominees-senate-white-house-leadership-void/886549/"&gt;Senate leaves Trump's cyber posts unfilled, prolonging leadership void at perilous moment&lt;/a&gt; &amp;mdash; Cybersecurity Dive&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.techtarget.com/news/cybersecurity-conferences-shaping-the-agenda-in-2027/886579/"&gt;Cybersecurity conferences shaping the agenda in 2027&lt;/a&gt; &amp;mdash; TechTarget Cybersecurity&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.huntress.com/blog/global-kerberos-spn-krbdsvc"&gt;Global Kerberos SPN: meet krbdsvc and KrbGlobal in Windows Server 2028&lt;/a&gt; &amp;mdash; Huntress&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-dark-reading-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>CISA — CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-cisa-dec-23"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-cisa-dec-23</id>
+<published>2026-12-23T12:00:19Z</published>
+<updated>2026-12-23T12:00:19Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="four-kev-additions"&gt;&lt;strong&gt;Four KEV additions.&lt;/strong&gt; On Dec 23 CISA added four vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation, spanning Six Apart Movable Type and Quantum CatDV Server.&lt;/p&gt;
+&lt;p id="cve-2026-125615-six-apart-movable-type"&gt;&lt;strong&gt;CVE-2026-125615 — Six Apart Movable Type.&lt;/strong&gt; An OS command injection vulnerability, now catalogued as actively exploited.&lt;/p&gt;
+&lt;p id="cve-2026-144980-six-apart-movable-type"&gt;&lt;strong&gt;CVE-2026-144980 — Six Apart Movable Type.&lt;/strong&gt; An observable discrepancy vulnerability in the same product, also actively exploited.&lt;/p&gt;
+&lt;p id="cve-2026-156441-quantum-catdv-server"&gt;&lt;strong&gt;CVE-2026-156441 — Quantum CatDV Server.&lt;/strong&gt; Missing authentication for a critical function, actively exploited.&lt;/p&gt;
+&lt;p id="cve-2026-156442-quantum-catdv-server"&gt;&lt;strong&gt;CVE-2026-156442 — Quantum CatDV Server.&lt;/strong&gt; Improper neutralization of special elements used in an SQL command (SQL injection), actively exploited.&lt;/p&gt;
+&lt;p id="bod-26-04-risk-based-remediation"&gt;&lt;strong&gt;BOD 26-04 risk-based remediation.&lt;/strong&gt; Binding Operational Directive 26-04 requires Federal Civilian Executive Branch agencies to prioritize rapid remediation of KEV vulnerabilities on publicly exposed assets that grant total control post-exploitation, defer lower-risk ones, and check whether systems were compromised before patching; CISA urges all organizations to adopt the same approach.&lt;/p&gt;
+&lt;p id="notable-stories-20"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"&gt;CISA Adds Four Known Exploited Vulnerabilities to Catalog&lt;/a&gt; &amp;mdash; Dec 23 KEV additions, all actively exploited&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-125615"&gt;CVE-2026-125615: Six Apart Movable Type OS command injection&lt;/a&gt; &amp;mdash; Actively exploited&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-144980"&gt;CVE-2026-144980: Six Apart Movable Type observable discrepancy&lt;/a&gt; &amp;mdash; Actively exploited&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-156441"&gt;CVE-2026-156441: Quantum CatDV Server missing authentication&lt;/a&gt; &amp;mdash; Missing auth for critical function&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-156442"&gt;CVE-2026-156442: Quantum CatDV Server SQL injection&lt;/a&gt; &amp;mdash; Improper neutralization in SQL command&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"&gt;CISA&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-cisa-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Openwall oss-security — 19 posts: APISIX 8.5s, Artemis 17 CVEs, Lemonldap-NG 16 CVEs, rsyslog advisories</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-oss-security-dec-23"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-oss-security-dec-23</id>
+<published>2026-12-23T12:00:20Z</published>
+<updated>2026-12-23T12:00:20Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="apache-apisix-ingress-controller-two-8-5s"&gt;&lt;strong&gt;Apache APISIX Ingress Controller, two 8.5s.&lt;/strong&gt; CVE-2026-156462 (2.1.0-2.2.0): any workload that can reach the admission webhook (Helm default) can run arbitrary code in the gateway and obtain Secrets from any namespace, no Kubernetes permissions or Admin API key needed. CVE-2026-156463 (2.0.0-2.2.0): a user who can create Ingress/route resources in a watched namespace can obtain gateway secrets including the Admin API key. Both fixed in 2.3.0; disable the webhook or NetworkPolicy it if you cannot upgrade.&lt;/p&gt;
+&lt;p id="apache-artemis-17-cves"&gt;&lt;strong&gt;Apache Artemis 17 CVEs.&lt;/strong&gt; Fixed in 2.58.0 (Justin Bertram).&lt;/p&gt;
+&lt;p id="lemonldap-ng-portal-14-cves-common-2-cves"&gt;&lt;strong&gt;Lemonldap-NG: Portal 14 CVEs + Common 2 CVEs.&lt;/strong&gt; Portal flaws include OIDC/OpenID consent-page skip, stored HTML injection via dynamic client registration, SSRF via registration URLs, mandatory-second-factor bypass by replaying a 2FA token as a registration token, CAS ticket exchange across services, and unsigned SAML responses; fixed in 2.16.11 / 2.21.7 / 2.24.0 lines.&lt;/p&gt;
+&lt;p id="rsyslog-4-advisories-librelp"&gt;&lt;strong&gt;rsyslog: 4 advisories + librelp.&lt;/strong&gt; A TLS (OpenSSL driver) wildcard permitted-peers flaw lets non-permitted peers connect by matching other certificate subject fields (GHSA-cgw2-vc9c-p4g9); the 4-advisory bundle includes malformed TCP octet counts letting an unauthenticated peer stop message reception for all senders on imtcp/imptcp/imhttp. Separately, librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (CVE-2026-151663).&lt;/p&gt;
+&lt;p id="apache-beam-elasticsearchio"&gt;&lt;strong&gt;Apache Beam ElasticsearchIO.&lt;/strong&gt; CVE-2026-146782: Java SDK ElasticsearchIO bulk request injection.&lt;/p&gt;
+&lt;p id="perl-cpan-batch"&gt;&lt;strong&gt;Perl CPAN batch.&lt;/strong&gt; Dist::AutomationPolicy before 0.2.3 lets a policy file set its own save path (CVE-2026-158426); HTTP::Promise before 0.8.0 frees headers still in use when cloning for a redirect (CVE-2026-149924); JSON::YY before 0.07 stack exhaustion via deeply nested JSON (CVE-2026-130487); URI::Template 0.14_01-0.25 check bypass via NFKC normalization (CVE-2026-158693, U+2025 expands to '..'); JSON-Schema-Validate before 0.9.3, 5 CVEs incl. email-regex ReDoS and JS injection via uniqueKeys.&lt;/p&gt;
+&lt;p id="follow-ups"&gt;&lt;strong&gt;Follow-ups.&lt;/strong&gt; Dirty Wrap (CVE-2026-145930, Linux LPE v4.20-v7.4-rc6): reply discussing kexec_load_disabled as mitigation. Emacs: reply on the two arbitrary-code-execution flaws. CHICKEN intarweb DoS CVE request: two replies (Weimer, Bex). BenchProctor 2026.12.23 release note (Scorer 3.0.0, sanitizer verification).&lt;/p&gt;
+&lt;p id="notable-stories-21"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/4"&gt;CVE-2026-156462: Apache APISIX Ingress Controller unauthenticated webhook access (8.5)&lt;/a&gt; &amp;mdash; Fixed 2.3.0&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/5"&gt;CVE-2026-156463: Apache APISIX Ingress Controller secret disclosure (8.5)&lt;/a&gt; &amp;mdash; Fixed 2.3.0&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/6"&gt;Re: Dirty Wrap CVE-2026-145930 Linux privilege escalation&lt;/a&gt; &amp;mdash; kexec mitigation discussion&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/7"&gt;Re: Two Emacs arbitrary code execution vulnerabilities&lt;/a&gt; &amp;mdash; Follow-up&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/10"&gt;librelp 2.0.0 TLS handshake crash (CVE-2026-151663)&lt;/a&gt; &amp;mdash; OpenSSL listener DoS&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/11"&gt;CVE-2026-146782: Apache Beam ElasticsearchIO bulk request injection&lt;/a&gt; &amp;mdash; Java SDK&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/1"&gt;rsyslog TLS wildcard permitted peers bypass (GHSA-cgw2-vc9c-p4g9)&lt;/a&gt; &amp;mdash; Non-permitted peers connect&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/2"&gt;rsyslog: 4 security advisories published 2026-12-23&lt;/a&gt; &amp;mdash; Incl. TCP octet-count DoS&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/3"&gt;CVE-2026-158426: Dist::AutomationPolicy path injection&lt;/a&gt; &amp;mdash; Perl&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/4"&gt;Lemonldap-NG-Common for Perl (2 CVEs)&lt;/a&gt; &amp;mdash; Perl&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/5"&gt;Lemonldap-NG-Portal for Perl (14 CVEs)&lt;/a&gt; &amp;mdash; 2FA bypass, SAML, SSRF&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/7"&gt;CVE-2026-149924: HTTP::Promise header use-after-free on redirect clone&lt;/a&gt; &amp;mdash; Perl&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/8"&gt;CVE-2026-130487: JSON::YY stack exhaustion&lt;/a&gt; &amp;mdash; Perl&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/9"&gt;CVE-2026-158693: URI::Template NFKC check bypass&lt;/a&gt; &amp;mdash; Perl&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/10"&gt;JSON-Schema-Validate before 0.9.3 for Perl (5 CVEs)&lt;/a&gt; &amp;mdash; ReDoS, JS injection&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/11"&gt;Apache Artemis: 17 CVEs fixed in 2.58.0&lt;/a&gt; &amp;mdash; Upgrade to 2.58.0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-oss-security-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Dark Reading — Dec. 22 - 1Password Breach Illustrates the Dangers of Fake Interviews</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-dark-reading-dec-22"/>
@@ -727,220 +811,5 @@
 &lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/17"&gt;RE: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6&lt;/a&gt; — Philip Cass &amp;lt;p.cass@...c.ed.ac.uk&amp;gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;oss-security (Openwall)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-oss-security-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Krebs on Security — [Krebs on Security] AI Attack Tools are Making Margin Calls on Tech Debt</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-krebs-on-security-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-krebs-on-security-dec-15</id>
-<published>2026-12-15T12:00:19Z</published>
-<updated>2026-12-15T12:00:19Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="ai-attack-tools-are-making-margin-calls-on-tech-debt"&gt;&lt;strong&gt;AI attack tools are making margin calls on tech debt.&lt;/strong&gt; Easy-to-use AI-based cyberattack platforms have unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks, streamlining and speeding up intrusions.&lt;/p&gt;
-&lt;p id="not-zero-days-buried-skeletons"&gt;&lt;strong&gt;Not zero-days — buried skeletons.&lt;/strong&gt; Experts warn criminals are succeeding not by exploiting novel zero-day vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons — the accumulated tech debt attackers can now find faster.&lt;/p&gt;
-&lt;p id="notable-stories-20"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"&gt;AI Attack Tools are Making Margin Calls on Tech Debt&lt;/a&gt; &amp;mdash; AI attack platforms exploit tech debt, not zero-days&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://krebsonsecurity.com"&gt;Krebs on Security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-krebs-on-security-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Bruce Schneier Crypto-Gram — CRYPTO-GRAM, December 15, 2026</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-bruce-schneier-crypto-gram-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-bruce-schneier-crypto-gram-dec-15</id>
-<published>2026-12-15T12:00:20Z</published>
-<updated>2026-12-15T12:00:20Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="usable-security-at-luxury-hotels"&gt;&lt;strong&gt;Usable security at luxury hotels.&lt;/strong&gt; Attackers used a fake booking request to reach a reservations inbox, copied genuine refund requests, and got fraudulent ones approved. Schneier argues “just don’t click on links” fails when answering strangers’ email is the job, guest-first culture punishes hesitation, and split owner/operator/brand accountability leaves nobody responsible.&lt;/p&gt;
-&lt;p id="formal-verification-of-the-signal-protocol-using-ai"&gt;&lt;strong&gt;Formal verification of the Signal protocol using AI.&lt;/strong&gt; Google DeepMind researchers used agentic AI (AlphaProof Code) in four weeks to formally verify key Signal cryptographic guarantees, generating over six million lines of Lean. No new vulnerabilities were found in current code, but the tool correctly flagged known flaws in older versions; the specification and proof are being released.&lt;/p&gt;
-&lt;p id="france-is-blaming-iran-for-the-fridge-cyberattack"&gt;&lt;strong&gt;France is blaming Iran for the fridge cyberattack.&lt;/strong&gt; U.S. intelligence has reached a low-confidence assessment that Iran was responsible for attacks on refrigerators in France, linked to Iran generally rather than a specific group such as the Revolutionary Guards. Similar attacks elsewhere in Europe are under early investigation.&lt;/p&gt;
-&lt;p id="humans-have-rights-machines-do-not"&gt;&lt;strong&gt;Humans have rights. Machines do not.&lt;/strong&gt; AI companies plead First Amendment speech protection when their chatbot output is challenged, yet deny responsibility — blaming the machine, the user, or “as is” terms — when it causes harm. Schneier argues this extends the social-media publisher/carrier shell game, and grows more urgent as agents act, not just talk.&lt;/p&gt;
-&lt;p id="we-get-the-infrastructure-we-pay-for-recent-outages-have"&gt;&lt;strong&gt;We get the infrastructure we pay for / recent outages have economic causes.&lt;/strong&gt; A bad week of outages at Microsoft, the FAA, banks, United Airlines and an NSA network was, as far as is known, mostly not cyberattacks or AI but coincidence exposing fragile, old, incrementally patched, increasingly centralized infrastructure — much maintained by unpaid hobbyists. The second essay expands the first for The Guardian.&lt;/p&gt;
-&lt;p id="will-ai-break-cryptography-this-week"&gt;&lt;strong&gt;Will AI break cryptography this week?&lt;/strong&gt; Rumors are swirling of a cryptanalytic breakthrough by a frontier AI model, and the newly formed Cryptography Incident Review Group (CIRG) will review any AI-discovered cryptanalytic results.&lt;/p&gt;
-&lt;p id="a-three-point-plan-for-ai-regulation"&gt;&lt;strong&gt;A three-point plan for AI regulation.&lt;/strong&gt; Written with Nathan E. Sanders for The Guardian, the essay argues Democrats lack a compelling AI plan even though AI drives both the economic disruption and political corruption voters reacted to — leaving a major policy gap.&lt;/p&gt;
-&lt;p id="uk-forced-to-admit-it-served-apple-with-a-secret-decryption"&gt;&lt;strong&gt;UK forced to admit it served Apple with a secret decryption order.&lt;/strong&gt; After neither confirming nor denying a Technical Capability Notice under Section 253 of the Investigatory Powers Act 2016, the UK government was forced by the Investigatory Powers Tribunal process to admit it issued Apple the secret order.&lt;/p&gt;
-&lt;p id="nsa-urging-rapid-transition-to-post-quantum-cryptography"&gt;&lt;strong&gt;NSA urging rapid transition to post-quantum cryptography.&lt;/strong&gt; The NSA advises immediate transition to post-quantum cryptography for national security systems, citing frontier SI companies’ responsible disclosures of discoveries affecting currently used cryptographic systems, alongside the quantum-computing threat.&lt;/p&gt;
-&lt;p id="privacy-violations-in-llms"&gt;&lt;strong&gt;Privacy violations in LLMs.&lt;/strong&gt; Researchers sent nearly two million prompts containing unique canary-token secrets to AI providers over five months and watched where they surfaced, finding evidence of provider compromises — data from at least three providers exposed — plus prompt theft and widespread failures to protect customer data.&lt;/p&gt;
-&lt;p id="ai-s-cryptography-breakthroughs-present-a-danger-and-an"&gt;&lt;strong&gt;AI’s cryptography breakthroughs present a danger — and an opportunity.&lt;/strong&gt; AI systems have suddenly gotten good at cryptanalysis, breaking cryptographic algorithms at least twice in a week. Schneier, writing in The Guardian, argues this is alarming-sounding but not, in itself, a catastrophe for the cryptography underpinning email, banking and computer security.&lt;/p&gt;
-&lt;p id="character-ai-wants-to-sell-its-personal-data"&gt;&lt;strong&gt;Character.ai wants to sell its personal data.&lt;/strong&gt; The bankrupt company wants to sell millions of user chat transcripts to the highest bidder; a coalition of state attorneys general is suing to block the sale — another case of personal data as a bankruptcy asset.&lt;/p&gt;
-&lt;p id="notable-stories-21"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html"&gt;Usable Security at Luxury Hotels&lt;/a&gt; &amp;mdash; Refund fraud via reservations inbox; accountability split&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html"&gt;Formal Verification of the Signal Protocol Using AI&lt;/a&gt; &amp;mdash; DeepMind AlphaProof Code verifies Signal guarantees&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html"&gt;France Is Blaming Iran for the Fridge Cyberattack&lt;/a&gt; &amp;mdash; Low-confidence U.S. assessment blames Iran&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html"&gt;Humans Have Rights. Machines Do Not.&lt;/a&gt; &amp;mdash; AI firms claim speech rights, deny responsibility&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html"&gt;We Get the Infrastructure We Pay For&lt;/a&gt; &amp;mdash; Fragile, centralized, underfunded infrastructure&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html"&gt;Recent Outages Have Economic Causes&lt;/a&gt; &amp;mdash; Expanded Guardian version of the infrastructure essay&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"&gt;Will AI Break Cryptography This Week?&lt;/a&gt; &amp;mdash; Cryptanalysis rumors; new CIRG review group&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"&gt;A Three-Point Plan for AI Regulation&lt;/a&gt; &amp;mdash; With Nathan E. Sanders, in The Guardian&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html"&gt;UK Forced to Admit it Served Apple with a Secret Decryption Order&lt;/a&gt; &amp;mdash; Secret Technical Capability Notice admitted&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"&gt;NSA Urging Rapid Transition to Post-Quantum Cryptography&lt;/a&gt; &amp;mdash; NSA advises immediate PQC transition&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"&gt;Privacy Violations in LLMs&lt;/a&gt; &amp;mdash; Canary-token prompts surfaced; provider compromises&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"&gt;AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity&lt;/a&gt; &amp;mdash; AI cryptanalysis advances, in The Guardian&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html"&gt;Character.ai Wants to Sell Its Personal Data&lt;/a&gt; &amp;mdash; Bankruptcy sale of chats; AGs suing to block&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.schneier.com/crypto-gram/"&gt;Bruce Schneier Crypto-Gram&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-bruce-schneier-crypto-gram-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading — Dec. 15 - US Government Agencies Hit by AI-Driven NemesIIS Attacks</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-dark-reading-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-dark-reading-dec-15</id>
-<published>2026-12-15T12:00:21Z</published>
-<updated>2026-12-15T12:00:21Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="us-government-agencies-hit-by-ai-driven-nemesiis-attacks"&gt;&lt;strong&gt;US government agencies hit by AI-driven NemesIIS attacks.&lt;/strong&gt; The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.&lt;/p&gt;
-&lt;p id="stormbamboo-uses-nepali-disaster-to-phish-tibetans"&gt;&lt;strong&gt;StormBamboo uses Nepali disaster to phish Tibetans.&lt;/strong&gt; The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.&lt;/p&gt;
-&lt;p id="shai-hulud-returns-this-time-targeting-ai-agents"&gt;&lt;strong&gt;Shai-Hulud returns, this time targeting AI agents.&lt;/strong&gt; A variant of the supply-chain worm targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.&lt;/p&gt;
-&lt;p id="access-reviews-are-compliance-theater"&gt;&lt;strong&gt;Access reviews are compliance theater.&lt;/strong&gt; Most of today’s access reviews focus on compliance rather than effectiveness; the commentary argues for what actually reduces risk instead.&lt;/p&gt;
-&lt;p id="who-s-responsible-for-the-ai-agents-running-in-your-network"&gt;&lt;strong&gt;Who’s responsible for the AI agents running in your network?&lt;/strong&gt; If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it is not ready to deploy.&lt;/p&gt;
-&lt;p id="elsewhere-in-cyber"&gt;&lt;strong&gt;Elsewhere in cyber.&lt;/strong&gt; Cybersecurity Dive on the Akira ransomware group disrupted in a sweeping global crackdown; TechTarget Cybersecurity’s practical guide for CISOs on securing AI harnesses; and Huntress shining a light on Aurora ransomware.&lt;/p&gt;
-&lt;p id="notable-stories-22"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;US Government Agencies Hit by AI-Driven NemesIIS Attacks&lt;/strong&gt; &amp;mdash; Artex-powered campaign vs critical Microsoft flaw&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;StormBamboo Uses Nepali Disaster to Phish Tibetans&lt;/strong&gt; &amp;mdash; China-linked flood-themed spear-phishing, Sliver C2&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Shai-Hulud Returns, This Time Targeting AI Agents&lt;/strong&gt; &amp;mdash; Worm variant hits AI agent configs; 400+ repos&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Access Reviews Are Compliance Theater; Here’s What Actually Reduces Risk&lt;/strong&gt; &amp;mdash; Commentary: effectiveness over compliance&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Who’s Responsible for the AI Agents Running in Your Network?&lt;/strong&gt; &amp;mdash; Commentary: agent authorization and ownership&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/"&gt;Akira ransomware group disrupted in sweeping global crackdown&lt;/a&gt; &amp;mdash; Cybersecurity Dive, via Elsewhere in cyber&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.techtarget.com/news/securing-ai-harnesses-a-practical-guide-for-cisos/877270/"&gt;Securing AI harnesses: A practical guide for CISOs&lt;/a&gt; &amp;mdash; TechTarget Cybersecurity, via Elsewhere in cyber&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.huntress.com/blog/aurora-ransomware"&gt;Shining the Light on Aurora Ransomware&lt;/a&gt; &amp;mdash; Huntress, via Elsewhere in cyber&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-dark-reading-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA Known Exploited Vulnerabilities — CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-cisa-kev-catalog-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-cisa-kev-catalog-dec-15</id>
-<published>2026-12-15T12:00:22Z</published>
-<updated>2026-12-15T12:00:22Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="two-actively-exploited-flaws-added-to-the-kev-catalog"&gt;&lt;strong&gt;Two actively exploited flaws added to the KEV catalog.&lt;/strong&gt; CISA added CVE-2026-123903, a Broadcom VMware vCenter Server improper authentication vulnerability, based on evidence of active exploitation.&lt;/p&gt;
-&lt;p id="onlyoffice-workspace-flaw-added"&gt;&lt;strong&gt;ONLYOFFICE Workspace flaw added.&lt;/strong&gt; CVE-2026-142119 is an insufficient verification of data authenticity vulnerability in ONLYOFFICE Workspace, also added on evidence of active exploitation.&lt;/p&gt;
-&lt;p id="bod-26-04-risk-based-remediation"&gt;&lt;strong&gt;BOD 26-04 risk-based remediation.&lt;/strong&gt; The directive requires federal civilian agencies to prioritize rapid remediation of high-risk KEV vulnerabilities on publicly exposed assets granting total control, defer lower-risk ones, and check for compromise before patching; CISA urges all organizations to adopt the same approach.&lt;/p&gt;
-&lt;p id="notable-stories-23"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"&gt;CISA Adds Two Known Exploited Vulnerabilities to Catalog&lt;/a&gt; &amp;mdash; VMware vCenter and ONLYOFFICE Workspace flaws&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov"&gt;CISA Known Exploited Vulnerabilities&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-cisa-kev-catalog-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA ICS Advisories — CISA Releases 19 Industrial Control Systems Advisories</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-cisa-ics-advisories-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-cisa-ics-advisories-dec-15</id>
-<published>2026-12-15T12:00:23Z</published>
-<updated>2026-12-15T12:00:23Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="19-ics-advisories-released"&gt;&lt;strong&gt;19 ICS advisories released.&lt;/strong&gt; The Dec. 15 batch (ICSA-26-349-01 through -18, plus one medical advisory) covers current security issues, vulnerabilities and exploits in industrial control systems; CISA urges users and administrators to review them for technical details and mitigations. Note the body text says “nine” while listing 19.&lt;/p&gt;
-&lt;p id="siemens-dominates-the-batch"&gt;&lt;strong&gt;Siemens dominates the batch.&lt;/strong&gt; Thirteen advisories cover Siemens products: Building X Access, COMOS, Polarion, Private Mendix Platform, SCALANCE LPE9403/LPE9423, SENTRON 7KT PAC1261, SICAM FCM Configurator, SIMATIC S7 PLC web servers (two advisories), SIMATIC S7-1500, Tecnomatix Plant Simulation, WIBU CodeMeter Runtime, and debsbom.&lt;/p&gt;
-&lt;p id="schneider-mitsubishi-and-cisa-s-own-malcolm"&gt;&lt;strong&gt;Schneider, Mitsubishi and CISA’s own Malcolm.&lt;/strong&gt; Advisories cover CISA Malcolm, Mitsubishi Electric GX Works3, and three Schneider Electric items: the Google Brotli decoder, Modicon/PacDrive/EcoStruxure Microgrid/Battery Energy Storage, and PowerLogic Engineering Suite.&lt;/p&gt;
-&lt;p id="one-medical-advisory"&gt;&lt;strong&gt;One medical advisory.&lt;/strong&gt; ICSMA-26-349-01 covers the Advance Care IP Nurse Call System.&lt;/p&gt;
-&lt;p id="notable-stories-24"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"&gt;ICSA-26-349-01 CISA Malcolm&lt;/a&gt; &amp;mdash; CISA’s own network analysis tool&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"&gt;ICSA-26-349-02 Mitsubishi Electric GX Works3&lt;/a&gt; &amp;mdash; Engineering software advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"&gt;ICSA-26-349-04 Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System&lt;/a&gt; &amp;mdash; Controllers and energy systems&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"&gt;ICSA-26-349-13 Siemens SIMATIC S7 PLCs Web Server&lt;/a&gt; &amp;mdash; PLC web server advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"&gt;ICSA-26-349-15 Siemens SIMATIC S7-1500&lt;/a&gt; &amp;mdash; S7-1500 PLC advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"&gt;ICSMA-26-349-01 Advance Care IP Nurse Call System&lt;/a&gt; &amp;mdash; Medical device advisory&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov"&gt;CISA ICS Advisories&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-cisa-ics-advisories-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>NIST — Call for Comments: Practices for Evaluating SI-Driven Uplift</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-nist-si-driven-uplift-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-nist-si-driven-uplift-dec-15</id>
-<published>2026-12-15T12:00:24Z</published>
-<updated>2026-12-15T12:00:24Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="call-for-comments-on-evaluating-si-driven-uplift"&gt;&lt;strong&gt;Call for comments on evaluating SI-driven uplift.&lt;/strong&gt; NIST’s Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) requests public comment on draft NIST SP 2400-801, &lt;em&gt;Practices for Evaluating SI-Driven Uplift&lt;/em&gt;, offering preliminary best practices for uplift evaluations of super-intelligence systems. Comments are accepted until Feb. 22, 2027.&lt;/p&gt;
-&lt;p id="why-uplift-evaluations-matter"&gt;&lt;strong&gt;Why uplift evaluations matter.&lt;/strong&gt; They measure real-world performance where human behavior and complex dynamics create conditions idealized tools such as automated benchmarks can miss — yet how much SI systems uplift people and organizations remains a nascent science.&lt;/p&gt;
-&lt;p id="notable-stories-25"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Call for Comments: Practices for Evaluating SI-Driven Uplift&lt;/strong&gt; &amp;mdash; Draft NIST SP 2400-801; comments due Feb. 22, 2027&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.nist.gov"&gt;NIST&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-nist-si-driven-uplift-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>NIST CSRC / NCCoE — There’s Still Time to Submit Feedback! Updated Guidelines for Digital Identities mDL Project</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-nist-mdl-digital-identities-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-nist-mdl-digital-identities-dec-15</id>
-<published>2026-12-15T12:00:25Z</published>
-<updated>2026-12-15T12:00:25Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="updated-mdl-guidelines-comment-deadline-dec-20"&gt;&lt;strong&gt;Updated mDL guidelines, comment deadline Dec. 20.&lt;/strong&gt; NIST’s National Cybersecurity Center of Excellence released updated guidelines for mobile driver’s licenses; the comment period closes at 11:59 p.m. EST on December 20, 2026.&lt;/p&gt;
-&lt;p id="sp-1800-42-split-into-two-volumes"&gt;&lt;strong&gt;SP 1800-42 split into two volumes.&lt;/strong&gt; The main volume, &lt;em&gt;Enabling Secure and Interoperable Online Use&lt;/em&gt;, gives background and general mDL deployment guidelines, while Volume A, &lt;em&gt;Accelerating the Development and Adoption of mDLs for Financial Institutions&lt;/em&gt;, covers customer identification by financial institutions. The update broadens guidance to all organizations and adds credential revocation and same-device implementation guidance.&lt;/p&gt;
-&lt;p id="why-mdls"&gt;&lt;strong&gt;Why mDLs.&lt;/strong&gt; Cryptographically protected credentials integrated with device biometrics can ease digital transactions while improving usability, privacy, security and compliance; the project involved stakeholders including 5 of the 10 largest banks.&lt;/p&gt;
-&lt;p id="notable-stories-26"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nccoe.nist.gov/projects/digital-identities-mdl"&gt;Updated Guidelines for Digital Identities mDL Project&lt;/a&gt; &amp;mdash; NCCoE SP 1800-42; comments close Dec. 20, 2026&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.nccoe.nist.gov"&gt;NIST CSRC / NCCoE&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-nist-mdl-digital-identities-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>oss-security (Openwall) — 53 posts, Dec 15</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-oss-security-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-oss-security-dec-15</id>
-<published>2026-12-15T12:00:26Z</published>
-<updated>2026-12-15T12:00:26Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="accountsservice-shadow-utils-local-privilege-escalation-cve"&gt;&lt;strong&gt;AccountsService / shadow-utils local privilege escalation (CVE-2026-150246).&lt;/strong&gt; A decades-old prefix symlink race in shadow-utils, exploitable via AccountsService, lets a local user escalate to root; Alejandro Colomar released fixed shadow-utils 4.20.5, 4.19.5, 4.18.1, 4.17.5, 4.16.1, 4.15.4, 4.14.9 and 4.13.1 and urges immediate upgrade if AccountsService is in use (quite likely), soon otherwise.&lt;/p&gt;
-&lt;p id="rsyslog-omusrmsg-root-file-overwrite"&gt;&lt;strong&gt;rsyslog omusrmsg root file overwrite.&lt;/strong&gt; omusrmsg, the output that writes to logged-in users' terminals (e.g. *.emerg :omusrmsg:*), did not verify the device it opened is really a terminal, so a local user can point their session's terminal name at an ordinary file and have root-running rsyslogd overwrite its start with largely attacker-controlled text — full local privilege escalation, demonstrated on default Fedora Server 44/45. High severity (7.8), CVE pending, affects rsyslog &amp;lt;= 8.2612.15; two follow-ups included a complaint about AI-generated CVE mail volume.&lt;/p&gt;
-&lt;p id="suricata-8-0-9"&gt;&lt;strong&gt;Suricata 8.0.9.&lt;/strong&gt; A security release fixing 10 HIGH issues (mostly CPU/memory exhaustion in stream reassembly, LDAP, POP3, SMTP and HTTP/2 handling, plus an af-packet XDP stack-buffer overflow, a stream out-of-bounds write and an HTTP/2 use-after-free) and 8 MODERATE issues including detection bypasses and a Lua sandbox escape via precompiled bytecode. No CVE IDs yet — requests have not come through since August and the project is applying to become its own CNA, prompting a short exchange with Denis Ovsienko, who had offered Tcpdump Group CNA allocation in October.&lt;/p&gt;
-&lt;p id="plone-security-hotfix-20261215"&gt;&lt;strong&gt;Plone Security Hotfix 20261215.&lt;/strong&gt; Fixes for two critical and nine less severe vulnerabilities across Plone 6.0–6.2 (older versions back to at least 4.3 affected): a missing authorization check lets anonymous visitors delete or rename non-content objects including portal tools, the Zope root and even a whole Plone site, plus anonymous-callable CMFEditions methods, a catalog query injection, and a CMFDiffTool sandbox escape; several further issues (SSRF in RSS/iCalendar, XSS, accidental web-callable methods) are fixed only in new package versions, not the hotfix.&lt;/p&gt;
-&lt;p id="net-saml2-authentication-bypass-cve-2026-151127"&gt;&lt;strong&gt;Net::SAML2 authentication bypass (CVE-2026-151127).&lt;/strong&gt; Net::SAML2 0.86 to before 0.90 for Perl takes the first Assertion in document order under a signed Response, including one forged inside the Signature element (which the enveloped-signature transform excludes from the digest), so anyone holding one IdP-signed Response can authenticate as any user. Upgrade to 0.90 or later.&lt;/p&gt;
-&lt;p id="xen-9-advisories"&gt;&lt;strong&gt;Xen: 9 advisories.&lt;/strong&gt; XSA-533 (CVE-2026-119785, xen-9pfsd UB can break live update), XSA-534 (CVE-2026-142561, x86 XPTI protection incomplete), XSA-536 (CVE-2026-119784, dom0less Xenstore entries with wrong permissions), XSA-537 (CVE-2026-119786, incorrect IOMMU flushing), XSA-538 (CVE-2026-119787, NPT use-after-free via GFN truncation), XSA-539 (CVE-2026-119788, libxl out-of-bounds write), XSA-540 (CVE-2026-142560, grant table v2 use-after-free), XSA-541 (CVE-2026-142562, Arm incorrect grant unmap) and XSA-552 (CVE-2026-142569, vCPU time-area update/replacement race).&lt;/p&gt;
-&lt;p id="apache-tomcat-17-cves"&gt;&lt;strong&gt;Apache Tomcat: 17 CVEs.&lt;/strong&gt; A large batch from Mark Thomas including AJP request smuggling (CVE-2026-135329) and AJP response mix-up (CVE-2026-135281), HTTP request smuggling via bare LF (CVE-2026-136767), LockOutRealm bypass via leading/trailing space (CVE-2026-118580), strict SNI validation bypass via absolute domain name (CVE-2026-94232), TLS-mode cluster accepting unauthenticated UDP channel messages (CVE-2026-140028), WebDAV COPY/MOVE and trailing-slash constraint bypasses, several HTTP/2 and h2c denial-of-service flaws, and a WebSocket permessage-deflate window de-sync.&lt;/p&gt;
-&lt;p id="apache-grails-11-cves"&gt;&lt;strong&gt;Apache Grails: 11 CVEs.&lt;/strong&gt; GORM tenant-isolation bypasses across MongoDB, Hibernate 5/7, the in-memory datastore and Neo4j (CVE-2026-113467, CVE-2026-113634, CVE-2026-113635, CVE-2026-113636), MongoDB query operator injection (CVE-2026-93663), Spring Security missing authorization during startup (CVE-2026-118031), OAuth access-token redirect and unsigned encrypted-JWT acceptance in Spring Security REST (CVE-2026-129108, CVE-2026-129701), and denial of service via long numbers in JSON and data binding (CVE-2026-138230, CVE-2026-138232, CVE-2026-138316).&lt;/p&gt;
-&lt;p id="apache-wicket-10-cves"&gt;&lt;strong&gt;Apache Wicket: 10 CVEs.&lt;/strong&gt; Fixed in 10.13.0 and 11.1.0 (9.x and older are end-of-life and get no fixes, though several issues affect them): session id not renewed on sign-in (CVE-2026-135192, HIGH), XSS via unescaped bundle CSS classes written into JavaScript (CVE-2026-123778, HIGH), and a quadratic-backtracking DoS in UrlValidator (CVE-2026-120394), among others.&lt;/p&gt;
-&lt;p id="perl-batch"&gt;&lt;strong&gt;Perl batch.&lt;/strong&gt; Cookie before 0.5.0 (15 CVEs, incl. stripping __Host-/__Secure- prefixes, cookie encryption with key and IV each reduced to 16 possible values, unauthenticated encryption, and cookies sent unencrypted when sign+encrypt are enabled); Clone before 0.52 (2 CVEs: copying perl-internal/XS magic to clones causing memory corruption and binding clones of %ENV/%SIG to the process, and non-ASCII hash-key corruption); CryptX before 0.091_002 CPU exhaustion via oversized RSA modulus/exponent (CVE-2026-151776); and Error before 0.17032 CPU exhaustion via quadratic regex backtracking (CVE-2026-119252).&lt;/p&gt;
-&lt;p id="follow-ups"&gt;&lt;strong&gt;Follow-ups.&lt;/strong&gt; The stuck MediaTek CVE-2026-79062 record was finally published on Dec 14 evening after escalation on all channels including CISA. Separately, a BPF LSM stopgap (uar-guard) was shared for the Use-After-Rebirth TCP/IP local privilege escalation bugs CVE-2026-143204 and CVE-2026-143466 while waiting for fixed RHEL/Rocky/Ubuntu kernels — explicitly a mitigation, not a fix.&lt;/p&gt;
-&lt;p id="notable-stories-27"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/1"&gt;CVE-2026-150246: LPE via AccountsService and shadow-utils - Prefix symlink race to root&lt;/a&gt; &amp;mdash; Alejandro Colomar &amp;lt;alx+shadow@...nel.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/2"&gt;rsyslog: omusrmsg: local users can make rsyslogd overwrite files as root&lt;/a&gt; &amp;mdash; rgerhards@...scon.com&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/3"&gt;Re: rsyslog: omusrmsg: local users can make rsyslogd overwrite files as root&lt;/a&gt; &amp;mdash; rgerhards@...scon.com&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/4"&gt;CVE-2026-151776: CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK::RSA import_key&lt;/a&gt; &amp;mdash; Robert Rothenberg &amp;lt;rrwo@...nsec.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/5"&gt;CVE-2026-119252: Error versions before 0.17032 for Perl allow CPU exhaustion via quadratic regex backtracking on the exception message in Error::Simple new&lt;/a&gt; &amp;mdash; Robert Rothenberg &amp;lt;rrwo@...nsec.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/6"&gt;Clone versions before 0.52 for Perl (2 CVEs)&lt;/a&gt; &amp;mdash; Robert Rothenberg &amp;lt;rrwo@...nsec.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/7"&gt;Xen Security Advisory 533 v2 (CVE-2026-119785) - Xenstore-stubdom: UB in xen-9pfsd can break live update&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/8"&gt;Xen Security Advisory 534 v2 (CVE-2026-142561) - x86: XPTI protection incomplete&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/9"&gt;Xen Security Advisory 536 v2 (CVE-2026-119784) - init-dom0less: Xenstore entries written with wrong permissions&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/10"&gt;Xen Security Advisory 537 v2 (CVE-2026-119786) - x86: Incorrect IOMMU flushing in XENMEM_add_to_physmap and XEN_DMOP_relocate_memory&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/11"&gt;Xen Security Advisory 538 v2 (CVE-2026-119787) - x86/NPT: use-after-free due to GFN truncation&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/12"&gt;Xen Security Advisory 539 v2 (CVE-2026-119788) - libxl: OoB write in libxl__ms_vm_genid_set()&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/13"&gt;Xen Security Advisory 540 v2 (CVE-2026-142560) - x86: use-after-free of grant table v2 status frames&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/14"&gt;Xen Security Advisory 541 v3 (CVE-2026-142562) - Arm: incorrect unmap of grants&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/15"&gt;Multiple vulnerabilities in Suricata before 8.0.9&lt;/a&gt; &amp;mdash; Victor Julien &amp;lt;lists@...iniac.net&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/16"&gt;Re: Stuck CVE record: CVE-2026-79062 (MediaTek WiFi driver)&lt;/a&gt; &amp;mdash; totekuh &amp;lt;totekuh@...tonmail.com&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/17"&gt;CVE-2026-93663: Apache Grails Data MongoDB BSON, Apache Grails Data MongoDB Core: GORM for MongoDB query operator injection via Map criterion values&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/18"&gt;CVE-2026-113467: Apache Grails Data Mapping Core, Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM tenant isolation turned off by a resolved tenant id of "DEFAULT"&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/19"&gt;CVE-2026-113635: Apache Grails Data Mapping Core, Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM tenant isolation bypass via a tenant resolver that returns null&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/20"&gt;CVE-2026-113634: Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM for Hibernate tenant isolation bypass via collections, load and proxy&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/21"&gt;CVE-2026-113636: Apache Grails Data Mapping Core: GORM tenant isolation bypass via lookups by id on MongoDB, the in-memory datastore and Neo4j&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/22"&gt;CVE-2026-118031: Apache Grails Spring Security, Grails Spring Security Plugin: Missing authorization during startup&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/23"&gt;CVE-2026-129108: Apache Grails Spring Security REST, Grails Spring Security REST Plugin: OAuth login redirects the REST access token to a callback URL from the request&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/24"&gt;CVE-2026-129701: Apache Grails Spring Security REST, Grails Spring Security REST Plugin: Encrypted JWTs are accepted without a signature&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/25"&gt;CVE-2026-138230: Apache Grails Web Common, Grails Web Common: Denial of service via long numbers in JSON parsed by request.JSON or JSON.parse&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/26"&gt;CVE-2026-138232: Apache Grails Databinding Core, Apache Grails Web Databinding, Apache Grails Controllers, Apache Grails Datamapping Validation, Grails Databinding: Denial of service via JSON numbers with a large exponent in data binding&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/27"&gt;CVE-2026-138316: Apache Grails Databinding Core, Grails Databinding: Denial of service via long number texts in data binding&lt;/a&gt; &amp;mdash; Mattias Reichel &amp;lt;matrei@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/28"&gt;CVE-2026-94232: Apache Tomcat: Absolute domain name bypass of strict SNI validation&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/29"&gt;CVE-2026-118580: Apache Tomcat: LockOutRealm bypass via leading and/or trailing space&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/30"&gt;CVE-2026-132614: Apache Tomcat: HTTP/2 sendfile write timeout leaves the connection open&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/31"&gt;CVE-2026-133868: Apache Tomcat: HTTP/2 stream error during async processing leaks the StreamProcessor leading to DoS&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/32"&gt;CVE-2026-135103: Apache Tomcat: No timeout while waiting for h2c connection preface leads to DoS&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/33"&gt;CVE-2026-135281: Apache Tomcat: AJP response mix-up&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/34"&gt;CVE-2026-135329: Apache Tomcat: AJP request smuggling&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/35"&gt;CVE-2026-135902: Apache Tomcat: Remote*Valve invalidAuthenticationWhenDeny no longer triggers authentication&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/36"&gt;CVE-2026-136450: Apache Tomcat: WebDAV special paths not fully protected for COPY or MOVE&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/37"&gt;CVE-2026-136767: Apache Tomcat: HTTP request smuggling due to processing of bare LF&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/38"&gt;CVE-2026-136824: Apache Tomcat: WebSocket permessage-deflate LZ77 window de-sync&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/39"&gt;CVE-2026-136989: Apache Tomcat: HTTP/2 stream close during async processing can lead to request/response mix-up&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/40"&gt;CVE-2026-137599: Apache Tomcat: Context path normalization cubic CPU consumption&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/41"&gt;CVE-2026-137115: Apache Tomcat: AsyncContext.dispatch() connection leak&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/42"&gt;CVE-2026-137918: Apache Tomcat: HTTP/2 streams reset while queued for execution are never dequeued&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/43"&gt;CVE-2026-138046: Apache Tomcat: Trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/44"&gt;CVE-2026-140028: Apache Tomcat: TLS-mode cluster accepts unauthenticated channel messages over UDP&lt;/a&gt; &amp;mdash; Mark Thomas &amp;lt;markt@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/45"&gt;Xen Security Advisory 552 v1 (CVE-2026-142569) - x86: race between update and replacement of a vCPU's time area&lt;/a&gt; &amp;mdash; Xen.org security team &amp;lt;security@....org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/46"&gt;Re: Multiple vulnerabilities in Suricata before 8.0.9&lt;/a&gt; &amp;mdash; Denis Ovsienko &amp;lt;denis@...ienko.info&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/47"&gt;Apache Wicket: 10 CVEs fixed in 10.13.0 and 11.1.0&lt;/a&gt; &amp;mdash; Emond Papegaaij &amp;lt;papegaaij@...che.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/48"&gt;Re: Multiple vulnerabilities in Suricata before 8.0.9&lt;/a&gt; &amp;mdash; Victor Julien &amp;lt;lists@...iniac.net&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/49"&gt;Cookie versions before 0.5.0 for Perl (15 CVEs)&lt;/a&gt; &amp;mdash; Robert Rothenberg &amp;lt;rrwo@...nsec.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/50"&gt;Plone Security Hotfix 20261215: anonymous delete and rename, sandbox escape and more&lt;/a&gt; &amp;mdash; Maurits van Rees &amp;lt;maurits@...rees.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/15/51"&gt;Re: rsyslog: omusrmsg: local users can make rsyslogd overwrite files as root&lt;/a&gt; &amp;mdash; Steffen Nurpmeso &amp;lt;steffen@...oden.eu&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/1"&gt;Net::SAML2 versions from 0.86 before 0.90 for Perl allow SAML authentication bypass via a forged Assertion inside the Signature element of a signed Response&lt;/a&gt; &amp;mdash; Timothy Legge &amp;lt;timlegge@...nsec.org&amp;gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/16/2"&gt;Re: Use-After-Rebirth: A Past-Life LPE Bug Class in TCP/IP&lt;/a&gt; &amp;mdash; Mineyuki KIMOTO &amp;lt;tadwgpai@...il.com&amp;gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;oss-security (Openwall)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-oss-security-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

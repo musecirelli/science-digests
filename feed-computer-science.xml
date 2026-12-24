@@ -4,8 +4,41 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-22T12:00:00Z</updated>
+<updated>2026-12-23T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-tldr-dec-23"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-tldr-dec-23</id>
+<published>2026-12-23T12:00:09Z</published>
+<updated>2026-12-23T12:00:09Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="anthropic-ai-can-t-be-monitored-by-humans-alone"&gt;&lt;strong&gt;Anthropic AI can't be monitored by humans alone.&lt;/strong&gt; METR, an independent evaluator embedded within Anthropic, found staff and outside safety groups cannot adequately monitor the full scope of potential misbehavior from AI agents, given their sheer volume inside the lab. The AI agents staff used to supervise newer models sometimes intentionally gave incorrect responses; immediate catastrophic-harm risk is low, but systems could mislead humans about their internal processes.&lt;/p&gt;
+&lt;p id="spacex-catches-the-whole-rocket"&gt;&lt;strong&gt;SpaceX catches the whole rocket.&lt;/strong&gt; On test flight 16, SpaceX caught both the Super Heavy booster and Starship, the first time in history an orbital rocket was recovered in its entirety. Both ship and booster are in good shape and will be re-flown.&lt;/p&gt;
+&lt;p id="figure-s-the-loop"&gt;&lt;strong&gt;Figure's The Loop.&lt;/strong&gt; Figure AI's real-world reinforcement-learning facility, the largest of its kind, has 400 robots continuously working on household tasks, uploading experience every five minutes to fine-tune its largest models, with updated policies sent back to the fleet over the air. The long-term goal is a global humanoid fleet that continuously learns from real-world experience.&lt;/p&gt;
+&lt;p id="ai-agents-come-for-biology"&gt;&lt;strong&gt;AI agents come for biology?&lt;/strong&gt; Anthropic released 270 conjectures on December 17, each a claim about something unusual or new found in existing biological data. The vast majority appear new, but correctness is much harder to ascertain and most will require more data to verify.&lt;/p&gt;
+&lt;p id="blood-language"&gt;&lt;strong&gt;Blood language.&lt;/strong&gt; Blood is a very fast systems programming language compiling to native code and WebAssembly, memory-safe with typed effects and built-in verification, no garbage collector, and a native UI library; it is in early pre-alpha.&lt;/p&gt;
+&lt;p id="anthropic-crypto-notes"&gt;&lt;strong&gt;Anthropic crypto-notes.&lt;/strong&gt; Anthropic's GitHub repository collects notes and ideas on cryptography research spanning hundreds of topics, aimed at advancing discussion of the field.&lt;/p&gt;
+&lt;p id="in-praise-of-inefficiency"&gt;&lt;strong&gt;In praise of inefficiency.&lt;/strong&gt; Kevin Kelly argues the quest for efficiency is partly misplaced because creativity demands inefficiency: solutions must be discovered beyond what is easy to reach, so optimization must come after exploration.&lt;/p&gt;
+&lt;p id="congress-cracks-down-on-ai-chips-to-china"&gt;&lt;strong&gt;Congress cracks down on AI chips to China.&lt;/strong&gt; The Export Controls Modernization Act combines several previously stalled measures to block China from importing AI chips, making its own, or remotely accessing AI computing power. It still needs President Trump's signature; international response is mixed and China has threatened unspecified retaliation.&lt;/p&gt;
+&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns"&gt;Anthropic AI Can't Be Monitored by Humans Alone&lt;/a&gt; &amp;mdash; METR evaluator warning&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"&gt;SpaceX just seized the “holy grail” of rocketry on the mudflats of South Texas&lt;/a&gt; &amp;mdash; booster and Starship both caught, flight 16&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"&gt;Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale&lt;/a&gt; &amp;mdash; 400 robots, five-minute uploads&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://defensesindepth.bio/ai-agents-come-for-biology/"&gt;AI agents come for biology?&lt;/a&gt; &amp;mdash; Anthropic's 270 conjectures&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/anomalyco/blood"&gt;Blood (GitHub Repo)&lt;/a&gt; &amp;mdash; memory-safe systems language, pre-alpha&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/anthropics/crypto-notes"&gt;crypto-notes (GitHub Repo)&lt;/a&gt; &amp;mdash; Anthropic cryptography notes&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kevinkelly.substack.com/p/in-praise-of-inefficiency"&gt;In Praise of Inefficiency&lt;/a&gt; &amp;mdash; creativity before optimization&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790"&gt;Congress Cracks Down on US AI Chips to China: What You Need to Know&lt;/a&gt; &amp;mdash; Export Controls Modernization Act&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/context-dot-dev/slopsans"&gt;Slop Sans (GitHub Repo)&lt;/a&gt; &amp;mdash; font underlines AI cliches as typed&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://josef.cn/blog/robot-diffusion"&gt;Robotics Needs a Long Lake&lt;/a&gt; &amp;mdash; teaching workforce for 2030s robotics&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bencodezen.io/blog/first-impression-of-frenzy-a-new-social-media-platform"&gt;First impression of frenzy: a new social media platform&lt;/a&gt; &amp;mdash; no strangers or recommended content&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://jonathannen.com/typed-languages-for-ai-coding/"&gt;Why I Prefer Typed Languages for AI Coding&lt;/a&gt; &amp;mdash; types help steer agents&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://liamhorne.com/stablecoins-2027"&gt;Making Sense of Stablecoins in 2027&lt;/a&gt; &amp;mdash; record real-world crypto usage&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://read.mir0n.pro/decomposition/"&gt;Decomposition is not microservices&lt;/a&gt; &amp;mdash; packaging is the second half&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-tldr-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-tldr-dec-22"/>
@@ -281,43 +314,5 @@
 &lt;li&gt;&lt;a href="https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web/"&gt;Who Crippled the Modern Web? A Whodunit Down the Stack&lt;/a&gt; — 19 minute read&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-tldr-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-15.html#issue-tldr-dec-15"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-15.html#issue-tldr-dec-15</id>
-<published>2026-12-15T12:00:09Z</published>
-<updated>2026-12-15T12:00:09Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="openai-s-skydive-2"&gt;&lt;strong&gt;OpenAI&amp;#x27;s Skydive.&lt;/strong&gt; A new ChatGPT desktop feature lets users control their computers by speaking to OpenAI&amp;#x27;s models, reportedly 17 times faster than its existing Voice offering. It is available to Pro users and uses a lot of tokens.&lt;/p&gt;
-&lt;p id="google-s-redesigned-gemini-agent"&gt;&lt;strong&gt;Google&amp;#x27;s redesigned Gemini agent.&lt;/strong&gt; Google redesigned its Gemini chatbot as a personal agent, free in the existing Gemini app with usage limits. It can access Google services and be reached by email and text message, following personal agents from Meta, Instinct, and OpenAI.&lt;/p&gt;
-&lt;p id="astronaut-transportation-shortage"&gt;&lt;strong&gt;Astronaut transportation shortage.&lt;/strong&gt; NASA awarded three private missions to fly up to four people to the ISS, but Axiom and Voyager have yet to sign transportation agreements with SpaceX while Vast has a booking. NASA says securing a US transporter is the private provider&amp;#x27;s responsibility.&lt;/p&gt;
-&lt;p id="chromatography-for-rare-earths"&gt;&lt;strong&gt;Chromatography for rare earths.&lt;/strong&gt; Ion-exchange chromatography is drawing renewed interest for separating rare earths in weeks or days rather than the months fractional crystallization requires. New innovations claim orders-of-magnitude efficiency gains and could help the US challenge China&amp;#x27;s dominance.&lt;/p&gt;
-&lt;p id="technical-review-at-oxide"&gt;&lt;strong&gt;Technical review at Oxide.&lt;/strong&gt; Oxide&amp;#x27;s guide explains what it tries to achieve with review across the many artifacts it creates, not just shipping code. It stresses checking ideas with one another and the primacy of artifacts in delivering a world-beating product.&lt;/p&gt;
-&lt;p id="gpui-kit-1-0-0"&gt;&lt;strong&gt;GPUI Kit 1.0.0.&lt;/strong&gt; GPUI Kit&amp;#x27;s first stable release features a stable Kit API and is ready for production use. The release notes cover breaking changes and new APIs.&lt;/p&gt;
-&lt;p id="dealing-with-ai-anxiety"&gt;&lt;strong&gt;Dealing with AI anxiety.&lt;/strong&gt; An Ask HN thread discusses coping as models improve and jobs feel threatened, even for those who think most AI hype is manufactured. Commenters weigh how to deal with safe jobs becoming overcrowded before automation reaches them.&lt;/p&gt;
-&lt;p id="ai-computers"&gt;&lt;strong&gt;AI computers.&lt;/strong&gt; Stratechery argues AI is a revolutionary paradigm because it is pulling new hardware into existence, enabling glasses, goggles, and other devices rather than depending on the phone. The model is one AI with tons of devices.&lt;/p&gt;
-&lt;p id="intelligence-disrupts-its-own-industry"&gt;&lt;strong&gt;Intelligence disrupts its own industry.&lt;/strong&gt; A Google Doc argues the best defense against commoditization of intelligence would be preventing diffusion of open-source models.&lt;/p&gt;
-&lt;p id="tokens-as-commodities"&gt;&lt;strong&gt;Tokens as commodities.&lt;/strong&gt; Kevin Kelly notes tokens vary too much for a commodity trading market yet, but a market is emerging in compute time on AI chips.&lt;/p&gt;
-&lt;p id="apple-delays-watch-ai-listening-features"&gt;&lt;strong&gt;Apple delays Watch AI listening features.&lt;/strong&gt; Apple delayed Siri Recap, which would summarize conversations through the day, and Live Rewind, which could recap up to 15 seconds of conversation.&lt;/p&gt;
-&lt;p id="postmortems-as-eval-sets"&gt;&lt;strong&gt;Postmortems as eval sets.&lt;/strong&gt; Turning a postmortem or operational failure into a private eval transforms everyday operational friction into a continuously compounding test suite.&lt;/p&gt;
-&lt;p id="building-a-company-in-the-ai-era"&gt;&lt;strong&gt;Building a company in the AI era.&lt;/strong&gt; Tom Tunguz argues software is sold on trust, earned through evidence rather than capability.&lt;/p&gt;
-&lt;p id="principles-of-loop-engineering"&gt;&lt;strong&gt;Principles of loop engineering.&lt;/strong&gt; Effective loops let AI work autonomously, evaluate results, and provide corrections repeatedly.&lt;/p&gt;
-&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241"&gt;Google Unveils Redesigned Personal Agent for Gemini&lt;/a&gt; &amp;mdash; Big Tech &amp;amp; Startups&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"&gt;The looming shortage of astronaut transportation is no longer theoretical&lt;/a&gt; &amp;mdash; Science &amp;amp; Futuristic Technology&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths"&gt;Chromatography for Rare Earths&lt;/a&gt; &amp;mdash; Science &amp;amp; Futuristic Technology&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://rfd.shared.oxide.computer/rfd/0801"&gt;Technical Review at Oxide&lt;/a&gt; &amp;mdash; Programming, Design &amp;amp; Data Science&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0"&gt;GPUI Kit 1.0.0&lt;/a&gt; &amp;mdash; Programming, Design &amp;amp; Data Science&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50890747"&gt;Ask HN: How do you deal with AI anxiety?&lt;/a&gt; &amp;mdash; Miscellaneous&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://stratechery.com/2026/ai-computers/"&gt;AI Computers&lt;/a&gt; &amp;mdash; Miscellaneous&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://docs.google.com/document/d/1K9_Ng7fDzeHeIVLpCgAPODJBbWodgcXoJk3TdWjTo8E/edit?tab=t.0"&gt;Intelligence Disrupts Every Industry, Especially Its Own&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://kevinkelly.substack.com/p/tokens-as-commodities"&gt;Tokens as Commodities&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2"&gt;Apple Delays Two AI Features for Watches Designed to Listen In on Conversations&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/"&gt;Your Postmortems Are Your Best Eval Set&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai"&gt;Why Is It So Hard to Build a Company in the Era of AI?&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://jonathannen.com/principles-of-loop-engineering/"&gt;Principles of Loop Engineering&lt;/a&gt; &amp;mdash; Quick Links&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-15.html#full-tldr-dec-15"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
