@@ -4,8 +4,85 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-23T12:00:00Z</updated>
+<updated>2026-12-24T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — First Cybercab delivery 🚕, Neuralink ALS treatment 🧠, 2026’s best software 🧑‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-tldr-dec-24"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-tldr-dec-24</id>
+<published>2026-12-24T12:00:04Z</published>
+<updated>2026-12-24T12:00:04Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="first-cybercab-delivered"&gt;&lt;strong&gt;First Cybercab delivered.&lt;/strong&gt; Tesla has delivered its first Cybercab to an external customer, selling the two-seater robotaxi — no steering wheel or pedals — to select private buyers for $29,990 plus a $299 monthly subscription. The vehicles can only operate in restricted areas, and federal regulators are still investigating whether the Cybercab meets vehicle safety standards.&lt;/p&gt;
+&lt;p id="altman-wants-a-federal-ai-agency"&gt;&lt;strong&gt;Altman wants a federal AI agency.&lt;/strong&gt; OpenAI CEO Sam Altman called on the US government to create a new federal agency to protect the public from AI harms while ensuring people benefit from the technology. It would oversee the most capable labs, enforce common capability limits and safety-case requirements, and eventually limit how smart AI can be relative to people.&lt;/p&gt;
+&lt;p id="neuralink-link-study-begins"&gt;&lt;strong&gt;Neuralink LINK study begins.&lt;/strong&gt; The first participant in Neuralink's LINK Pivotal study has received their implant. The study works with participants with amyotrophic lateral sclerosis (ALS) to explore how telepathic computer control can help restore independence, with surgery performed at the University of Miami Miller School of Medicine.&lt;/p&gt;
+&lt;p id="the-strange-death-of-intellectual-life"&gt;&lt;strong&gt;The strange death of intellectual life.&lt;/strong&gt; An Aporia essay argues AI will deplete and eventually destroy human intellectual life, with models improving faster than some bullish forecasts and devastating impacts already visible in software development and mathematics.&lt;/p&gt;
+&lt;p id="malleable-frontends"&gt;&lt;strong&gt;Malleable frontends.&lt;/strong&gt; Malleable software lets users add features the developer never thought of. This post works through implementing the idea in a web store, going straight from a customer conversation to a working change using a software factory.&lt;/p&gt;
+&lt;p id="favorite-software-of-2026"&gt;&lt;strong&gt;Favorite software of 2026.&lt;/strong&gt; Luke Hsiao, formerly of Google and Nvidia, lists his recommended tools in his annual roundup; this year's theme is agent-era tooling.&lt;/p&gt;
+&lt;p id="capabilities-replacement-and-power"&gt;&lt;strong&gt;Capabilities, replacement, and power.&lt;/strong&gt; Capability is the wrong lens for AI replacement — what matters is who has a say in shaping the outcomes of cognitive work and who is merely subject to it. AI can already do most cognitive work humans do today, so the discussion is inescapably political.&lt;/p&gt;
+&lt;p id="amazon-s-writing-culture-six-months-on"&gt;&lt;strong&gt;Amazon's writing culture, six months on.&lt;/strong&gt; AI adoption has not produced the promised cornucopia; speed is not a substitute for quality in decision-making. Workplace slop puts everyone into decision debt as poorly thought-through decisions compound in a negative flywheel.&lt;/p&gt;
+&lt;p id="ai-labs-fighting-commoditization"&gt;&lt;strong&gt;AI labs fighting commoditization.&lt;/strong&gt; A quick-link essay argues AI labs are trying to secure their own future, with politics, at the cost of a worse future for society overall.&lt;/p&gt;
+&lt;p id="words-are-power-words-are-code"&gt;&lt;strong&gt;Words are power, words are code.&lt;/strong&gt; Valuable people are getting better at ignoring AI-generated slop.&lt;/p&gt;
+&lt;p id="ai-reverse-engineering"&gt;&lt;strong&gt;AI reverse engineering.&lt;/strong&gt; Mozilla's blog shows reverse engineering is possible with local models like Inkling 2 Mini or Qwen4-35B-A3B.&lt;/p&gt;
+&lt;p id="aws-to-hetzner-in-three-weeks"&gt;&lt;strong&gt;AWS to Hetzner in three weeks.&lt;/strong&gt; Eaternity's move from AWS to Hetzner will save an estimated 84% on its bill.&lt;/p&gt;
+&lt;p id="fframes"&gt;&lt;strong&gt;fframes.&lt;/strong&gt; A framework for rendering videos from code where every frame is an SVG tree returned by a Rust function.&lt;/p&gt;
+&lt;p id="skills-getting-in-the-way"&gt;&lt;strong&gt;Skills getting in the way.&lt;/strong&gt; Older skills and rules made for previous generations of AI models are now obsolete and may actually be getting in the way.&lt;/p&gt;
+&lt;p id="notable-stories-5"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"&gt;Tesla delivers its first Cybercab to a private customer&lt;/a&gt; &amp;mdash; $29,990 plus $299/month, restricted areas, regulators still investigating&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"&gt;Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'&lt;/a&gt; &amp;mdash; oversight and capability limits for frontier labs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/"&gt;Neuralink Completes First Surgery of LINK Pivotal Study&lt;/a&gt; &amp;mdash; first ALS participant implanted in Miami&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.aporiamagazine.com/p/the-strange-death-of-intellectual"&gt;The strange death of intellectual life&lt;/a&gt; &amp;mdash; AI and the end of human intellectual excellence&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://alexop.dev/posts/the-future-of-frontends/"&gt;The future of frontend will be malleable software&lt;/a&gt; &amp;mdash; user-extensible software via a software factory&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://luke.hsiao.dev/blog/favorite-software-2026/"&gt;My favorite software in 2026&lt;/a&gt; &amp;mdash; agent-era tooling roundup&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://eigenthoughts.substack.com/p/capabilities-replacement-and-power"&gt;Capabilities, replacement, and power&lt;/a&gt; &amp;mdash; replacement is about power, not capability&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/"&gt;Field Notes on Amazon's Writing Culture, Six-Month Update&lt;/a&gt; &amp;mdash; workplace slop and decision debt&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://weightythoughts.com/p/ai-labs-are-fighting-commoditization"&gt;AI Labs Are Fighting Commoditization (With Politics)&lt;/a&gt; &amp;mdash; labs securing their future at society's cost&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en#heading=h.pjusd1iqfkkw"&gt;Words are Power, Words are Code&lt;/a&gt; &amp;mdash; ignoring AI-generated slop&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.mozilla.ai/on-ai-reverse-engineering"&gt;On AI Reverse Engineering&lt;/a&gt; &amp;mdash; local models for reverse engineering&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/"&gt;How we moved from AWS to Hetzner in three weeks&lt;/a&gt; &amp;mdash; estimated 84% bill savings&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/dmtrKovalenko/fframes"&gt;fframes (GitHub Repo)&lt;/a&gt; &amp;mdash; video frames as SVG trees from Rust functions&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://akdarrah.com/posts/my-skills-were-getting-in-the-way"&gt;My skills were getting in the way&lt;/a&gt; &amp;mdash; old rules obsolete for new models&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-tldr-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>This Week in Rust — This Week in Rust #683</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-this-week-in-rust-dec-24"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-this-week-in-rust-dec-24</id>
+<published>2026-12-24T12:00:05Z</published>
+<updated>2026-12-24T12:00:05Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="official-updates"&gt;&lt;strong&gt;Official updates.&lt;/strong&gt; crates.io announced API changes for crate versions, rustup 1.29.4 was released, and the Rust program-management team reported on Fall 2026; the Rust Foundation's CFP is open.&lt;/p&gt;
+&lt;p id="observations-and-thoughts"&gt;&lt;strong&gt;Observations and thoughts.&lt;/strong&gt; Ten essays include teaching a model checker to hurry up (SpectreTLC), Rust vs Go rewrites measured in 2026, speeding up the Rust compiler in December 2026, why 2027 will be pivotal for Rust, the rising cost of securing hyper, beating optimized CUDA by 18% with ordinary Rust, benchmarking lessons from a load tester pinned to slow cores, Apache Asyncband graduating from the ASF Incubator, cargo-ward for deterministic static security verification, and plugin-system options (native libraries vs scripting vs WebAssembly).&lt;/p&gt;
+&lt;p id="rust-walkthroughs"&gt;&lt;strong&gt;Rust walkthroughs.&lt;/strong&gt; Tutorials cover lifetimes on types, splitting a crate's LLVM codegen across servers without forking rustc, declarative macros, snow settling on other apps' windows, a RAM-only ephemeral AI chat with SHA-pinned weights, pure-Rust .docx-to-PDF export in 10–28 ms, scaling a 100K-star space sim, lock-free load balancers that forget their state, and a wallet API series reaching background jobs with Tokio.&lt;/p&gt;
+&lt;p id="crate-research-and-miscellaneous"&gt;&lt;strong&gt;Crate, research and miscellaneous.&lt;/strong&gt; Crate of the Week is rust-actor-framework, a statically typed actor framework; a Diesel user survey is open; and Rust SR-IOV &amp; VFIO infrastructure is coming for Linux 7.5.&lt;/p&gt;
+&lt;p id="project-updates"&gt;&lt;strong&gt;Project updates.&lt;/strong&gt; 614 pull requests merged in the week across compiler, library, Cargo, rustdoc, Clippy and rust-analyzer; no calls for testing were issued. Compiler performance triage was relatively quiet, with improvements from a smallvec bump and replacing a HashMap with an IndexVec, and rustdoc regressions from a new notable trait under investigation.&lt;/p&gt;
+&lt;p id="rfcs-and-final-comment-period"&gt;&lt;strong&gt;RFCs and final comment period.&lt;/strong&gt; The security team charter RFC was approved; items in final comment period include rejecting invalid environment keys, UEFI core::ffi fixes, a funding team charter, a Cargo min-publish-age issue, compiler-daemon proposals, the 2027 project budget, and unsafe-code validity for dyn Trait tails. No new or updated RFCs were created.&lt;/p&gt;
+&lt;p id="events-jobs-and-quote"&gt;&lt;strong&gt;Events, jobs and quote.&lt;/strong&gt; RustConf 2027 (Vancouver &amp; online, Sep 7–10, 2027) is accepting speaker submissions until Feb 16; dozens of meetups run Dec 23–Jan 20; jobs point to r/rust's Who's Hiring thread; and Nicholas Matsakis is quoted urging radical iteration-time and distributed-build improvements.&lt;/p&gt;
+&lt;p id="notable-stories-6"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/"&gt;crates.io: API changes for crate versions&lt;/a&gt; &amp;mdash; Official&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/"&gt;Announcing rustup 1.29.4&lt;/a&gt; &amp;mdash; Official release&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/"&gt;Program management in Fall 2026&lt;/a&gt; &amp;mdash; Official&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://rustfoundation.org/media/cfp-is-open/"&gt;CFP is Open!&lt;/a&gt; &amp;mdash; Rust Foundation&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://akkeshavan.github.io/ak-webpage/blog/spectretlc-teaching-a-model-checker-to-hurry-up/"&gt;SpectreTLC: Teaching a Model Checker to Hurry Up&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://caverav.cl/posts/rust-vs-go-2026/"&gt;Rust vs Go in 2026: Why the Rewrites Happen, and What I Measured&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html"&gt;How to speed up the Rust compiler in December 2026&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"&gt;2027 will be a pivotal year for Rust&lt;/a&gt; &amp;mdash; Observations; also Quote of the Week source&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seanmonstar.com/blog/rising-cost-of-hyper-security/"&gt;The Rising Cost of Securing hyper&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"&gt;Beating optimized CUDA by 18% with ordinary Rust&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.tag1.com/blog/goose-load-tester-slowest-cores/"&gt;Linux Gave My Load Tester the Slowest Cores: Five Lessons About Rust, and One About Benchmarking&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.tisonkun.io/posts/apache-asyncband-graduation/"&gt;Apache Asyncband Graduates from the ASF Incubator&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://klarion.sh/blog/introducing-cargo-ward-static-security-verifier-for-rust"&gt;Introducing cargo-ward: deterministic static security verification for Rust APIs&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kerkour.com/plugin-system-rust"&gt;A plugin system for Rust: Native Libraries vs Scripting Language vs WebAssembly&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://shardc.dev/blog/splitting-rustc-llvm-cgus-across-servers/"&gt;Splitting a Rust crate's LLVM codegen across servers without forking rustc&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bitefoundry.dev/guides/pure-rust-docx-pdf-export-skrifa-krilla"&gt;Exporting .docx to PDF in 10-28 ms with Pure Rust&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://crates.io/crates/rust-actor-framework"&gt;rust-actor-framework&lt;/a&gt; &amp;mdash; Crate of the Week: statically typed actor framework&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO"&gt;Rust SR-IOV &amp;amp; VFIO Infrastructure Coming For Linux 7.5&lt;/a&gt; &amp;mdash; Miscellaneous&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/rust-lang/rfcs/pull/4032"&gt;Security team charter (RFC)&lt;/a&gt; &amp;mdash; Approved RFC&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://sessionize.com/rustconf-2027/"&gt;RustConf 2027 CFP&lt;/a&gt; &amp;mdash; Submissions until 2027-02-16; Vancouver &amp;amp; online Sep 7-10, 2027&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-this-week-in-rust-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-tldr-dec-23"/>
@@ -281,38 +358,5 @@
 &lt;li&gt;&lt;a href="https://github.com/salamaashoush/ferridriver"&gt;ferridriver&lt;/a&gt; &amp;mdash; Crate of the Week: Rust Playwright API implementation&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-this-week-in-rust-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-tldr-dec-16"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-tldr-dec-16</id>
-<published>2026-12-16T12:00:08Z</published>
-<updated>2026-12-16T12:00:08Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="anthropic-s-biology-push"&gt;&lt;strong&gt;Anthropic's biology push.&lt;/strong&gt; CEO Dario Amodei, a trained biophysicist, now spends much of his time on Anthropic's nascent scientific work, betting AI is at a point where it can make real progress on biology research — and show AI's benefits amid growing public focus on risks.&lt;/p&gt;
-&lt;p id="mercor-hack"&gt;&lt;strong&gt;Mercor hack.&lt;/strong&gt; A major hack last month at $20 billion data-labeling startup Mercor may have affected prominent customers including OpenAI and Google; what data was breached is unclear, Google may have paused work, and Meta has not resumed since a severe March breach.&lt;/p&gt;
-&lt;p id="boston-dynamics-humanoids"&gt;&lt;strong&gt;Boston Dynamics humanoids.&lt;/strong&gt; New CEO Rohit Prasad, succeeding Robert Playter after three decades, must get the Atlas humanoid out of the lab and into factories at scale amid executive departures and stiffening Chinese competition, and is accelerating the timeline.&lt;/p&gt;
-&lt;p id="reflect-orbital-s-space-mirror"&gt;&lt;strong&gt;Reflect Orbital's space mirror.&lt;/strong&gt; The sunlight-reflecting satellite has been redesigned to fly closer to Earth; Earendil-1 got US launch clearance in July despite astronomer and environmental pushback, with 50,000 mirrors planned by 2035 for 5km-wide spots of after-dark sunlight.&lt;/p&gt;
-&lt;p id="github-pull-request-artifacts"&gt;&lt;strong&gt;GitHub pull request artifacts.&lt;/strong&gt; Now in public preview, a dedicated Artifacts tab lets people, apps, and agents attach Markdown or HTML evidence to a PR, tied to a specific commit, so agents can investigate regressions or confirm fixes.&lt;/p&gt;
-&lt;p id="nanocode-1-0"&gt;&lt;strong&gt;Nanocode 1.0.&lt;/strong&gt; Paradigm's open-source durable agent harness for running frontier agents in the cloud claims orders-of-magnitude better durability, resource use, and cost than existing harnesses, with native backends for Codex, Claude, Antigravity, and Pi.&lt;/p&gt;
-&lt;p id="ai-predictions-and-governance"&gt;&lt;strong&gt;AI predictions and governance.&lt;/strong&gt; Marginal Revolution predicts AI will find an important 2027 treatment via repurposing an old drug (new drugs can't clear FDA trials that fast), while OpenAI pitched Congress and the Trump administration a new federal AI agency to set capability limits, safety checkpoints, and international standards.&lt;/p&gt;
-&lt;p id="quick-links-2"&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; Wikipedia's hardware costs have tripled under AI data-center demand and scraping strain, pushing it to charge Microsoft, Meta, and Amazon for high-volume access; comma.ai's openpilot 1.0 stops for red lights and slows for curves; Microsoft's AI agent platform runs over a million sandboxes a day; GitHub Noodles (technical preview) turns ideas into shared plans and prototypes; and essays ask whether Nvidia has peaked and who crippled the modern web.&lt;/p&gt;
-&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work"&gt;Anthropic CEO Spending More Time on AI Lab's Biology Work&lt;/a&gt; — Bloomberg, 3 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"&gt;A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google&lt;/a&gt; — Forbes, 3 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids"&gt;Boston Dynamics' Next Big Bet Goes Beyond 'Spot' to Humanoids&lt;/a&gt; — Bloomberg, 8 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.pcmag.com/news/new-design-means-reflect-orbitals-space-mirror-will-fly-closer-to-earth"&gt;New Design Means Reflect Orbital's Space Mirror Will Fly Closer to Earth&lt;/a&gt; — PCMag, 6 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"&gt;Pull request artifacts are now in public preview&lt;/a&gt; — GitHub changelog&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.paradigm.xyz/writing/nanocode"&gt;Introducing Nanocode 1.0: Frontier harness for durable agents&lt;/a&gt; — Paradigm, open source&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html"&gt;My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments&lt;/a&gt; — Marginal Revolution&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"&gt;OpenAI pitches new federal, global AI agencies&lt;/a&gt; — Axios&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"&gt;Wikipedia's AI woes: Hardware demand triples costs, while scraping strains servers&lt;/a&gt; — Ars Technica&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.comma.ai/1.0release/"&gt;openpilot 1.0: Release Notes&lt;/a&gt; — comma.ai&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform"&gt;Inside Microsoft's AI Agent Platform&lt;/a&gt; — ByteByteGo, 26 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/"&gt;GitHub Noodles is in technical preview&lt;/a&gt; — GitHub changelog&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://newsletter.chipstrat.com/p/peak-nvidia"&gt;Peak Nvidia?&lt;/a&gt; — Chip Strat newsletter&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web/"&gt;Who Crippled the Modern Web? A Whodunit Down the Stack&lt;/a&gt; — 19 minute read&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-tldr-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

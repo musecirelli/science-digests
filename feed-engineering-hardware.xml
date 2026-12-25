@@ -4,8 +4,33 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-23T12:00:00Z</updated>
+<updated>2026-12-24T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>IEEE Spectrum — Tech Alert: The Rise of China’s Memory-Chip Makers</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-ieee-spectrum-dec-24"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-ieee-spectrum-dec-24</id>
+<published>2026-12-24T12:00:06Z</published>
+<updated>2026-12-24T12:00:06Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p id="china-s-memory-chip-makers"&gt;&lt;strong&gt;China's memory-chip makers.&lt;/strong&gt; Chinese companies will take on incumbents SK Hynix, Samsung and Micron in 2027, but the influx of new chips won't solve the AI-driven memory shortage.&lt;/p&gt;
+&lt;p id="invisible-cochlear-implants"&gt;&lt;strong&gt;Invisible cochlear implants.&lt;/strong&gt; Three fully implantable systems take very different approaches to let users hear 24/7, the next big step in cochlear implants.&lt;/p&gt;
+&lt;p id="formal-verification-vs-ai-slop"&gt;&lt;strong&gt;Formal verification vs. AI slop.&lt;/strong&gt; Move over, vibe coding — "vericoding" using formal verification may be the solution to AI-generated slop code.&lt;/p&gt;
+&lt;p id="wildfire-sensors"&gt;&lt;strong&gt;Wildfire sensors.&lt;/strong&gt; An XPrize finalist pairs inexpensive smart sensors that sniff out blazes as they're just starting with drone responders to quickly suppress flames.&lt;/p&gt;
+&lt;p id="backside-power-delivery"&gt;&lt;strong&gt;Backside power delivery.&lt;/strong&gt; As chips get congested, flipping the wafer over could double the available area, and the backside of future chips will do more than deliver power.&lt;/p&gt;
+&lt;p id="ping-pong-humanoid"&gt;&lt;strong&gt;Ping-pong humanoid.&lt;/strong&gt; Earlier ping-pong robots only worked in special environments; a new humanoid can play virtually anywhere, handling the fast, tiny ball with just its onboard cameras.&lt;/p&gt;
+&lt;p id="december-2026-issue"&gt;&lt;strong&gt;December 2026 issue.&lt;/strong&gt; The magazine issue covers the real problem with AI superintelligence, an inventor who saw the magic in engineering, and a veteran tech journalist's retirement.&lt;/p&gt;
+&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/chinese-memory-industry"&gt;China’s Memory-Chip Makers Will Take on the World in 2027&lt;/a&gt; &amp;mdash; Challenging SK Hynix, Samsung and Micron&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"&gt;Companies Race to Make Their Cochlear Implants Invisible&lt;/a&gt; &amp;mdash; Three fully implantable systems for 24/7 hearing&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/formal-verification-code"&gt;The Solution to AI Slop Code May Be Formal Verification&lt;/a&gt; &amp;mdash; Vericoding replaces vibe coding&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"&gt;Smart Wildfire Sensors Sniff Out Blazes as They’re Just Starting&lt;/a&gt; &amp;mdash; XPrize finalist pairs sensors with drones&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/backside-power-delivery-2678700890"&gt;The Backside of Future Chips Will Do More Than Deliver Power&lt;/a&gt; &amp;mdash; Flipping the wafer to double area&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/ping-pong-humanoid-robot"&gt;Ping-Pong Robot Is a Breakthrough for Humanoids&lt;/a&gt; &amp;mdash; Plays anywhere with onboard cameras&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/magazine/2026/december/"&gt;Read the December 2026 issue of IEEE Spectrum&lt;/a&gt; &amp;mdash; AI superintelligence, an inventor, a retirement&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org/"&gt;IEEE Spectrum&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-ieee-spectrum-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Adafruit — New nEw NEWS: Gift Certificates Galore 🎁💸</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-adafruit-dec-22"/>
@@ -63,39 +88,5 @@
 &lt;li&gt;&lt;a href="https://spectrum.ieee.org/moth-antenna-detector-drone"&gt;This Drone Uses Moth Antennae to Follow Scents&lt;/a&gt; &amp;mdash; Resolved via search&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org/"&gt;IEEE Spectrum Tech Alert&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-ieee-spectrum-tech-alert-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review The Spark — 🪨 We need to talk about dysprosium</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-16.html#issue-mit-technology-review-the-spark-dec-16"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-16.html#issue-mit-technology-review-the-spark-dec-16</id>
-<published>2026-12-16T12:00:09Z</published>
-<updated>2026-12-16T12:00:09Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p id="dysprosium-at-the-g20"&gt;&lt;strong&gt;Dysprosium at the G20:&lt;/strong&gt; Leaders at this week's G20 summit discussed Ukraine and governing AI — and dysprosium. Lanthanide/rare-earth metals are critical ingredients in essentially anything with a chip or a motor, from computers and cars to wind turbines, and China has built a dominant processing and refining industry, slowed rare-earth exports, with new restrictions set for January.&lt;/p&gt;
-&lt;p id="china-s-refining-dominance-weaponized"&gt;&lt;strong&gt;China's refining dominance, weaponized:&lt;/strong&gt; An IEA analysis found China leads refining for 19 of 20 strategic minerals, about 70% of the total market, higher for rare earths and magnets; a Brookings report traces Beijing leveraging that dominance, including export controls after early-2025 U.S. tariffs and the unofficial 2010 rare-earth shutdown to Japan. Current restrictions require export licenses that companies say can be tough to secure and arrive at the last minute, and access depends on a country's political relationship with China.&lt;/p&gt;
-&lt;p id="dysprosium-specifically"&gt;&lt;strong&gt;Dysprosium specifically:&lt;/strong&gt; Added to neodymium magnets for high-temperature performance — crucial for wind turbines and EV motors — and used in capacitors for advanced AI chips, dysprosium is 98% refined in China as of 2025. China has shipped no dysprosium oxide to the U.S. since January 2025 and halted shipments to Japan this year, reportedly over Taiwan, while South Korea still receives it.&lt;/p&gt;
-&lt;p id="alternatives-won-t-arrive-in-time"&gt;&lt;strong&gt;Alternatives won't arrive in time:&lt;/strong&gt; Recycled rare earths can fill only a small gap — collecting used devices is difficult, expensive and hard to profit from — and rare-earth-free magnets are still scaling and may not suit the most demanding applications. Alternatives won't make a big difference in the current power struggle, with major implications for the energy transition and the AI boom.&lt;/p&gt;
-&lt;p id="keeping-up-with-climate"&gt;&lt;strong&gt;Keeping up with climate:&lt;/strong&gt; New York thermal networks to cut building fossil-fuel use were derailed by cost; a record-hot November forced a new map color after first exceeding 2 °C above preindustrial; Wired calculates the energy to launch data centers into space; plug-in solar is set to surge in 2027 after 10 states eased utility-permission rules; Cadillac's Optiq EV impressed on a test drive; AP photos capture a brutal extreme-weather year; and next-generation geothermal is emerging in rural Utah.&lt;/p&gt;
-&lt;p id="just-for-fun-the-bucket"&gt;&lt;strong&gt;Just for fun — the bucket:&lt;/strong&gt; The internet lost its mind over the MultiPail, a 'new-generation five-gallon bucket' with a pour spout and built-in dust pan, which Casey Crownhart reads as a symptom of collective technological malaise.&lt;/p&gt;
-&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://mailchi.mp/technologyreview/climate-spark-6420834"&gt;We need to talk about dysprosium (The Spark, Dec. 16)&lt;/a&gt; — Direct issue page; main essay&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality"&gt;With new export controls on critical minerals, supply concentration risks become reality (IEA)&lt;/a&gt; — Cited analysis; mc_cid/mc_eid stripped&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.brookings.edu/articles/chinas-growing-retaliatory-toolkit/"&gt;China's growing retaliatory toolkit (Brookings)&lt;/a&gt; — Cited report&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.reuters.com/business/autos-transportation/china-export-controls-push-european-firms-move-supply-chains-2025-12-01/"&gt;China export controls push European firms to move supply chains (Reuters)&lt;/a&gt; — Licenses tough to secure&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"&gt;China-U.S. rare earths (New York Times, Dec. 13)&lt;/a&gt; — Dysprosium access by country&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2025/10/06/1124287/2025-climate-tech-companies-to-watch-cyclic-materials-rare-earth-recycling/"&gt;Cyclic Materials rare-earth recycling — 2025 Climate Tech Companies to Watch&lt;/a&gt; — Related reading&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2024/08/21/1096469/neodymium-rare-earth-materials-supply-chain/"&gt;Neodymium: a window into our mineral future (2024 feature)&lt;/a&gt; — Related reading&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2024/01/31/1087413/magnets-climate-action/"&gt;Rare-earth-free magnets / Niron Magnetics iron-based alternatives&lt;/a&gt; — Related reading&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://insideclimatenews.org/news/14122026/new-york-thermal-energy-roadblocks/"&gt;New York thermal energy roadblocks (Inside Climate News)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grist.org/science/november-heat-record-map-ugly-red/"&gt;November heat record map's new color (Grist)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wired.com/story/elon-musk-space-data-center-energy-math/"&gt;Space data-center energy math (Wired)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-15/home-solar-boom-expected-with-new-plug-in-laws-in-these-us-states"&gt;Home solar boom expected with new plug-in laws (Bloomberg)&lt;/a&gt; — Access token and tracking stripped&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/"&gt;Balcony/plug-in solar safety (MIT Technology Review)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://heatmap.news/electric-vehicles/cadillac-optiq"&gt;Cadillac Optiq EV test drive (Heatmap)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://apnews.com/article/climate-photography-wildfires-extreme-weather-deforestation-oceans-e8b3b7c7afddb855c5a1a981ccb8f201"&gt;2026 climate photography: wildfires, extreme weather, deforestation, oceans (AP)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah"&gt;Hotbed of U.S. geothermal energy in Utah (Canary Media)&lt;/a&gt; — Keeping up with climate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/"&gt;MultiPail creator has big plans for his viral bucket (Wired)&lt;/a&gt; — Just for fun&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review The Spark&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-16.html#full-mit-technology-review-the-spark-dec-16"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
