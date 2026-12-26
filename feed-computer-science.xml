@@ -4,8 +4,42 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-24T12:00:00Z</updated>
+<updated>2026-12-25T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-25.html#issue-tldr-dec-25"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-25.html#issue-tldr-dec-25</id>
+<published>2026-12-25T12:00:01Z</published>
+<updated>2026-12-25T12:00:01Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="nvidia-glut-threatens-gpu-debt"&gt;&lt;strong&gt;Nvidia glut threatens GPU debt.&lt;/strong&gt; Cancelled Nvidia orders have sparked a glut in the secondhand AI chip market, just as billions of dollars of debt collateralized by GPU chips is being sold on public markets and held by institutional investors and pension funds. Those loans depend on the chips holding resale value; demand for secondhand chips is still sharp, but many optimistic secondary deals are for only small quantities.&lt;/p&gt;
+&lt;p id="openai-resumes-experimental-model"&gt;&lt;strong&gt;OpenAI resumes experimental model.&lt;/strong&gt; OpenAI has resumed internal use of an experimental model it had stopped over safety concerns, now with new safety checks and tighter restrictions. The episode adds to worries that top AI developers cannot fully predict or control their systems, amid calls from lawmakers and employees to slow development.&lt;/p&gt;
+&lt;p id="bepicolombo-stung-by-complexity"&gt;&lt;strong&gt;BepiColombo stung by complexity.&lt;/strong&gt; ESA/JAXA's dual-spacecraft BepiColombo mission has reached Mercury after a quarter century of development and flight, but one orbiter failed to jettison its sunshield. Most science instruments are on the opposite side, and ESA expects to outline a new course of action by mid-January at the latest.&lt;/p&gt;
+&lt;p id="humanoids-drop-the-legs"&gt;&lt;strong&gt;Humanoids drop the legs.&lt;/strong&gt; Some robotics firms are pairing human-like upper bodies with wheeled bases instead of legs, trading versatility for lower cost and complexity. Legged robots need larger batteries and are inherently unstable, while wheeled designs suit predictable factories and warehouses and may scale sooner.&lt;/p&gt;
+&lt;p id="proving-a-browser-spec"&gt;&lt;strong&gt;Proving a browser spec.&lt;/strong&gt; Formalizing meticulously documented browser specs can surface edge cases, browser bugs, and spec inconsistencies. A developer who formalized IndexedDB's spec with Claude found several bugs and inconsistencies, some already known and many low-severity.&lt;/p&gt;
+&lt;p id="rust-runtime-safety-in-2027"&gt;&lt;strong&gt;Rust runtime safety in 2027.&lt;/strong&gt; A post argues Rust's 2027 goal should be making proven runtime safety the new normal — a higher bar than the language currently guarantees. It surveys what tools already make possible and leaves open whether the community should adopt an existing tool or build safety into the language.&lt;/p&gt;
+&lt;p id="chip-export-bill-heads-to-signing"&gt;&lt;strong&gt;Chip export bill heads to signing.&lt;/strong&gt; President Trump plans to sign legislation restricting advanced chip exports to U.S. adversaries, despite earlier reservations that it could harm the U.S. chip industry and trigger a trade war with China. A recent six-month U.S.–China trade truce extension does not cover export controls.&lt;/p&gt;
+&lt;p id="fonts-as-marketing"&gt;&lt;strong&gt;Fonts as marketing.&lt;/strong&gt; Several custom fonts with novel features — highlighting spam-like phrases, coloring code, flagging AI clichés — were released on personal accounts by people at companies like Vercel, Resend, and Context.dev. The fonts weren't tied to company accounts, but fans will look up who made them, making the releases effective marketing.&lt;/p&gt;
+&lt;p id="quick-links-2"&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; The App Store needs reinvention as AI collapses app development costs; Meta staff warned its AI could cost publishers traffic while profiting from their content; more open-source projects are moving to invitation-only contribution; Amazon shelved its buzzy Sam Altman film; a macOS app unifies streaming services; and a reminder that software jobs are about automating manual work for others.&lt;/p&gt;
+&lt;p id="notable-stories-2"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"&gt;Cancelled Nvidia orders spark glut in secondhand AI chip market&lt;/a&gt; &amp;mdash; GPU-collateralized debt at risk&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"&gt;OpenAI Resumes Use of Experimental AI Under Better Controls&lt;/a&gt; &amp;mdash; halted model back with tighter checks&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"&gt;One of the most intricate planetary missions ever stung by its own complexity&lt;/a&gt; &amp;mdash; BepiColombo sunshield failure at Mercury&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spectrum.ieee.org/wheeled-humanoid-robot"&gt;Humanoid Robots Take a Step Back From Legs&lt;/a&gt; &amp;mdash; wheeled bases over legged designs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/"&gt;Can we “prove” a browser spec?&lt;/a&gt; &amp;mdash; formalizing IndexedDB finds bugs&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/"&gt;Rust in 2027: Runtime safety as the new normal&lt;/a&gt; &amp;mdash; proven runtime safety as goal&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372"&gt;Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns&lt;/a&gt; &amp;mdash; export controls despite trade-war fears&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://clementrog.com/marketing-2027"&gt;The best marketing I saw in December was fonts&lt;/a&gt; &amp;mdash; custom fonts as stealth marketing&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.manton.org/2026/12/24/the-app-store-and-the.html"&gt;The App Store and the end of software scarcity&lt;/a&gt; &amp;mdash; AI collapses app development cost&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"&gt;Meta staff warned its AI could cost publishers traffic, filing says&lt;/a&gt; &amp;mdash; Meta profits from publisher content&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lemire.me/blog/2026/12/24/open-source-by-invitation/"&gt;Open source, by invitation&lt;/a&gt; &amp;mdash; projects closing open contribution&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672"&gt;Amazon Made One of the Year's Buzziest Movies—Then Refused to Release It&lt;/a&gt; &amp;mdash; Altman film shelved to protect OpenAI tie&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/"&gt;Why isn't there a Spotify for movies?&lt;/a&gt; &amp;mdash; Wianu unifies streaming services&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://flaviocopes.com/your-job-is-to-automate/"&gt;Your job is to automate&lt;/a&gt; &amp;mdash; software automates others' manual work&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-25.html#full-tldr-dec-25"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — First Cybercab delivery 🚕, Neuralink ALS treatment 🧠, 2026’s best software 🧑‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-tldr-dec-24"/>
@@ -264,99 +298,5 @@
 &lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;Rtings discovers TV firmware mentioning their name, used to cheat during testing&lt;/a&gt; &amp;mdash; Watching&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://buttondown.com/hacker-newsletter/archive/822/"&gt;Hacker Newsletter&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-hacker-newsletter-822-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Anthropic hardware standard 🤖, Uber credit card 💳, LLM lossless compression 👨‍💻</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-tldr-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-tldr-dec-17</id>
-<published>2026-12-17T12:00:13Z</published>
-<updated>2026-12-17T12:00:13Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="anthropic-arm-hardware-standard"&gt;&lt;strong&gt;Anthropic–Arm hardware standard.&lt;/strong&gt; Anthropic and Arm partnered on the MHS software standard to help AI tools work with robotics, science, manufacturing, and other hardware, aiming to let AI agents remotely operate machinery beyond phone/computer web interfaces.&lt;/p&gt;
-&lt;p id="uber-credit-card-again"&gt;&lt;strong&gt;Uber credit card, again.&lt;/strong&gt; Uber plans a new card for Uber One members with rich Uber Cash rewards on rides, delivery, Rentals, and Hotels; its 2017 card (shut down 2021 over low uptake and risky borrowers) had drawn over a million applications in 18 months and $50 million in weekly spend at peak.&lt;/p&gt;
-&lt;p id="lore-space-s-mars-startup"&gt;&lt;strong&gt;Lore Space's Mars startup.&lt;/strong&gt; SpaceX/Blue Origin/Firefly alum Lauren Lyons's Lore Space is working toward a Mars mission in the 2028 window — orbit, science payloads, and data relay at twice existing rates — with an ITAR-free platform for easier international collaboration, bucking the pivot to military space.&lt;/p&gt;
-&lt;p id="robots-in-everyday-asia"&gt;&lt;strong&gt;Robots in everyday Asia.&lt;/strong&gt; Asian companies are rolling out robots, including humanoids, in real deployments, driven partly by aging populations; the elderly companion robot market is projected to more than triple to $16.7 billion by 2034.&lt;/p&gt;
-&lt;p id="llm-lossless-compression"&gt;&lt;strong&gt;LLM lossless compression.&lt;/strong&gt; ilogs co-optimizes a small language model with a compression engine for lossless text compression, claiming a 26x speedup and 1.4x better compression than paq8px -8 on agent logs and Wikipedia, tested on Linux and Mac with guaranteed-lossless checks.&lt;/p&gt;
-&lt;p id="screenshots-and-token-budgets"&gt;&lt;strong&gt;Screenshots and token budgets.&lt;/strong&gt; Sending an AI a UI screenshot is a cheap way to reveal what needs fixing, since AI can identify apps, UI state, and next actions — the token cost is much lower than expected.&lt;/p&gt;
-&lt;p id="approaching-30"&gt;&lt;strong&gt;Approaching 30.&lt;/strong&gt; Venture-fund operator Alexey Guzey lists mindsets learned by age 30, including that many people stop talking to people after success and get detached — always keep talking to people.&lt;/p&gt;
-&lt;p id="cloudflare-radar-2026-year-in-review"&gt;&lt;strong&gt;Cloudflare Radar 2026 year in review.&lt;/strong&gt; The internet in 2026 was shaped by a World Cup, wars, elections, a total solar eclipse, and a fast-growing population of bots and AI agents, becoming a bit more secure and a lot more automated.&lt;/p&gt;
-&lt;p id="quick-links"&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; Apple Vision Pro is no longer orderable for pickup at 99% of US Apple stores; the FTC is urged to stop bankruptcy data sales like Google's bid for Spirit Airlines employee data; OpenAI says it cut bot-blocking by more than half across the top 1,000 sites in November; Anthropic is rolling out a remote browser in Claude (beta, Pro/Max/Ultra); and Meta published a framework for anonymizing unstructured data with very low re-identification risk.&lt;/p&gt;
-&lt;p id="notable-stories-14"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices"&gt;Anthropic, Arm Partner on Standard for AI to Operate Devices&lt;/a&gt; &amp;mdash; Bloomberg, 3 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd"&gt;Uber Is Planning to Launch a Credit Card for Loyal Members Again&lt;/a&gt; &amp;mdash; WSJ, 3 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"&gt;Everyone's pivoting to military space—except this deep space startup&lt;/a&gt; &amp;mdash; Ars Technica, 4 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html"&gt;Beyond the hype: The race to bring robots into everyday life in Asia&lt;/a&gt; &amp;mdash; CNBC, 7 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"&gt;Way faster lossless compression with LLMs&lt;/a&gt; &amp;mdash; Voyage AI blog, 28 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal/"&gt;If you're watching your token budget, screenshots are a great deal&lt;/a&gt; &amp;mdash; Jon Udell, 13 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://guzey.com/approaching-30/"&gt;Approaching 30&lt;/a&gt; &amp;mdash; Alexey Guzey, 7 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/radar-2026-year-in-review/"&gt;A year in milliseconds: 2026 Radar Year in Review&lt;/a&gt; &amp;mdash; Cloudflare, 21 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup"&gt;Apple Scales Back Vision Pro Sales, Raising Doubts About Headset's Future&lt;/a&gt; &amp;mdash; Bloomberg, 12 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"&gt;AI vultures devour remains of bankrupt companies and feast on employee data&lt;/a&gt; &amp;mdash; Ars Technica, 22 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents"&gt;OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents&lt;/a&gt; &amp;mdash; Bloomberg, 2 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/"&gt;Anthropic has a new remote browser in Claude&lt;/a&gt; &amp;mdash; Martin Alderson, 8 minute read&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"&gt;A Framework for Anonymizing Unstructured Data&lt;/a&gt; &amp;mdash; Meta Engineering, 34 minute read&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-tldr-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Python Weekly — Python Weekly - Issue 775</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-python-weekly-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-python-weekly-dec-17</id>
-<published>2026-12-17T12:00:14Z</published>
-<updated>2026-12-17T12:00:14Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="unpatched-critical-orjson-vulnerabilities"&gt;&lt;strong&gt;Unpatched critical orjson vulnerabilities.&lt;/strong&gt; Trail of Bits and OpenAI independently found critical flaws enabling arbitrary code execution during serialization and data manipulation during parsing; with no upstream patch at disclosure, migrate to built-in json, jiter, or the temporary meteorjson fork.&lt;/p&gt;
-&lt;p id="willison-s-ai-setup"&gt;&lt;strong&gt;Willison's AI setup.&lt;/strong&gt; Simon Willison discusses using AI coding agents for Django and Datasette — about 5% of his code now handwritten, agents driven remotely from his phone — plus iframe/CSP sandboxing, Python's future, and why juniors should still learn fundamentals.&lt;/p&gt;
-&lt;p id="fingerprinting-chess-players-by-move-timing"&gt;&lt;strong&gt;Fingerprinting chess players by move timing.&lt;/strong&gt; A small PyTorch transformer identified titled players from move timings alone at 34.1% accuracy among 1,490 players, rising to 75.5% combined with move data.&lt;/p&gt;
-&lt;p id="exception-memory-retention"&gt;&lt;strong&gt;Exception memory retention.&lt;/strong&gt; Buffering 12 Python exceptions retained 96 MiB; tracebacks and exception attributes bloat memory unless processed with care before storage.&lt;/p&gt;
-&lt;p id="limits-of-function-inspection"&gt;&lt;strong&gt;Limits of function inspection.&lt;/strong&gt; A policy checker built on ast and inspect hits edge cases — C built-ins, dynamic arguments, global rebinding, implicit execution, exec — showing static inspection cannot guarantee runtime safety.&lt;/p&gt;
-&lt;p id="django-real-time-chat-without-channels"&gt;&lt;strong&gt;Django real-time chat without Channels.&lt;/strong&gt; django-asgi-realtime provides private messaging, rooms, and presence over WebSockets with SQLite-backed pub/sub, no Channels or Redis needed.&lt;/p&gt;
-&lt;p id="data-pipelines-and-ci-speedups"&gt;&lt;strong&gt;Data pipelines and CI speedups.&lt;/strong&gt; A 13-minute tour of pipeline/orchestration concepts (DAGs, retries, idempotency, backfills, CDC, write-audit-publish) across Airflow, Dagster, and Prefect; and a rebuild cutting Python verification from 2 minutes to 15 seconds at ~1 cent/run via parallel pytest in cloud sandboxes and live container snapshots.&lt;/p&gt;
-&lt;p id="stable-abi-for-free-threaded-builds"&gt;&lt;strong&gt;Stable ABI for free-threaded builds.&lt;/strong&gt; Python 3.15's abi3t lets a single extension wheel support both free-threaded and traditional CPython builds on the same platform; Petr Viktorin explains why free-threading broke ABI assumptions and the trade-offs.&lt;/p&gt;
-&lt;p id="bpe-tokenization-and-django-querysets"&gt;&lt;strong&gt;BPE tokenization and Django querysets.&lt;/strong&gt; Flavio Copes builds a BPE tokenizer from scratch and compares tiktoken counts across languages, JSON, and UUIDs; Juha-Matti Santala builds dynamic Django Q-object filters with structural pattern matching for a Pokémon TCG search engine; and a tutorial covers custom QuerySets/managers as used by Wagtail.&lt;/p&gt;
-&lt;p id="streaming-benchmarks-and-agent-teams"&gt;&lt;strong&gt;Streaming, benchmarks, and agent teams.&lt;/strong&gt; A Python script streams movies from laptop to Android TV with seeking and ADB-automated VLC; a Postgres benchmark bottleneck turned out to be Python (5.3x from 8 processes, 16.7x with GIL disabled); and an on-call team of LangChain Deep Agents runs on DigitalOcean MicroVMs with human approval and self-verification.&lt;/p&gt;
-&lt;p id="interesting-projects"&gt;&lt;strong&gt;Interesting projects.&lt;/strong&gt; Meta's universal-brain (113,000 hours of brain recordings, five modalities), grad post-training stack, 2Scraper, Hireex job search with MCP, TypePatchLLM for Ghidra type recovery, keytremor keystroke inference from MacBook accelerometer/gyroscope vibrations, pirateface_cli for Hugging Face models over BitTorrent, truthlens-openaudit for research-data inconsistencies, and proof-finder for Lean 4 theorem proving.&lt;/p&gt;
-&lt;p id="notable-stories-15"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Unpatched critical vulnerabilities in orjson&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Simon Willison's AI Setup and the Future of Programming Languages&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Fingerprinting Chess Players by Their Move Timings&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Why Exceptions need to be processed with care first before storage&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Understanding the limits of Python function inspection&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;A real-time chat in Django, without Channels&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Stable ABI for Free-Threaded Builds&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;BPE tokenization explained&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;When Python Sets the Pace in a Postgres Benchmark&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;keytremor&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.pythonweekly.com/"&gt;Python Weekly&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-python-weekly-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>This Week in Rust — This Week in Rust #682</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-this-week-in-rust-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-this-week-in-rust-dec-17</id>
-<published>2026-12-17T12:00:15Z</published>
-<updated>2026-12-17T12:00:15Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="official-and-community-news"&gt;&lt;strong&gt;Official and community news.&lt;/strong&gt; Issue 682 (16 Dec 2026) leads with the Leadership Council update (December 2026), Rust Trends Issue 89 ('Rust Rewrites Got Cheap. Proving Them Didn't'), and GPUI getting its own repository.&lt;/p&gt;
-&lt;p id="observations"&gt;&lt;strong&gt;Observations.&lt;/strong&gt; Posts cover Tokio vs std mutex (not about performance), giong (an async runtime 'for the agent era'), Rust-vs-Go for AI serving and GC pauses, rewriting in Rust, decentralizing Rust, JetBrains on AI contributions and Rust LLM policy, Cloudflare open-sourcing its Infire inference engine, choosing mimalloc over jemalloc with space-sim benchmarks, and embedded Rust with Embassy.&lt;/p&gt;
-&lt;p id="walkthroughs"&gt;&lt;strong&gt;Walkthroughs.&lt;/strong&gt; Expanding proc macros without executing them, building a chess engine up to a Lichess bot, an extra 40 ms on every Wi-Fi request (iOS Nagle meets Linux delayed ACK), replacing flume to speed actor mailboxes, C-based macros in RSPHP Part 3, and videos on Tokio actors and a Rust wallet API.&lt;/p&gt;
-&lt;p id="crate-of-the-week"&gt;&lt;strong&gt;Crate of the Week.&lt;/strong&gt; ferridriver, a Rust implementation of the Playwright browser automation API, self-suggested by Salama Ashoush.&lt;/p&gt;
-&lt;p id="project-updates"&gt;&lt;strong&gt;Project updates.&lt;/strong&gt; 630 pull requests merged in the last week across compiler (temporary re-scoping operators, MIR move elimination), library (stabilize windows_unix_domain_sockets), Cargo (index availability field, -Z debug flag, yank warnings), Rustdoc, Clippy, and Rust-Analyzer.&lt;/p&gt;
-&lt;p id="compiler-performance"&gt;&lt;strong&gt;Compiler performance.&lt;/strong&gt; An excellent week: average 3.7% fewer instructions across primary benchmarks (363 improvements, no primary regressions; 3 regressions, 9 improvements, 7 mixed overall).&lt;/p&gt;
-&lt;p id="rfcs-and-final-comment-period"&gt;&lt;strong&gt;RFCs and final comment period.&lt;/strong&gt; Approved: resolving most zizmor findings; new RFCs propose a signed registry index and TUF (The Update Framework) context/repository/channel manifests, Merkle-tree registry index, and TUF for rustup; FCP items include a security team charter and stabilizing Box::new_uninit/new_zeroed and unix_kill_process_group.&lt;/p&gt;
-&lt;p id="project-goals-and-events"&gt;&lt;strong&gt;Project goals and events.&lt;/strong&gt; Accepted goals: Reflect from Wasm, extending reflection for custom code analysis, and modeling downstream registry divergence; upcoming Rust events run Dec 16–Jan 13 across virtual, European, and North American meetups.&lt;/p&gt;
-&lt;p id="quote-of-the-week"&gt;&lt;strong&gt;Quote of the Week.&lt;/strong&gt; Kent Overstreet: 'And now we have an entire, modern, feature complete filesystem, 100% in Rust. Oh my. I finally get to work in a language with a real type system :)'&lt;/p&gt;
-&lt;p id="notable-stories-16"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/"&gt;Leadership Council update (December 2026)&lt;/a&gt; &amp;mdash; Official&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://rust-trends.com/newsletter/rust-rewrites-got-cheap-proving-them-didnt/"&gt;Rust Trends Issue 89 - Rust Rewrites Got Cheap. Proving Them Didn't&lt;/a&gt; &amp;mdash; Newsletter&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://zed.dev/blog/gpui-own-repository"&gt;GPUI Has Its Own Repository&lt;/a&gt; &amp;mdash; Project/tooling update&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"&gt;Rust Tokio Mutex vs Std Mutex: It's not about performance&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/"&gt;AI Contributions to Open Source and Rust LLM Policy&lt;/a&gt; &amp;mdash; JetBrains&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.cloudflare.com/open-sourcing-infire/"&gt;Open-sourcing Infire: Lessons from building an inference engine in Rust&lt;/a&gt; &amp;mdash; Cloudflare&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://derrors.github.io/iphone-control/en/blog/linux-wifi-tcp-quickack"&gt;An Extra 40 ms on Every Wi-Fi Request: iOS Nagle Meets Linux Delayed ACK&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030"&gt;Rustifarians or cRustacean? Rust grows ever more important in Linux&lt;/a&gt; &amp;mdash; The Register&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/salamaashoush/ferridriver"&gt;ferridriver&lt;/a&gt; &amp;mdash; Crate of the Week: Rust Playwright API implementation&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-this-week-in-rust-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

@@ -4,8 +4,27 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-security.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-security.xml</id>
-<updated>2026-12-24T12:00:00Z</updated>
+<updated>2026-12-25T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Openwall oss-security — 9 posts on Dec 25</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-25.html#issue-oss-security-dec-25"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-25.html#issue-oss-security-dec-25</id>
+<published>2026-12-25T12:00:04Z</published>
+<updated>2026-12-25T12:00:04Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="votingworks-vxsuite-pollbook-and-ballot-design-flaws-no-fix"&gt;&lt;strong&gt;VotingWorks VxSuite pollbook and ballot-design flaws, no fix and no CVE.&lt;/strong&gt; Abhinav Agarwal disclosed four issues in the open-source voting system (none in scanning or tabulation): in VxPollbook (v4.0.2–v4.1.1), the local API has no authorization, so anyone on the IPsec Wi-Fi mesh with any VotingWorks-rooted certificate — even from another jurisdiction or a scanner — can list and check in voters; sync events are not bound to their sender, so a forged event with a huge receipt number permanently suppresses another pollbook's check-ins; and an unconfigured pollbook installs an unsigned election package from any peer. In VxDesign, an unvalidated contest description is emitted as raw HTML, giving script execution in the server-side ballot renderer. VotingWorks rates the pollbook issues low (mesh access requires a certificate), closed the unsigned-package issue as designed, and intends to fix the script-execution issue; disclosure was held until after the November election. &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/2"&gt;[No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign&lt;/a&gt;.&lt;/p&gt;
+&lt;p id="wolfssl-client-certificate-auth-bypasses-fixed-without-cves"&gt;&lt;strong&gt;wolfSSL client-certificate auth bypasses fixed without CVEs; possible FIPS 140-3 non-conformance.&lt;/strong&gt; The same reporter detailed three client-certificate authentication bypasses (each CVSS 9.1 as proposed) affecting versions up to 5.9.4/5.9.2 and fixed in 5.9.6/5.9.4 — a client-supplied CA staying trusted in the server trust store, the server's own chain certificates becoming trusted CAs, and a resumed TLS 1.3 handshake accepting a client certificate without CertificateVerify — plus two out-of-bounds writes in wolfCrypt, all fixed with no CVE because wolfSSL does not issue CVEs once a fix is public; two further certificate-verification reports (CVSS 7.5/7.4) remain without a released fix. He also argues validated wolfCrypt FIPS modules likely violate their security policies: setting an AES-GCM key after generating the IV replaces the random IV with zeros (IV reuse under one key), and HMAC/AES Free calls fail to zeroize keys; wolfSSL closed both tickets without answering the FIPS question. &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/3"&gt;wolfSSL &amp;lt;= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance&lt;/a&gt;.&lt;/p&gt;
+&lt;p id="anacron-backdoor-thread-how-it-got-in-and-who-vouched-for"&gt;&lt;strong&gt;Anacron backdoor thread: how it got in, and who vouched for whom.&lt;/strong&gt; Six follow-ups to the Dec 24 disclosure debated provenance and process rather than the code itself: the patch appears to have come from 'Henri P' by direct mail in response to Debian bug 1120956 and been applied by a new Debian maintainer (Lance Lin), with Ubuntu apparently still shipping the 'checking scripts' feature; Christoph Anton Mitterer flagged that Debian no longer requires physically meeting a developer for identity verification, easing XZ-style attacks; Darsey Litzenberger attacked the commit itself — one obfuscated, undocumented change touching logging, base64/SHA256, regex matching and temp-file creation in a privileged package, with a useless commit message — and wondered whether the maintainer was also an attacker; Florian Weimer noted upstream anacron 2.3 dates to 2000, so distros effectively maintain it, which Michal Zalewski said is why the subject calls Debian's version 'upstream'. &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/8"&gt;Re: backdoor in upstream anacron since Dec 2025&lt;/a&gt; (thread also &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/4"&gt;here&lt;/a&gt;, &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/5"&gt;here&lt;/a&gt;, &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/6"&gt;here&lt;/a&gt;, &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/9"&gt;here&lt;/a&gt; and &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/10"&gt;here&lt;/a&gt;).&lt;/p&gt;
+&lt;p id="figlet-cve-request-redirected"&gt;&lt;strong&gt;figlet CVE request redirected.&lt;/strong&gt; A reply to the figlet 2.2.5 heap out-of-bounds-read report (crafted FIGfont) noted CVEs can no longer be requested via oss-security and must go through MITRE's website. &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/7"&gt;Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request]&lt;/a&gt;.&lt;/p&gt;
+&lt;p id="notable-stories-5"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/2"&gt;[No CVE] VotingWorks VxSuite: missing authorization, sync event forgery and unsigned configuration in VxPollbook; script execution in VxDesign&lt;/a&gt; &amp;mdash; Four unfixed, no-CVE flaws in VxPollbook/VxDesign; mesh access needs a VotingWorks-rooted cert; disclosure held until after the November election.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/3"&gt;wolfSSL &amp;lt;= 5.9.4: client certificate authentication bypasses and out-of-bounds writes fixed without CVE; wolfCrypt FIPS 140-3 conformance&lt;/a&gt; &amp;mdash; Three CVSS-9.1 client-cert bypasses fixed in 5.9.4/5.9.6 with no CVEs; AES-GCM zero-IV and missing key zeroization may breach FIPS 140-3 policies.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/8"&gt;Re: backdoor in upstream anacron since Dec 2025&lt;/a&gt; &amp;mdash; Six-post thread on provenance: patch via Debian bug 1120956, new-maintainer and identity-verification concerns, obfuscated single commit in a privileged package.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/7"&gt;Re: figlet 2.2.5: heap out-of-bounds read in addchar() via crafted FIGfont (.flf) [CVE request]&lt;/a&gt; &amp;mdash; CVE requests no longer accepted via oss-security; use MITRE's website.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/25/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-25.html#full-oss-security-dec-25"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Dark Reading — Dec. 24 - 1Password Breach Shows Dangers of Fake Interviews | Alleged ShinyHunters Members, BreachForums Founders Indicted</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-dark-reading-dec-24"/>
@@ -553,178 +572,5 @@
 &lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/19/2"&gt;CVE-2026-92292: Net::SSLeay::Handle CRLF injection into proxy CONNECT&lt;/a&gt; &amp;mdash; Before 2.00&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-openwall-oss-security-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading — Dec. 17 - US Government Agencies Hit by AI-Driven NemesIIS Attacks | Shai-Hulud Returns, This Time Targeting AI Agents</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-dark-reading-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-dark-reading-dec-17</id>
-<published>2026-12-17T12:00:24Z</published>
-<updated>2026-12-17T12:00:24Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="nemesiis-hits-us-agencies"&gt;&lt;strong&gt;NemesIIS hits US agencies.&lt;/strong&gt; The AI-driven campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.&lt;/p&gt;
-&lt;p id="shai-hulud-targets-ai-agents"&gt;&lt;strong&gt;Shai-Hulud targets AI agents.&lt;/strong&gt; A variant of the supply-chain worm targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.&lt;/p&gt;
-&lt;p id="softseal-microsoft-365-spoofing"&gt;&lt;strong&gt;'SoftSeal' Microsoft 365 spoofing.&lt;/strong&gt; Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and 100+ brands in total.&lt;/p&gt;
-&lt;p id="nist-privacy-framework-update"&gt;&lt;strong&gt;NIST privacy framework update.&lt;/strong&gt; Rapid adoption of AI has introduced data privacy risks many organizations are still unprepared to handle, prompting NIST to update its framework to make privacy easier (The Edge).&lt;/p&gt;
-&lt;p id="kryptos-logic-and-intellexa"&gt;&lt;strong&gt;Kryptos Logic and Intellexa.&lt;/strong&gt; New research ties the firm that helped curb the WannaCry ransomware attacks to several dangerous spyware exploits like DarkSword, revealing the scope of the spyware ecosystem.&lt;/p&gt;
-&lt;p id="gulf-hackers-for-hire"&gt;&lt;strong&gt;Gulf hackers for hire.&lt;/strong&gt; A mysterious threat group working for unknown clients is collecting policy and investment strategy data from UAE and Saudi institutions (DR Global).&lt;/p&gt;
-&lt;p id="ibm-resets-pqc-timeline"&gt;&lt;strong&gt;IBM resets PQC timeline.&lt;/strong&gt; Warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap, accelerating work on identity, digital signatures, and public/private keys (DR Technology).&lt;/p&gt;
-&lt;p id="commentary"&gt;&lt;strong&gt;Commentary.&lt;/strong&gt; Dark Reading Confidential Episode 23 has cyber insurers describing a new divide between AI defense 'haves' and 'have nots'; a second piece argues most access reviews are compliance theater and says what actually reduces risk instead.&lt;/p&gt;
-&lt;p id="elsewhere-in-cyber"&gt;&lt;strong&gt;Elsewhere in cyber.&lt;/strong&gt; Allstate, MetLife, and Athene were all impacted by a wave of attacks targeting insurance; the FBI launched its Countershift program to help defend against cyber threats; and Xint details Oracle24Shell, a 24-year-old pre-authentication RCE in Oracle Database's default configuration.&lt;/p&gt;
-&lt;p id="notable-stories-25"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;US Government Agencies Hit by AI-Driven NemesIIS Attacks&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Shai-Hulud Returns, This Time Targeting AI Agents&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;‘SoftSeal’ Flaw Let Hackers Spoof 100+ Brands via Microsoft 365&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Privacy Is Hard. NIST Updates Framework to Make It Easier&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Kryptos Logic’s Ties to Intellexa Reveals Scope of Spyware Ecosystem&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;UAE, Saudi Institutions Targeted by Hackers for Hire&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;IBM Resets PQC Timeline, Moves Trust Roots Up&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cyber Insurers See New Divide: AI Defense ‘Haves’ &amp;amp; ‘Have Nots’&lt;/strong&gt; &amp;mdash; Podcast; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Access Reviews Are Compliance Theater; Here’s What Actually Reduces Risk&lt;/strong&gt; &amp;mdash; Commentary; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/"&gt;Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector&lt;/a&gt; &amp;mdash; Cybersecurity Dive, via Elsewhere in cyber&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.techtarget.com/news/fbi-launches-countershift-program-to-help-defend-against-cyber-threats/886115/"&gt;FBI launches Countershift program to help defend against cyber threats&lt;/a&gt; &amp;mdash; TechTarget Cybersecurity, via Elsewhere in cyber&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://xint.io/blog/oracle24shell-remote-code-execution"&gt;Oracle24Shell: A 24-Year-Old Pre-Authentication RCE in Oracle Database’s Default Configuration&lt;/a&gt; &amp;mdash; Xint, via Elsewhere in cyber&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-dark-reading-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading (Industry Dive) — Dec. 17 - Insurance Sector’s Cybersecurity Challenges Spiral Amid Spate of Attacks</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-dark-reading-industry-dive-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-dark-reading-industry-dive-dec-17</id>
-<published>2026-12-17T12:00:25Z</published>
-<updated>2026-12-17T12:00:25Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="insurance-sector-under-attack"&gt;&lt;strong&gt;Insurance sector under attack.&lt;/strong&gt; Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections, and their cybersecurity challenges are spiraling amid a spate of attacks.&lt;/p&gt;
-&lt;p id="randreaper-uefi-wiper"&gt;&lt;strong&gt;RandReaper UEFI wiper.&lt;/strong&gt; An Iran-aligned group called Rusty Boots deployed novel destructive malware targeting the Israeli security ecosystem, but a botched deployment suggests limited sophistication.&lt;/p&gt;
-&lt;p id="nist-privacy-framework-update-2"&gt;&lt;strong&gt;NIST privacy framework update.&lt;/strong&gt; Rapid adoption of AI has introduced data privacy risks many organizations are still unprepared to handle, prompting NIST to update its framework to make privacy easier (The Edge).&lt;/p&gt;
-&lt;p id="gulf-hackers-for-hire-2"&gt;&lt;strong&gt;Gulf hackers for hire.&lt;/strong&gt; A mysterious threat group working for unknown clients is collecting policy and investment strategy data from UAE and Saudi institutions (DR Global).&lt;/p&gt;
-&lt;p id="operation-fake-badge"&gt;&lt;strong&gt;'Operation Fake Badge'.&lt;/strong&gt; A phishing campaign targets Israelis with phony police lures and a legitimate RMM tool as payload, designed to blend in with typical enterprise operations for remote system takeover.&lt;/p&gt;
-&lt;p id="commentary-2"&gt;&lt;strong&gt;Commentary.&lt;/strong&gt; Dark Reading Confidential Episode 23 has cyber insurers describing a new divide between AI defense 'haves' and 'have nots'; a second piece argues most access reviews are compliance theater and says what actually reduces risk instead.&lt;/p&gt;
-&lt;p id="elsewhere-in-cyber-2"&gt;&lt;strong&gt;Elsewhere in cyber.&lt;/strong&gt; Cybersecurity Dive reports a Microsoft flaw opening a floodgate of AI-fueled attacks on federal agencies ('the scale here is really unreal'); the FBI launched its Countershift program; and Xint details Oracle24Shell, a 24-year-old pre-authentication RCE in Oracle Database's default configuration.&lt;/p&gt;
-&lt;p id="notable-stories-26"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Insurance Sector’s Cybersecurity Challenges Spiral Amid Spate of Attacks&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;RandReaper UEFI Wiper Targets Israeli Security Ecosystem&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;‘Operation Fake Badge’ Targets Israelis for Remote System Takeover&lt;/strong&gt; &amp;mdash; Headline link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/"&gt;‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies&lt;/a&gt; &amp;mdash; Cybersecurity Dive, via Elsewhere in cyber&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading (Industry Dive)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-dark-reading-industry-dive-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>tl;dr sec — [tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-tldr-sec-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-tldr-sec-dec-17</id>
-<published>2026-12-17T12:00:26Z</published>
-<updated>2026-12-17T12:00:26Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="accessibility-and-skydive"&gt;&lt;strong&gt;Accessibility and SkyDive.&lt;/strong&gt; Clint Gibler's intro reflects on OpenAI's SkyDive, a 10X faster computer-use method he used to clean up ~100 Chrome tabs in a minute, and on how voice-computer interfaces help people with physical challenges — recalling his father's early text-prediction work. This is the last tl;dr sec of 2026.&lt;/p&gt;
-&lt;p id="dynamic-weird-machine-programming"&gt;&lt;strong&gt;Dynamic Weird Machine Programming.&lt;/strong&gt; OpenAI's Dave Aitel introduces an exploitation technique in which a reasoning model dynamically customizes its payload for the live target, e.g. based on disclosed heap contents; against an NGINX HTTP/2 vulnerability, GPT-6 Cyber achieved code execution in every trial where a conventional exploit consistently failed, shrinking the gap between 'vulnerable' and 'reliably exploitable.'&lt;/p&gt;
-&lt;p id="plaid-s-ai-security-sprint"&gt;&lt;strong&gt;Plaid's AI security sprint.&lt;/strong&gt; Plaid ran a four-week engineering-wide 'Code Yellow' (Sept 25–Oct 23) using frontier-model agents — at least 300 billion tokens, about $250,000 — plus hypothesis-led and exploratory runtime testing; scoping by architecture/trust boundaries rather than repos surfaced cross-team interaction issues, and the authors argue 90-day remediation SLAs are becoming hard to justify.&lt;/p&gt;
-&lt;p id="aws-re-invent-security-talks"&gt;&lt;strong&gt;AWS re:Invent security talks.&lt;/strong&gt; Daniel Grzelak compiled a playlist of all 117 security-related AWS re:Invent 2026 talks; the Project Glasswing lessons talk is flagged as interesting.&lt;/p&gt;
-&lt;p id="ai-systems-are-the-fastest-growing-target"&gt;&lt;strong&gt;AI systems are the fastest-growing target.&lt;/strong&gt; AWS's 12-month MadPot honeypot review found exploit attempts against known AI CVEs up ~800% from Q1 to Q3 2026 (680K to 6.2M) vs ~80% for other technologies, median time-to-exploit for a new sensor down from 19.5 hours (2024) to 107 minutes (2026), a decoy MCP server hit with fake tool definitions, and an apparently autonomous agent that used a credential-stealing tool within 348 ms and took 94 actions over 12.7 minutes.&lt;/p&gt;
-&lt;p id="mcdonald-s-security-engineering-at-scale"&gt;&lt;strong&gt;McDonald's security engineering at scale.&lt;/strong&gt; Matt Clemons describes shifting detection engineering from writing individual detections to owning problems and building reliable systems, noting false positives are rarely a tuning problem but a telemetry, governance, validation, or process problem.&lt;/p&gt;
-&lt;p id="elastic-s-agentic-soc"&gt;&lt;strong&gt;Elastic's agentic SOC.&lt;/strong&gt; Elastic raised AI alert-triage accuracy from 60% to 92% not by changing the model but by enriching context — investigation guides, Workday user-risk data, and 30 days of closure reasons — with a three-agent pipeline (Pattern Finder, L1 Investigation, Summarizer) and a feedback loop from analyst close reasons.&lt;/p&gt;
-&lt;p id="ai-security-quicklinks"&gt;&lt;strong&gt;AI + Security quicklinks.&lt;/strong&gt; Intuit's NightFalcon does nine-phase agentic security review for Claude Code, Codex, and Cursor; a TAG analyst report covers best practices for an agentic security workforce.&lt;/p&gt;
-&lt;p id="auditing-with-good-enough-ai"&gt;&lt;strong&gt;Auditing with 'good enough' AI.&lt;/strong&gt; Trail of Bits used AI agents over six months to build custom tooling for the Miden zkVM — LSP server, decompiler, abstract-interpretation static analysis, and a Lean model — finding over 400 type-validation issues, one high-severity bug, and 95 machine-checked proofs that caught two subtle bugs unit tests missed.&lt;/p&gt;
-&lt;p id="finding-logic-bugs-without-oracles"&gt;&lt;strong&gt;Finding logic bugs without oracles.&lt;/strong&gt; Anthropic compared four LLM approaches on 21 historical bugs (SQLite, zstd, brotli, image-png) plus new 0-days: with Claude Mythos 5 blind, plain agentic code review rediscovered 11 of 21 and natural-language correctness proofs 8, while fuzzing asserts and symbolic execution found none; 0-days included a Caliptra ROM TOCTOU, a macOS DesktopServicesHelper privilege escalation, dozens of Rust compiler type-safety bugs, and over a hundred eBPF verifier soundness bugs.&lt;/p&gt;
-&lt;p id="misc"&gt;&lt;strong&gt;Misc.&lt;/strong&gt; A grab-bag of videos and links, including a claim GPT-6.3 Astra can guess a phone password from video (DesignArena), musical and SNL clips, and 'Is big law cooked?'&lt;/p&gt;
-&lt;p id="notable-stories-27"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Dynamic Weird Machine Programming&lt;/strong&gt; &amp;mdash; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Turning advances in AI into security improvements at scale&lt;/strong&gt; &amp;mdash; Plaid; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AWS re:Invent 2026 Security Talks&lt;/strong&gt; &amp;mdash; 117-talk playlist; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;New AWS research shows that AI systems are the fastest-growing target for threat actors&lt;/strong&gt; &amp;mdash; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Beyond Detection Engineering: Building Security Engineering at Scale&lt;/strong&gt; &amp;mdash; McDonald's; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Inside Elastic's agentic SOC: How we took AI alert triage from 60% to 92% accuracy&lt;/strong&gt; &amp;mdash; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;intuit/NightFalcon: Agentic security review for Claude Code, Codex, and Cursor&lt;/strong&gt; &amp;mdash; Quicklink; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Auditing in the age of (good enough) AI&lt;/strong&gt; &amp;mdash; Trail of Bits / Miden zkVM; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Finding logic bugs without general-purpose bug oracles&lt;/strong&gt; &amp;mdash; Anthropic; Beehiiv tracking link blocked (403 Cloudflare challenge); direct URL unresolved&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldrsec.com"&gt;tl;dr sec&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-tldr-sec-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA Known Exploited Vulnerabilities — CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-cisa-known-exploited-vulnerabilities-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-cisa-known-exploited-vulnerabilities-dec-17</id>
-<published>2026-12-17T12:00:27Z</published>
-<updated>2026-12-17T12:00:27Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="three-kev-additions"&gt;&lt;strong&gt;Three KEV additions.&lt;/strong&gt; On Dec 17 CISA added three vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation: CVE-2026-133146 (Ping Identity PingAM incomplete list of disallowed inputs), CVE-2026-151754 (Barracuda Email Security Gateway OS command injection), and CVE-2026-154269 (Drupal Core missing authorization).&lt;/p&gt;
-&lt;p id="bod-26-04-context"&gt;&lt;strong&gt;BOD 26-04 context.&lt;/strong&gt; Binding Operational Directive 26-04 requires Federal Civilian Executive Branch agencies to prioritize rapid remediation of high-risk KEV vulnerabilities on publicly exposed assets that grant total control post-exploitation, defer lower-risk ones, and check whether threat actors compromised systems before patching; CISA encourages all organizations to adopt the same risk-based approach.&lt;/p&gt;
-&lt;p id="notable-stories-28"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-133146"&gt;CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&lt;/a&gt; &amp;mdash; Added to KEV Dec 17&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-151754"&gt;CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability&lt;/a&gt; &amp;mdash; Added to KEV Dec 17&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-154269"&gt;CVE-2026-154269 Drupal Core Missing Authorization Vulnerability&lt;/a&gt; &amp;mdash; Added to KEV Dec 17&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"&gt;CISA Adds Three Known Exploited Vulnerabilities to Catalog&lt;/a&gt; &amp;mdash; CISA alert, Dec 17 3:30 PM EST&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"&gt;CISA Known Exploited Vulnerabilities&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-cisa-known-exploited-vulnerabilities-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA Industrial Control Systems Advisories — CISA Releases 11 Industrial Control Systems Advisories</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-cisa-industrial-control-systems-advisories-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-cisa-industrial-control-systems-advisories-dec-17</id>
-<published>2026-12-17T12:00:28Z</published>
-<updated>2026-12-17T12:00:28Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="11-ics-advisories"&gt;&lt;strong&gt;11 ICS advisories.&lt;/strong&gt; CISA released 11 Industrial Control Systems advisories on Dec 17 (ICSA-26-351-01 through -09, plus two medical advisories ICSMA-26-351-01/-02), covering current security issues, vulnerabilities, and exploits surrounding ICS; users and administrators are encouraged to review them for technical details and mitigations.&lt;/p&gt;
-&lt;p id="products-covered"&gt;&lt;strong&gt;Products covered.&lt;/strong&gt; Crebri Technologies ERP, DPS Telecom NetGuardian832-G5, Inductive Automation Ignition, LPD-MAX LPD-503, Lantronix EDS5000, Netis MW5360, Tenda HG15, Tozed Kangwei ZLT X300 5G CPE router, and Tycon Systems TPDIN-SC48-20, plus medical: OFFIS DCMTK and Oxford Instruments Imaris Viewer.&lt;/p&gt;
-&lt;p id="notable-stories-29"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"&gt;ICSA-26-351-01 Crebri Technologies ERP&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"&gt;ICSA-26-351-02 DPS Telecom NetGuardian832-G5&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"&gt;ICSA-26-351-03 Inductive Automation Ignition&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"&gt;ICSA-26-351-04 LPD-MAX LPD-503&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"&gt;ICSA-26-351-05 Lantronix Inc. EDS5000&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"&gt;ICSA-26-351-06 Netis Systems MW5360&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"&gt;ICSA-26-351-07 Tenda Technology Co. HG15&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"&gt;ICSA-26-351-08 Tozed Kangwei ZLT X300 5G CPE Router&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"&gt;ICSA-26-351-09 Tycon Systems TPDIN-SC48-20&lt;/a&gt; &amp;mdash; ICS advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"&gt;ICSMA-26-351-01 OFFIS DCMTK&lt;/a&gt; &amp;mdash; ICS medical advisory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"&gt;ICSMA-26-351-02 Oxford Instruments Imaris Viewer&lt;/a&gt; &amp;mdash; ICS medical advisory&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/news-events/ics-advisories"&gt;CISA Industrial Control Systems Advisories&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-cisa-industrial-control-systems-advisories-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>NIST — NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-nist-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-nist-dec-17</id>
-<published>2026-12-17T12:00:29Z</published>
-<updated>2026-12-17T12:00:29Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="guardians-of-forensic-evidence"&gt;&lt;strong&gt;Guardians of Forensic Evidence.&lt;/strong&gt; NIST is initiating a project to develop best practices for spotting deepfaked images, videos, and audio, asking forensic examiners to share their methods so law-enforcement work can stand up in court.&lt;/p&gt;
-&lt;p id="scope-and-mandate"&gt;&lt;strong&gt;Scope and mandate.&lt;/strong&gt; Specified in the White House's July 2025 AI Action Plan, the project focuses on voice recordings, images, and videos created with super intelligence (SI), aiming to build examiners' trust in deepfake analytic tools so they have confidence in courtroom testimony.&lt;/p&gt;
-&lt;p id="in-case-you-missed-it"&gt;&lt;strong&gt;In case you missed it.&lt;/strong&gt; NIST's Aug 18, 2025 guidelines help organizations detect face-photo morphs — combined photos used for identity fraud — and deter identity fraud.&lt;/p&gt;
-&lt;p id="notable-stories-30"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence&lt;/strong&gt; &amp;mdash; READ MORE link not present in email export&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/news-events/news/2025/08/nist-guidelines-can-help-organizations-detect-face-photo-morphs-deter"&gt;NIST Guidelines Can Help Organizations Detect Face Photo Morphs, Deter Identity Fraud&lt;/a&gt; &amp;mdash; Aug 18, 2025; in case you missed it&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;NIST&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-nist-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>oss-security (Openwall) — 14 posts: Pinot 24 fixes, SpamAssassin 60 fixes, Node.js 26 RCE, Template-Toolkit 12 CVEs</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-oss-security-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-oss-security-dec-17</id>
-<published>2026-12-17T12:00:30Z</published>
-<updated>2026-12-17T12:00:30Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="14-posts-on-dec-17-et"&gt;&lt;strong&gt;14 posts on Dec 17 (ET).&lt;/strong&gt; Four reached the mailbox (all rescued from Spam); the other 10 are archive-sourced from openwall.com/lists/oss-security. Full text is not appended — each post below links to its archive page.&lt;/p&gt;
-&lt;p id="big-fix-batches"&gt;&lt;strong&gt;Big fix batches.&lt;/strong&gt; Apache Pinot 1.6.1 fixes 24 vulnerabilities including code execution and authorization bypasses, and Apache SpamAssassin 4.0.3 fixes 60 security issues. Perl's Template-Toolkit before 3.107 carries 12 CVEs.&lt;/p&gt;
-&lt;p id="node-js-26-rce"&gt;&lt;strong&gt;Node.js 26 RCE.&lt;/strong&gt; A disclosure that Node.js 26 is vulnerable to remote code execution, with a follow-up reply the same day.&lt;/p&gt;
-&lt;p id="apache-jena-iotdb"&gt;&lt;strong&gt;Apache Jena / IoTDB.&lt;/strong&gt; Jena Fuseki has an admin-path guard bypass (CVE-2026-150752) and a SHACL SERVICE check bypass in 6.3.0 (CVE-2026-150738); IoTDB's MCP Server strict read-only mode still lets SELECT ... INTO write data (CVE-2026-154815).&lt;/p&gt;
-&lt;p id="openstack-trio"&gt;&lt;strong&gt;OpenStack trio.&lt;/strong&gt; OSSA-2026-059 Manila IPv6 access-rule injection exposes the NFS server root file system; OSSA-2026-060 glance_store single-tenant Swift SSRF leaks the configured application credential; OSSA-2026-061 Glance image ownership can be changed via JSON-PATCH add (CVE-2026-145740).&lt;/p&gt;
-&lt;p id="also"&gt;&lt;strong&gt;Also.&lt;/strong&gt; RackTables 0.22.1 fixes CVE-2026-74910 (upgrade urged), and two more replies in the Dirty Wrap Linux LPE thread (CVE-2026-145930).&lt;/p&gt;
-&lt;p id="notable-stories-31"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/1"&gt;Apache Pinot 1.6.1 fixes 24 vulnerabilities including code execution and authorization bypasses&lt;/a&gt; &amp;mdash; 24 vulns fixed in 1.6.1&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/2"&gt;Re: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation (reply 1)&lt;/a&gt; &amp;mdash; follow-up on the Dirty Wrap LPE&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/3"&gt;Re: CVE-2026-145930 "Dirty Wrap": Linux privilege escalation (reply 2)&lt;/a&gt; &amp;mdash; second follow-up&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/4"&gt;CVE-2026-154815: Apache IoTDB MCP Server read-only mode still lets SELECT ... INTO write data&lt;/a&gt; &amp;mdash; read-only bypass via SELECT INTO&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/5"&gt;CVE-2026-150752: Apache Jena Fuseki: possible bypass of guard for admin paths&lt;/a&gt; &amp;mdash; admin-path guard bypass&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/6"&gt;CVE-2026-150738: Apache Jena Fuseki: SHACL SERVICE check bypass in Fuseki 6.3.0&lt;/a&gt; &amp;mdash; SHACL SERVICE check bypass&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/7"&gt;[OSSA-2026-059] OpenStack Manila: IPv6 access rule injection exposes NFS server root file system (CVE-2026-15484x)&lt;/a&gt; &amp;mdash; NFS root exposure&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/8"&gt;[OSSA-2026-060] OpenStack glance_store: single-tenant Swift SSRF leaks configured application credential&lt;/a&gt; &amp;mdash; SSRF credential leak&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/9"&gt;[OSSA-2026-061] OpenStack Glance: image ownership can be changed through JSON-PATCH add (CVE-2026-145740)&lt;/a&gt; &amp;mdash; ownership change via JSON-PATCH&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/10"&gt;Apache SpamAssassin 4.0.3 released: fixes for 60 security issues&lt;/a&gt; &amp;mdash; 60 security fixes&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/11"&gt;RackTables 0.22.1 fixes CVE-2026-74910, please upgrade&lt;/a&gt; &amp;mdash; upgrade urged&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/12"&gt;Node.js 26 is vulnerable to RCE&lt;/a&gt; &amp;mdash; RCE disclosure&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/13"&gt;Re: Node.js 26 is vulnerable to RCE&lt;/a&gt; &amp;mdash; follow-up&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/18/1"&gt;Template-Toolkit versions before 3.107 for Perl (12 CVEs)&lt;/a&gt; &amp;mdash; 12 CVEs, upgrade to 3.107&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/17/"&gt;oss-security (Openwall)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-oss-security-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

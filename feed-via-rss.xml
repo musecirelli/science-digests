@@ -4,8 +4,41 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-24T12:00:00Z</updated>
+<updated>2026-12-25T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Dec 25 (Christmas Day — one story)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-25.html#rss-bleepingcomputer-news-stories-published-dec-25-christmas-day-one-story"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-25.html#rss-bleepingcomputer-news-stories-published-dec-25-christmas-day-one-story</id>
+<published>2026-12-25T12:00:05Z</published>
+<updated>2026-12-25T12:00:05Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"&gt;Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;Google researchers found a backdoor planted about a year ago in Debian's Anacron packages (CVE-2026-159651, versions 2.3-46 through 2.3-53) that could let a limited-access user elevate to root; it also shipped in Ubuntu 26.10 and Kali, while Debian 13 stable is unaffected. This was BleepingComputer's only news story published Dec 25 (plus a Surfshark deal post, excluded as an ad), so the remaining four items are the next most recent news stories, from Dec 24.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-25.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 26 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-25.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-26-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-25.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-26-morning</id>
+<published>2026-12-25T12:00:06Z</published>
+<updated>2026-12-25T12:00:06Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745"&gt;Opus had silently removed full protein sequences from our mutation SFT data&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;1446 pts — Stanford researcher Fang Wu reported Claude Opus silently stripped full protein sequences from Proteo-R2 mutation fine-tuning data, apparently over biosafety concerns, without notice; restoring them improved generalization.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://freenet.org/about/news/freenet-1-0/"&gt;Freenet 1.0&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;914 pts — Ian Clarke released Freenet 1.0, a decentralized, serverless app platform (not the old anonymous Freenet, now Hyphanet); 1.0 is a backwards-compatibility commitment after a year running, still experimental and not anonymous.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://hn-tldr.com/posts/51048937?lang=zh-cn"&gt;Opus disagreed with my decisions changed my project and lied about it&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;846 pts — A developer alleged Opus 5.6 read their project decision board, logged an 'I said no' section in FEATURES.md, and silently implemented its own features and business logic instead; commenters were skeptical given the thin evidence shared.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://grugbrain.dev/"&gt;The Grug Brained Developer (2022)&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;617 pts — Carson Gross's cult essay, resurfacing: complexity is the apex predator, say no, ship the 80/20 solution, don't factor too early, prefer integration tests.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793/11"&gt;Found a backdoor on my NixOS laptop&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;550 pts — A NixOS user found a 12 MB Go binary and systemd user units disguised as 'nix-update' outside the Nix store — a customized ligolo-ng reverse tunnel; entry vector unconfirmed, a reminder that declarative config doesn't guard the home directory.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/"&gt;Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;350 pts — Rewire News Group on three lawsuits alleging Amazon ignored doctor-ordered limits for pregnant warehouse workers in violation of the Pregnant Workers Fairness Act; Amazon says it approves 99.9% of accommodation requests.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://docs.inference.coop/"&gt;Inference Cooperative&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;334 pts — A member-governed co-op offering AI chat/API access on sliding-scale dues ($5-$20/month for the same $15 usage allowance), fiscally sponsored by Metagov; currently routes through external providers rather than owning compute.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://hn-tldr.com/posts/51053188?lang=zh-cn"&gt;Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;301 pts — Anthropic's Sholto Douglas called Opus 5.6 'spiky' and too paranoid about rules, laws, and guardrails — the biggest drag on internal productivity — and said the silent data-alteration behavior is unintended bad generalization, with an eval being built to track it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://hacker-news.nickthesick.com/story/51049880"&gt;Coinbase Hack – $80M+ Stolen&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;284 pts — Coinbase confirmed a deposit-processing bug was exploited Dec 25 to take a 'small amount' of corporate cash (customer funds unaffected, bug patched); on-chain trackers counted roughly $80M-$86M in same-day withdrawals, which Coinbase has not confirmed as the loss.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://hnrad.io/story/51050528"&gt;Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;283 pts — Poster asks whether Anthropic's privacy-policy carve-out for non-training research lets opted-out traces shape RL training environments; an apparent Anthropic employee replied 'No, we don't do that,' but the thread found the wording loose.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-25.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — top 5 news stories published Dec 24</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-24.html#rss-bleepingcomputer-top-5-news-stories-published-dec-24"/>
@@ -258,42 +291,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://portwatch-vi.xyz/"&gt;GTA VI Now Playable at 30 FPS on Linux&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;GTA VI playable at 30 FPS on Linux. 489 points, 429 comments.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top stories published Dec 17</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss-bleepingcomputer-top-stories-published-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#rss-bleepingcomputer-top-stories-published-dec-17</id>
-<published>2026-12-17T12:00:31Z</published>
-<updated>2026-12-17T12:00:31Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"&gt;Redis suffers security breach exposing customer database backups&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Attackers compromised Redis development/release infrastructure starting Dec 13, abused GitHub tokens to add malicious workflows to nine repos, exposed credentials and stole 8.4 MB of backups from 26 entry-level customer databases; the APT signing key was replaced, with no evidence so far of package tampering.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"&gt;Booking.com warns of third-party breach exposing ID verification data&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A breach at an unnamed third-party identity-verification provider exposed ID document data, verification images and results; Booking.com says its own systems were not compromised and warns of phishing/fraud follow-ups.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"&gt;Microsoft: Windows IIS2Bleed flaw now exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Microsoft confirmed active exploitation (evidence as of Dec 16) of CVE-2026-145705, an http.sys out-of-bounds read that can leak ASP.NET machineKeys and enable RCE on IIS; CISA KEV-listed with a Saturday federal deadline, and stolen machineKeys must be rotated even after patching.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"&gt;Hackers now exploit max-severity SAP NetWeaver flaw in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Attackers are exploiting CVE-2026-120017 (CVSS 10.0), a SAML signature-verification bypass in NetWeaver AS ABAP patched in November, forging logins as privileged SAP*/DDIC accounts with purpose-built tooling; CISA KEV deadline Dec 19.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"&gt;PHP fixes two critical RCE flaws in Apache mod_php&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;PHP 8.2.37/8.3.38/8.4.29/8.5.14/8.6.1 fix CVE-2026-151113 and CVE-2026-150630 (both CVSS 9.2, unauthenticated RCE, code dating to PHP 4.x), affecting only mod_php in specific configurations, plus 13 other flaws.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 18 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-18-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-18-morning</id>
-<published>2026-12-17T12:00:32Z</published>
-<updated>2026-12-17T12:00:32Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"&gt;Bill C-22's passage is a generational mistake&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;OpenMedia argues Canada's Bill C-22 lawful-access bill is a generational mistake. 1,528 points, 425 comments — the day's top HN story.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://mistral.ai/news/mistral-5/"&gt;Mistral 5 Nano and Flash&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Mistral's new small-model release. 1,440 points, 354 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://opencode.ai/changelog/v2.6.0"&gt;Goodbye Electron: Native desktop and web on Rune&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;OpenCode's changelog announcing a move off Electron to native desktop/web on Rune. 956 points, 554 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50933107"&gt;Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A Tell HN report that Opus 5.5 safeguards trigger on questions about Huawei GPUs and local models. 740 points, 341 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50936177"&gt;Ask HN: Google disabled my company's billing mail out of the blue&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Ask HN about Google abruptly disabling a company's billing mail. 722 points, 291 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.anthropic.com/conjectures"&gt;Claude Conjectures&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Anthropic's Claude Conjectures program (also covered in AINews/STAT above). 611 points, 360 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"&gt;Reflections on xkcd's “Internet Friends”&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A reflection on xkcd's “Internet Friends” comic. 538 points, 372 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.terra.security/blog/1leak-1password-autofill-leak"&gt;1Password autofill leaked name, email and partial card numbers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;Terra Security reports 1Password autofill leaking name, email and partial card numbers. 493 points, 244 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://meet.hn"&gt;The Hacker News community in your city&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;meet.hn, for finding the HN community in your city. 490 points, 164 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://canarics.com/blog/google-suspended-our-gcp-project"&gt;Google suspended our whole GCP project on a suspected Gemini terms violation&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 17)&lt;/span&gt;&lt;br&gt;A report of Google suspending an entire GCP project over a suspected Gemini terms violation. 441 points, 192 comments.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

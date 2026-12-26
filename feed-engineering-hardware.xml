@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-24T12:00:00Z</updated>
+<updated>2026-12-25T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>IEEE Spectrum — Tech Alert: The Rise of China’s Memory-Chip Makers</title>
@@ -64,29 +64,5 @@
 &lt;li&gt;&lt;a href="https://www.nist.gov/news-events/news/2024/07/tornadoes-are-deadly-these-new-building-codes-will-save-lives"&gt;Tornadoes Are Deadly. These New Building Codes Will Save Lives.&lt;/a&gt; &amp;mdash; GovDelivery embedded destination unwrapped; July 9, 2024&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;National Institute of Standards and Technology (NIST)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-nist-hurricane-ian-wind-report-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>IEEE Spectrum Tech Alert — Tech Alert: AI Models for the Rest of the World</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-17.html#issue-ieee-spectrum-tech-alert-dec-17"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-17.html#issue-ieee-spectrum-tech-alert-dec-17</id>
-<published>2026-12-17T12:00:16Z</published>
-<updated>2026-12-17T12:00:16Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p id="ai-micro-models-for-2g-phones"&gt;&lt;strong&gt;AI micro-models for 2G phones:&lt;/strong&gt; Chinese startup PMAOS says its AI models need just 8 MB of RAM and 16 MB of flash to run on the 2G feature phones still used by half the world. The goal, per a company advisor: 'providing AI to all of humanity and not just those who can afford a thousand-dollar phone.'&lt;/p&gt;
-&lt;p id="voyager-i-is-a-hard-act-to-follow"&gt;&lt;strong&gt;Voyager I is a hard act to follow:&lt;/strong&gt; Interstellar space is a lively place, as Voyager I has revealed, but nearly 50 years after launch and 45 years past its design lifetime the probe is likely to fail soon — so what comes next for exploring interstellar space?&lt;/p&gt;
-&lt;p id="finland-eyes-small-modular-reactors"&gt;&lt;strong&gt;Finland eyes small modular reactors:&lt;/strong&gt; The government is considering Helsinki sites for nuclear-powered heating and electricity; unlike many countries, Finland is building permanent storage for spent nuclear fuel.&lt;/p&gt;
-&lt;p id="airships-vs-satellites-for-6g-phones"&gt;&lt;strong&gt;Airships vs. satellites for 6G phones:&lt;/strong&gt; Where ground-based cell towers fail, sky-based antennas are stepping in — airships and satellites square off to connect 6G phones.&lt;/p&gt;
-&lt;p id="humans-have-rights-machines-do-not"&gt;&lt;strong&gt;Humans have rights; machines do not:&lt;/strong&gt; When AI output causes harm, AI companies claim limited liability; when states want to regulate them, the companies say the output is free speech. The essay argues they can't have it both ways.&lt;/p&gt;
-&lt;p id="drone-follows-scents-with-moth-antennae"&gt;&lt;strong&gt;Drone follows scents with moth antennae:&lt;/strong&gt; A drone using real moth antennae can pinpoint where smells originate and adjust its course accordingly.&lt;/p&gt;
-&lt;p id="december-2026-issue"&gt;&lt;strong&gt;December 2026 issue:&lt;/strong&gt; Robotic surgery at a distance, tech to keep aviation airwaves open, and data centers that run on excess solar power. The survey promo, IEEE-USA fellowship ad and MathWorks webinar were not summarized.&lt;/p&gt;
-&lt;p id="notable-stories-17"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/tiny-ai-models-china-startup"&gt;A Chinese Startup Is Building AI Micro-Models for 2G Phones&lt;/a&gt; &amp;mdash; Lead story; resolved via search (Marketo connect links gave no Location)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/voyager"&gt;Voyager I Is a Hard Act to Follow&lt;/a&gt; &amp;mdash; New Horizons extends Voyager's legacy in interstellar space&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Finland Eyes Small Modular Reactors&lt;/strong&gt; &amp;mdash; Spectrum URL not returned by search; unresolved&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Airships and Satellites Square Off to Connect 6G Phones&lt;/strong&gt; &amp;mdash; Spectrum URL not returned by search; unresolved&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/human-vs-machine-rights"&gt;Humans Have Rights. Machines Do Not.&lt;/a&gt; &amp;mdash; Resolved via search&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/moth-antenna-detector-drone"&gt;This Drone Uses Moth Antennae to Follow Scents&lt;/a&gt; &amp;mdash; Resolved via search&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org/"&gt;IEEE Spectrum Tech Alert&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-17.html#full-ieee-spectrum-tech-alert-dec-17"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
