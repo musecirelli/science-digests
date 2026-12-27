@@ -4,8 +4,42 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-25T12:00:00Z</updated>
+<updated>2026-12-26T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Dec 26</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-26.html#rss-bleepingcomputer-news-stories-published-dec-26"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-26.html#rss-bleepingcomputer-news-stories-published-dec-26</id>
+<published>2026-12-26T12:00:06Z</published>
+<updated>2026-12-26T12:00:06Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"&gt;Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;Florida healthcare system Orlando Health confirmed its recent disruptions were caused by an ARTEX AI-powered cyberattack that forced it to take IT systems offline.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"&gt;Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;Coinbase confirmed threat actors exploited a platform vulnerability on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"&gt;Kali Linux 2026.4 released with 5 new tools, GNOME 51&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;Kali Linux 2026.4, its final update of the year, adds five new hacking tools, the GNOME 51 desktop, numerous security updates, and improved Kali NetHunter support for smartwatches.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-26.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — 9 stories Dec 26 (snapshot Dec 27 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-26.html#rss-hacker-news-front-page-100-points-9-stories-dec-26-snapshot-dec-27-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-26.html#rss-hacker-news-front-page-100-points-9-stories-dec-26-snapshot-dec-27-morning</id>
+<published>2026-12-26T12:00:07Z</published>
+<updated>2026-12-26T12:00:07Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"&gt;Frontier AI arrives in laptop-sized open models approximately 11 months later&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;1067 pts — Epoch AI finds open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"&gt;The bitter lesson of biology: Compute doesn’t always win&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;408 pts — Argues Sutton's bitter lesson does not transfer cleanly to biology, where incomplete maps of genes and disease mean compute and scale alone cannot fill in missing domain knowledge.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"&gt;Filling arbitrary shapes with non-overlapping procedural floral patterns&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;366 pts — MIT Media Lab presents a novel algorithm for filling arbitrary shapes with interlocking, procedurally generated floral patterns, with applications in typography.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"&gt;Pill designed to remove radioactive metals well tolerated in first human trial&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;329 pts — A pill designed to remove radioactive metals from the body was well tolerated in its first human trial, Michigan Medicine reports.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"&gt;Pebble mosaic found at the school where Aristotle taught Alexander the Great&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;234 pts — Archaeologists at Mieza, Greece uncovered a 150-square-meter pebble mosaic at the school where Aristotle taught Alexander the Great.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"&gt;Proxmox VE flaw lets container console users run commands as root on the host&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;203 pts — spiceterm 3.4.3 fixes a Proxmox VE console flaw that let a user with access to one container run commands as root on the host; post covers reproduction, patching, and hunting.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://ukpirateradio.co.uk/"&gt;UK Pirate Radio – Archive of British pirate radio stations&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;198 pts — Searchable archive of 1,400 British pirate radio stations, with a map and listening guides from offshore ships to jungle, garage, and grime.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"&gt;Is buffer overflow detection already clean in Qwen3-32B?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;177 pts — Probes how code-security concepts are represented in Qwen3-32B, asking whether buffer-overflow detection is already cleanly represented in the model.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://obsidian.md/2026/"&gt;State of Obsidian 2026&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 26)&lt;/span&gt;&lt;br&gt;167 pts — What 3,785 people told Obsidian about how they use the app, from plugins and sync to AI and collaboration.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-26.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — news stories published Dec 25 (Christmas Day — one story)</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-25.html#rss-bleepingcomputer-news-stories-published-dec-25-christmas-day-one-story"/>
@@ -254,42 +288,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"&gt;1Password to stop using Linux devices after fake job interview led to breach&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 388 pts)&lt;/span&gt;&lt;br&gt;The Register: 1Password will ditch corporate Linux devices after a bogus job interview led to its November breach (BleepingComputer covered the breach attribution Dec 18).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-19.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top stories published Dec 18</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss-bleepingcomputer-top-stories-published-dec-18"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-18.html#rss-bleepingcomputer-top-stories-published-dec-18</id>
-<published>2026-12-18T12:00:25Z</published>
-<updated>2026-12-18T12:00:25Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"&gt;Quest Diagnostics breach exposes health data of 2.45 million patients&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Quest's Dec 18 SEC 8-K puts the October Quanum Lab Services Manager breach at ~2.45 million people notified; exposed data may include SSNs, lab orders/diagnoses/results and insurance IDs. Mailed notices plus free Kroll identity monitoring.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"&gt;Deloitte data breach exposed info of nearly 390,000 employees&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;September intrusion into Deloitte US internal payroll records affected 389,450 people; names, SSNs, birth dates, compensation, bank account/routing and corporate card numbers. No client data, no claimant yet.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"&gt;Polish energy giants hit by cyberattacks disrupting gas station sales&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Orlen's fuel-station card payments disrupted (distribution resumed ~8 hours later; energy minister said Orlen points to Russia, no definitive attribution) and Tauron's sales subsidiaries breached, possibly exposing a significant number of customers' personal data; no evidence the two attacks are connected.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"&gt;New Barracuda ESG vulnerability exploited in zero-day attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;CVE-2026-151754: unauthenticated command injection via a mail-log web endpoint in Email Security Gateway, exploited on a limited number of appliances (root, persistent files, deleted logs). Patch BNSF-40690 for 9.2-9.4.x; 9.1.x and earlier must upgrade to 9.4.0.033. CISA KEV, federal deadline Sunday.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"&gt;SonicWall warns of critical SMA1000 flaw targeted in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;CVE-2026-152654: authentication bypass in the SMA1000 management console REST API (6210/7210/8200v), suspected exploitation attempts, customer compromise unconfirmed. Upgrade to 12.4.3-04052+, restrict management interface and block inbound SSH meanwhile; ~400 appliances exposed online.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 19 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-19-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-18.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-19-morning</id>
-<published>2026-12-18T12:00:26Z</published>
-<updated>2026-12-18T12:00:26Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://murugappan.com/long-live-annas-archive/"&gt;Long Live Anna's Archive&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;1,233 points, 322 comments — the day's top HN story.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://project-elyx.github.io/ATor/"&gt;Anna's Archive Torrent Swarm Triage&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Triage of the Anna's Archive torrent swarm. 1,226 points, 333 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://enshittification.peng.ly/"&gt;Everything Is Shit Now&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Enshittification essay. 819 points, 488 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"&gt;Gemini Helium&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Google's Gemini Helium model announcement. 725 points, 589 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/jonathanmuller/NoModem"&gt;NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;LTE implemented on a $5 ESP32-S3 with no modem chip or SIM. 691 points, 182 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/rattle"&gt;Anthropic's Rattle Language&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Anthropic's Rattle language repo. 689 points, 401 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://dev.meta.ai/models/muse-glimmer"&gt;Muse Glimmer 1.5&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Meta's Muse Glimmer 1.5 model page. 580 points, 177 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;Expanding our safeguards on AI research&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Anthropic on expanding safeguards on AI research. 553 points, 582 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://hamel.dev/blog/posts/benchmarks/"&gt;Lies, damned lies, and AI benchmarks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;Critique of AI benchmarks. 529 points, 188 comments.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://portwatch-vi.xyz/"&gt;GTA VI Now Playable at 30 FPS on Linux&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 18)&lt;/span&gt;&lt;br&gt;GTA VI playable at 30 FPS on Linux. 489 points, 429 comments.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

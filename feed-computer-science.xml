@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-25T12:00:00Z</updated>
+<updated>2026-12-26T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>TLDR — Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻</title>
@@ -227,76 +227,5 @@
 &lt;li&gt;&lt;a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"&gt;It's already too late&lt;/a&gt; &amp;mdash; IP and complexity are no longer moats&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-tldr-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-tldr-dec-18"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-tldr-dec-18</id>
-<published>2026-12-18T12:00:08Z</published>
-<updated>2026-12-18T12:00:08Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="nvidia-revenue-sharing"&gt;&lt;strong&gt;Nvidia revenue-sharing.&lt;/strong&gt; Nvidia wants multi-year commitments from cloud providers for its Vera Rubin 200 chips under a revenue split — roughly the first $5/hour to Nvidia — initially for non-US shipments only, with some US deployments under consideration.&lt;/p&gt;
-&lt;p id="nyc-vs-amazon"&gt;&lt;strong&gt;NYC vs Amazon.&lt;/strong&gt; The NYC Council passed a bill imposing safety and independence requirements on Amazon's delivery contractors; Amazon warns it will raise prices, make streets less safe, and jeopardize cheap, fast delivery.&lt;/p&gt;
-&lt;p id="personalized-cancer-vaccine"&gt;&lt;strong&gt;Personalized cancer vaccine.&lt;/strong&gt; Moderna and Merck's individualized mRNA vaccine plus Keytruda showed encouraging signs of delaying recurrence in a mid-stage aggressive bladder-cancer trial, prompting an expanded program.&lt;/p&gt;
-&lt;p id="claude-conjectures"&gt;&lt;strong&gt;Claude Conjectures.&lt;/strong&gt; Anthropic published a catalog of several hundred candidate discoveries from public genomics data — genetic codes, an overlooked gene, natural gene editors, human RNA splicing, new olfactory receptors — with up to $100 million in grants to pursue them.&lt;/p&gt;
-&lt;p id="liquid-software"&gt;&lt;strong&gt;Liquid software.&lt;/strong&gt; When AI makes rewriting code nearly free, software becomes 'liquid', but agents need a solid world of constraints; a liquid OS would keep a minimal solid kernel with everything above synthesized and self-healed on the fly.&lt;/p&gt;
-&lt;p id="reinventing-the-swe-job"&gt;&lt;strong&gt;Reinventing the SWE job.&lt;/strong&gt; Joseph Smarr argues the hard part is no longer building working software but doing so at scale and speed with quality, control, and understanding — developers must redefine the role while credibly keeping a human in control.&lt;/p&gt;
-&lt;p id="ai-takeover-timeline"&gt;&lt;strong&gt;AI takeover timeline.&lt;/strong&gt; &lt;em&gt;The Atlantic&lt;/em&gt; sees early signs of catastrophic AI predictions arriving: models excel at coding and hacking, coding bots accelerate successor models, and entry-level SWE jobs are already being upended.&lt;/p&gt;
-&lt;p id="open-models-under-pressure"&gt;&lt;strong&gt;Open models under pressure.&lt;/strong&gt; The Pragmatic Engineer reports open-model use exploding on cost, while Anthropic and Microsoft advocate regulations that would make capable open models harder to access.&lt;/p&gt;
-&lt;p id="quick-links"&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; Anna's Archive, the 'world's largest open library', went offline under a mystery enforcement action (backed up by volunteers); Google Search now forces login after 30 results, breaking SEO tools; Astigmo is a coding font evolved for astigmatism legibility; and Stratechery interviewed Amazon CEO Andy Jassy on AI investment and agentic commerce.&lt;/p&gt;
-&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"&gt;Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers&lt;/a&gt; &amp;mdash; Roughly first $5/hour; non-US Vera Rubin first.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.paradigm.xyz/writing/liquid-software"&gt;The Dawn of Liquid Software&lt;/a&gt; &amp;mdash; Solid kernel, synthesized layers above.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/"&gt;My new job is figuring out my new job&lt;/a&gt; &amp;mdash; Redefining software engineering under AI.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/"&gt;Is The AI Takeover Just Six Months Away?&lt;/a&gt; &amp;mdash; Early signs of catastrophic predictions.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/"&gt;Anthropic &amp;amp; Microsoft teaming up to stop capable open models?&lt;/a&gt; &amp;mdash; Regulation push as open use explodes.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation"&gt;'World's largest open library' goes offline unexpectedly, servers hit by mystery enforcement action&lt;/a&gt; &amp;mdash; Anna's Archive backed up by volunteers.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.seroundtable.com/google-search-login-30-results-42783.html"&gt;Google Search Now Forcing Login After 30 Results - Breaking More Tools&lt;/a&gt; &amp;mdash; Affects SEO tracking beyond page four.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://healeycodes.com/evolving-a-coding-font-for-astigmatism"&gt;Evolving a Coding Font for Astigmatism&lt;/a&gt; &amp;mdash; Astigmo: 538 glyphs, distinct confusables.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"&gt;An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce&lt;/a&gt; &amp;mdash; 57-minute Stratechery interview.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-tldr-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker Newsletter — Hacker Newsletter #822</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-18.html#issue-hacker-newsletter-822-dec-18"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-18.html#issue-hacker-newsletter-822-dec-18</id>
-<published>2026-12-18T12:00:09Z</published>
-<updated>2026-12-18T12:00:09Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="holiday-break"&gt;&lt;strong&gt;Holiday break.&lt;/strong&gt; Issue #822 (Dec 18) is the last before a Christmas/holiday week off; the newsletter returns on the 1st.&lt;/p&gt;
-&lt;p id="ios-zero-day-disclosed"&gt;&lt;strong&gt;iOS zero-day disclosed.&lt;/strong&gt; The lead Favorite is a researcher releasing an iOS zero-day (the &lt;em&gt;hotd0g&lt;/em&gt; GitHub repo) after getting no response from Apple.&lt;/p&gt;
-&lt;p id="canada-bill-c-22"&gt;&lt;strong&gt;Canada Bill C-22.&lt;/strong&gt; A Tell HN post says Canada just passed privacy-destroying Bill C-22 and companies are leaving in response; Windscribe's own post announcing it is leaving Canada appears under Startup News.&lt;/p&gt;
-&lt;p id="open-llms-and-the-trace-act"&gt;&lt;strong&gt;Open LLMs and the TRACE Act.&lt;/strong&gt; A Substack piece asks whether Dario Amodei wants to destroy open LLMs through the TRACE Act, alongside a post titled “Is your son an open source AI hacker?” and an HN thread titled “I don't want your Claude output.”&lt;/p&gt;
-&lt;p id="openai-skydive"&gt;&lt;strong&gt;OpenAI Skydive.&lt;/strong&gt; OpenAI's “Meet Skydive” announcement is among the Favorites.&lt;/p&gt;
-&lt;p id="creative-builds"&gt;&lt;strong&gt;Creative builds.&lt;/strong&gt; Favorites and Show HN include turning a hometown into a 144 km² open world by talking to an old Echo Dot, a relief map you can pour water on, TableTop-Beamer projection mapping for board games, a retro game console built for the author's kids, and evolving a coding font for astigmatism.&lt;/p&gt;
-&lt;p id="code-releases"&gt;&lt;strong&gt;Code releases.&lt;/strong&gt; The Code section links openpilot 1.0, OpenCode's “Goodbye Electron: Native desktop and web on Rune” (v2.6.0), Crush v1.0, Go contributions in the LLM era, principles of loop engineering, and first steps on a new server.&lt;/p&gt;
-&lt;p id="ai-models-and-data"&gt;&lt;strong&gt;AI models and data.&lt;/strong&gt; The Data section links DeepSeek-v4.1-Flash-1214, OpenAI's GPT-6.3 Astra, OpenFace as a permanent archive for open-source AI models, Theta (a foundation model trained directly on neural network weights), and “search smuggling,” where AI rigs its research to prove its point.&lt;/p&gt;
-&lt;p id="work-and-ai"&gt;&lt;strong&gt;Work and AI.&lt;/strong&gt; Working links a test of 8 AI models on radiology reports, “AI was cheap until we couldn't work without it,” tech companies retrenching on NDAs, and “I Miss My Humans.”&lt;/p&gt;
-&lt;p id="learn"&gt;&lt;strong&gt;Learn.&lt;/strong&gt; Links include Claude hiding its thinking in a made-up language that a linguist decodes, detecting unreported random number generation in scientific papers, unshredding the Epstein files, the extended Riemann hypothesis, and Quanta on what entropy is.&lt;/p&gt;
-&lt;p id="startup-and-security-news"&gt;&lt;strong&gt;Startup and security news.&lt;/strong&gt; HashiCorp HCP Terraform was still down after the weekend, Redis confirmed a breach taking 8.4 MB of backups from 26 customer databases, PostHog was attacked, and Google Search is reportedly forcing login after 30 results.&lt;/p&gt;
-&lt;p id="ask-hn-books-design-watching-and-fun"&gt;&lt;strong&gt;Ask HN, Books, Design, Watching, and Fun.&lt;/strong&gt; Threads ask what readers are optimistic about, how they deal with AI anxiety, and their favorite niche books; design links cover “No home,” pixel-art games with AI, and comfortable mug handles; watching links TV firmware that mentions Rtings by name to cheat during testing; fun links a cat petting simulator, laser/mirror logic puzzles, and an ant colony simulation.&lt;/p&gt;
-&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/lostfnm/hotd0g"&gt;Researcher releases iOS zero-day after no response from Apple&lt;/a&gt; &amp;mdash; Favorite; hotd0g repo&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50927980"&gt;Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving&lt;/a&gt; &amp;mdash; Favorite&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"&gt;Dario Amodei wants to destroy open LLMs through the TRACE Act?&lt;/a&gt; &amp;mdash; Favorite&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://openai.com/index/meet-skydive/"&gt;Skydive&lt;/a&gt; &amp;mdash; OpenAI announcement&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"&gt;I turned my hometown into a 144 km² open world by talking to an old Echo Dot&lt;/a&gt; &amp;mdash; Favorite&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.comma.ai/openpilot1.0/"&gt;openpilot 1.0&lt;/a&gt; &amp;mdash; Code&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://opencode.ai/changelog/v2.6.0"&gt;Goodbye Electron: Native desktop and web on Rune&lt;/a&gt; &amp;mdash; Code; OpenCode v2.6.0&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://go.dev/blog/llm-era"&gt;Go Contributions in the LLM Era&lt;/a&gt; &amp;mdash; Code&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0"&gt;Crush v1.0&lt;/a&gt; &amp;mdash; Code&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&gt;GPT-6.3 Astra&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://api-docs.deepseek.com/zh-cn/updates/"&gt;DeepSeek-v4.1-Flash-1214&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/"&gt;Search smuggling: AI rigs its research to prove its point&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://weightspacelabs.ai/theta/"&gt;Theta – A foundation model trained on neural network weights directly&lt;/a&gt; &amp;mdash; Data&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"&gt;Are radiologists out of a job? I tested 8 AI models to find out&lt;/a&gt; &amp;mdash; Working&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://moreisdifferent.blog/p/detecting-random-number-generator"&gt;Detecting unreported random number generation in scientific papers&lt;/a&gt; &amp;mdash; Learn&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://windscribe.com/blog/windscribe-is-leaving-canada/"&gt;Windscribe Is Leaving Canada&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://redis.io/blog/security-incident-redis-development-systems-122026/"&gt;Redis confirms breach: 8.4 MB of backups from 26 customer databases taken&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://posthog.com/blog/posthog-attack-dec-2026"&gt;PostHog got attacked and what we're doing about it&lt;/a&gt; &amp;mdash; Startup News&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;Rtings discovers TV firmware mentioning their name, used to cheat during testing&lt;/a&gt; &amp;mdash; Watching&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://buttondown.com/hacker-newsletter/archive/822/"&gt;Hacker Newsletter&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-18.html#full-hacker-newsletter-822-dec-18"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
