@@ -4,8 +4,42 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-26T12:00:00Z</updated>
+<updated>2026-12-27T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Dec 27</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-27.html#rss-bleepingcomputer-news-stories-published-dec-27"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-27.html#rss-bleepingcomputer-news-stories-published-dec-27</id>
+<published>2026-12-27T12:00:04Z</published>
+<updated>2026-12-27T12:00:04Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"&gt;Vodafone data breach exposes banking details of some UK customers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;Vodafone confirmed a breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information; unauthorized access was discovered December 22 and affected systems were taken offline.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"&gt;Rogers warns of data breach impacting internet and TV customers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;Canadian telecom Rogers Communications warned that attackers accessed an internal system supporting internet and TV customers in Ontario, New Brunswick, and Newfoundland, exposing names, addresses, emails, phone numbers, and account numbers; the incident was discovered December 20.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-27.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — stories Dec 27 (snapshot Dec 28 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-27.html#rss-hacker-news-front-page-100-points-stories-dec-27-snapshot-dec-28-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-27.html#rss-hacker-news-front-page-100-points-stories-dec-27-snapshot-dec-28-morning</id>
+<published>2026-12-27T12:00:05Z</published>
+<updated>2026-12-27T12:00:05Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/addyosmani/status/2137276318526148657"&gt;Anthropic engineer confirms putting a trojan in Claude Desktop&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;1708 pts — Headline overstates it: Anthropic's Addy Osmani confirmed a hidden Claude Desktop device-check test (the 'umber-finch' module researchers reverse-engineered) aimed at account farms and access resellers, said it did not read chats, and said the test has been turned off.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"&gt;Pulling up the ladder, locking down the future&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;1530 pts — Essay arguing frontier labs (Anthropic, OpenAI) are pulling up the ladder behind them: banning use of their models to build competing LLMs and gating less-safeguarded models behind trusted-partner programs turns a leveling technology into a locked-down one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://eprint.iacr.org/2026/3595"&gt;New Collision Attacks on SHA-512&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;627 pts — Tsinghua preprint (ePrint 2026/3595) reports the first practical standard-IV collision attacks on 37- and 38-step SHA-512 (2^52.39 and 2^53.58 compressions, verified with concrete colliding pairs), plus an improved theoretical 39-step attack; full SHA-512 has 80 steps.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="http://chunkofcoal.com/posts/gpu-json/"&gt;JSON Huang: an algorithm for parsing JSON on GPUs&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;599 pts — Part 1 of a series on a GPU JSON parser built from maps, monoids, and prefix scans, with benchmarks against simdjson promised; the author says early results look promising on throughput and energy efficiency.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://axxzywastaken.github.io/aurora-feed/"&gt;M4 Max on Linux: up to 2.8× the battery life&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;575 pts — After 18 battery fixes to Linux plus graphics-driver and desktop work, a 16-inch M4 Max MacBook Pro uses 32–64% less power depending on workload (e.g. 1080p video in a window: 11.3h to 31.6h at very low screen brightness).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.nippon.com/en/articles/-/58275"&gt;Japan's word of the year is 'gyurareru', a term for losing your job to AI&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;553 pts — Dictionary publisher Sanseidō chose 'gyurareru' — being bested/overtaken by AI, from the 'gyu' in 'singularity' — as its word of the year for 2026.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://asahilinux.org/2026/12/progress-report-7-4/"&gt;Asahi Linux Progress Linux 7.4&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;530 pts — Linux 7.4 progress report: initial DeviceTrees for M5-family Macs (boot to framebuffer), M3 CPU operating-point info for frequency control/energy-aware scheduling, and audio sample-rate fixes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"&gt;Writing Leads to Thinking&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;500 pts — A 2010 Perspectives on History essay on how writing itself leads to thinking, resurfacing on the front page.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/nicodalporto/status/2137242152950452287"&gt;Anthropic engineer: "Claude should be allowed to kill in some circumstances"&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;470 pts — Anthropic RL engineer Michael Graczyk's now-deleted post argued Claude should be allowed to kill in some circumstances, like police/military with guns and with democratic oversight, in a thread over Claude's constitution barring killing 'a large fraction of humanity'.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51073273"&gt;Ask HN: What is your favorite deep, elegant, or beautiful explanation?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 27)&lt;/span&gt;&lt;br&gt;417 pts — Community thread collecting favorite explanations, from Cantor's diagonalization and why the Moon doesn't fall to Earth to Flight Without Formulae.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-27.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — news stories published Dec 26</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-26.html#rss-bleepingcomputer-news-stories-published-dec-26"/>
@@ -254,39 +288,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/hanoverr56/status/2134663585133412667"&gt;Anthropic's developer backlash has officially broken a GitHub record&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 529 pts)&lt;/span&gt;&lt;br&gt;X post reporting that a protest PR deleting all 13,271,239 lines of Anthropic's new Rattle language repo became the most-reacted-to PR in GitHub history (8,000+ reactions, 1,000+ comments).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — Top stories published Dec 19</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-19.html#rss-bleepingcomputer-top-stories-published-dec-19"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-19.html#rss-bleepingcomputer-top-stories-published-dec-19</id>
-<published>2026-12-19T12:00:05Z</published>
-<updated>2026-12-19T12:00:05Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"&gt;Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19)&lt;/span&gt;&lt;br&gt;Threat actors reply to GitHub bug reports (50 malicious comments from 36 accounts across 45 repos, incl. Codex and Claude Code) with tailored fake fixes tricking users into running a PowerShell command that installs malware; the command assembles its download domain from fragments and fetches an encoded loader in memory.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"&gt;Konami breach impacts up to 2.24 million accounts dating back to 2003&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19)&lt;/span&gt;&lt;br&gt;Hackers accessed Konami Style (Konami's Japanese online store) on Dec 16; up to 2.24M customer registration records and ~6M shipping records from 2003 onward may have leaked, plus some digital game codes. Passwords and credit-card data were not exposed; Konami blocked the attackers, suspended the service, and reported it to Japan's privacy regulator.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-19.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 20 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-19.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-20-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-19.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-20-morning</id>
-<published>2026-12-19T12:00:06Z</published>
-<updated>2026-12-19T12:00:06Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/mark_k/status/2134189805395120497"&gt;Anthropic is becoming one of the greatest threats to scientific freedom&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 2533 pts)&lt;/span&gt;&lt;br&gt;Widely shared post (Mark K.) arguing Anthropic's restrictions are becoming a major threat to scientific freedom — the day's top HN story by a wide margin.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/the-shop/mitnc"&gt;MIT + NO CLAUDE License (MITNC-1.0)&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 1961 pts)&lt;/span&gt;&lt;br&gt;A variant MIT license that adds a 'No Claude' restriction, barring use with Anthropic's Claude.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50968353"&gt;Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 1541 pts)&lt;/span&gt;&lt;br&gt;A biomedical postdoc reports Opus 5.5 suddenly refusing to touch computational blood-cell / deep-learning code after ~2 months of Claude For Science working well.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50962809"&gt;Wix refunded my com domain transfer, locked my account, and now claims ownership&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 1141 pts)&lt;/span&gt;&lt;br&gt;Poster transferred a long-owned .com to Wix, which refunded it, locked the account, demanded ID/bank-card photos by insecure email, and still refused the auth/EPP code after KYC; ICANN complaint filed.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"&gt;Don't pay Claude API rates&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 816 pts)&lt;/span&gt;&lt;br&gt;Blog post on avoiding Claude API pricing — cheaper ways to get equivalent model access.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50968901"&gt;Tell HN: LinkedIn is resorting to fraud to sell premium&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 727 pts)&lt;/span&gt;&lt;br&gt;LinkedIn allegedly paywalled the service-request queue behind Premium while still sending notifications naming requesters — poster calls the upsell pattern fraudulent.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://compute.cheap/models/deepseek-v4-1-flash"&gt;Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 455 pts)&lt;/span&gt;&lt;br&gt;compute.cheap listing for an uncensored DeepSeek v4.1 Flash endpoint claiming 812 tokens/s at the lowest price.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"&gt;The wastefulness of tech&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 441 pts)&lt;/span&gt;&lt;br&gt;Essay on tech's buy-consume-dispose wastefulness.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://quin.fyi/posts/what-code-looks-like.html"&gt;What code looks like when you're blind&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 398 pts)&lt;/span&gt;&lt;br&gt;A blind developer describes how they perceive and work with code.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"&gt;1Password to stop using Linux devices after fake job interview led to breach&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 19 · 388 pts)&lt;/span&gt;&lt;br&gt;The Register: 1Password will ditch corporate Linux devices after a bogus job interview led to its November breach (BleepingComputer covered the breach attribution Dec 18).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-19.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
