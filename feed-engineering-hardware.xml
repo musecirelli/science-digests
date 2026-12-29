@@ -4,8 +4,22 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-27T12:00:00Z</updated>
+<updated>2026-12-28T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Memfault / nRF Cloud — Reminder regarding nRF Cloud email communications</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-28.html#issue-memfault-dec-28"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-28.html#issue-memfault-dec-28</id>
+<published>2026-12-28T12:00:05Z</published>
+<updated>2026-12-28T12:00:05Z</updated>
+<category term="Engineering/Hardware"/>
+<content type="html">&lt;p id="admin-notice-only"&gt;&lt;strong&gt;Admin notice only.&lt;/strong&gt; This is purely an administrative reminder with no substantive technical content: nRF Cloud (previously Memfault) email communications move to the nordicsemi.com domain — the preview line says December 31, 2026, while the body says beginning December 21, 2026 — and future mail will focus on nRF Cloud services, device management and related Nordic Semiconductor products.&lt;/p&gt;
+&lt;p id="no-action-required"&gt;&lt;strong&gt;No action required.&lt;/strong&gt; Subscribers who wish to keep receiving the mail need do nothing; opt-out and preference links are provided, and Nordic Semiconductor's privacy notice governs the personal data.&lt;/p&gt;
+&lt;p id="notable-stories-6"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Reminder regarding nRF Cloud email communications&lt;/strong&gt; &amp;mdash; Admin notice: mail moves to nordicsemi.com domain; no technical content.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://memfault.com/"&gt;Memfault / nRF Cloud&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-28.html#full-memfault-dec-28"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>IEEE Spectrum — Tech Alert: The Rise of China’s Memory-Chip Makers</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-ieee-spectrum-dec-24"/>

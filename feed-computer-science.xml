@@ -4,8 +4,41 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-27T12:00:00Z</updated>
+<updated>2026-12-28T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Nvidia frontier models 🧠, Amazon agent deals 🤝, end of software era 👋</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-28.html#issue-tldr-dec-28"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-28.html#issue-tldr-dec-28</id>
+<published>2026-12-28T12:00:04Z</published>
+<updated>2026-12-28T12:00:04Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="nvidia-frontier-models"&gt;&lt;strong&gt;Nvidia frontier models.&lt;/strong&gt; Nvidia plans to develop its own frontier AI models while retaining ownership of its AI hardware and renting it out wherever there are concerns about ultimate use. It aims to offer open foundation models close to leading proprietary LLMs, tunable for specialized applications — putting it in direct competition with its largest customers and potentially making it a major recipient of recurring revenue.&lt;/p&gt;
+&lt;p id="amazon-agent-shopping-deals"&gt;&lt;strong&gt;Amazon agent shopping deals.&lt;/strong&gt; Amazon is in talks to connect its store to AI agents built by Meta and OpenAI, with no agreement announced yet. The talks center on data collection, fees, and advertising; Amazon&amp;#x27;s deal with Instinct — agent recommendations while Amazon keeps the customer account and checkout — shows the terms it has accepted so far.&lt;/p&gt;
+&lt;p id="ai-biology-eventually"&gt;&lt;strong&gt;AI biology, eventually.&lt;/strong&gt; Frontier labs are pouring billions into biology research, and AI will deliver real change, but it will take time: better measurement technologies and more data are required to unlock AI&amp;#x27;s full potential for biology. The essay argues AGI will eventually churn out breakthrough drugs at the rate it has been solving longstanding mathematical problems.&lt;/p&gt;
+&lt;p id="a-golden-age-for-the-living"&gt;&lt;strong&gt;A golden age for the living.&lt;/strong&gt; Historians may call this the golden age of AI, but many people feel they are living in dark times. The argument: aim to improve the lives of people here now, measure progress by outcomes, keep authority with people, build institutions that learn, and collaborate across borders — a golden age only feels golden to people who have agency in it.&lt;/p&gt;
+&lt;p id="cognitive-adaptive-uis"&gt;&lt;strong&gt;Cognitive-adaptive UIs.&lt;/strong&gt; Cognitive-Adaptive UIs infer a user&amp;#x27;s current cognitive mode from subtle browser behavioral signals and pair that with AI to adapt the interface across interactions. They fit multi-screen, high-consideration web apps where users shift between casual browsing and careful verification; a fixed, muscle-memory layout is almost always better for focused single-purpose utilities.&lt;/p&gt;
+&lt;p id="still-hire-human-engineers"&gt;&lt;strong&gt;Still hire human engineers.&lt;/strong&gt; LLMs still aren&amp;#x27;t ready to completely replace human engineers, even ones that can prove hard theorems. An agent in a competent engineer&amp;#x27;s hands performs very differently than in a non-technical person&amp;#x27;s, models still can&amp;#x27;t be trusted to come up with new ideas, and removing expert humans lets their strange behaviors persist and magnify.&lt;/p&gt;
+&lt;p id="end-of-an-era-for-software"&gt;&lt;strong&gt;End of an era for software.&lt;/strong&gt; Traditional software is about to collapse, with creative projects like games — where taste, storytelling, and audience matter — as the last bastion. It is no longer safe to share what you&amp;#x27;re working on ahead of time, as competitors use AI to scrape whole product categories; surviving the &amp;#x27;softwarepocalypse&amp;#x27; means planning bigger and building a new skill set.&lt;/p&gt;
+&lt;p id="going-slow-vs-going-fast"&gt;&lt;strong&gt;Going slow vs going fast.&lt;/strong&gt; Going fast is the default everywhere, but some of life&amp;#x27;s most fruitful periods come from slowing down and learning things without immediate benefit, exploring out of curiosity. Once committed to a decision, go fast — but go slow between the chapters of your life.&lt;/p&gt;
+&lt;p id="quick-links-2"&gt;&lt;strong&gt;Quick links.&lt;/strong&gt; 25 things AI won&amp;#x27;t do in 2027 (singularity-is-near claims are a bubble); &amp;#x27;Endings and Beginnings&amp;#x27; on profound changes in software engineering; Fabric, a protocol for malleable software built and changed with friends and agents; a billionaire-to-broke thread on living by your own standards; and an indie-hacking &amp;#x27;end of an era&amp;#x27; piece on grabbing cash before AI destroys each category.&lt;/p&gt;
+&lt;p id="notable-stories-5"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"&gt;Nvidia plans to become a frontier model company&lt;/a&gt; &amp;mdash; Open foundation models plus rented hardware, rivaling top customers.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.thekeyword.co/news/amazon-meta-openai-agent-talks"&gt;Amazon Is Discussing AI Shopping Deals With Meta and OpenAI&lt;/a&gt; &amp;mdash; Data, fees, and ads are the sticking points; Instinct deal sets the template.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://centuryofbio.com/p/what-if"&gt;What If Everything Goes Right?&lt;/a&gt; &amp;mdash; AI biology needs better measurement and data before drug breakthroughs.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://snscratchpad.com/posts/a-golden-age-for-the-living/"&gt;A Golden Age for the Living&lt;/a&gt; &amp;mdash; Measure progress by outcomes and agency, not future marvels.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2/"&gt;Cognitive-Adaptive UIs&lt;/a&gt; &amp;mdash; Infer cognitive mode from browser signals; best for high-consideration apps.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/"&gt;Managers, here's why you should still hire human engineers&lt;/a&gt; &amp;mdash; Agents amplify competent engineers; models still do strange things.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"&gt;End Of An Era&lt;/a&gt; &amp;mdash; Traditional software collapsing; games/taste as last bastion.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.il.moi/going-slow-vs-going-fast/"&gt;Going slow vs going fast&lt;/a&gt; &amp;mdash; Go slow between life chapters, fast once committed.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027"&gt;25 Things AI won't do in 2027&lt;/a&gt; &amp;mdash; Quick link: singularity-near claims are a bubble.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"&gt;Endings and Beginnings&lt;/a&gt; &amp;mdash; Quick link: profound changes in software engineering.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://stevekrouse.com/fabric"&gt;Fabric&lt;/a&gt; &amp;mdash; Quick link: protocol for malleable software with friends and agents.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://threadreaderapp.com/thread/2136994379936256395.html"&gt;From Billionaire, To Broke&lt;/a&gt; &amp;mdash; Quick link: live by your own standards, not others' scoring.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.coryzue.com/writing/the-end-of-an-era/"&gt;The end of an era&lt;/a&gt; &amp;mdash; Quick link: indie hacking as trend-and-grab before AI destroys the category.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-28.html#full-tldr-dec-28"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Nvidia supply glut 📉, custom AI fonts 🅰, proving browser specs 🧑‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-25.html#issue-tldr-dec-25"/>

@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-27T12:00:00Z</updated>
+<updated>2026-12-28T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Dec 28</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-28.html#rss-bleepingcomputer-news-stories-published-dec-28"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-28.html#rss-bleepingcomputer-news-stories-published-dec-28</id>
+<published>2026-12-28T12:00:13Z</published>
+<updated>2026-12-28T12:00:13Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"&gt;HaloPSA urges self-hosted users to go offline amid zero-day attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers after exploit code became publicly available; HaloPSA urges self-hosted users to take systems offline.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"&gt;Blackboard confirms security breach behind global LMS outage&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;Blackboard confirmed it took its Learning Management System offline after a security breach impacting some customer environments, behind the global LMS outage.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"&gt;Japan suspends some online services after My Number Portal breach&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;Japan's Digital Agency disclosed unauthorized access to government application systems potentially exposing data of 300,000 people, and suspended some online services.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"&gt;Mistral AI discloses breach, asks users to rotate credentials&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;Mistral AI notified customers that attackers accessed their Vibe sandboxes in early November and asked users to rotate credentials.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"&gt;Anthropic removes Claude app system scanner after privacy backlash&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;Anthropic disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered the extensive data-collection module called Umber Finch.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-28.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — stories Dec 28 (snapshot Dec 29 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-28.html#rss-hacker-news-front-page-100-points-stories-dec-28-snapshot-dec-29-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-28.html#rss-hacker-news-front-page-100-points-stories-dec-28-snapshot-dec-29-morning</id>
+<published>2026-12-28T12:00:14Z</published>
+<updated>2026-12-28T12:00:14Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51083345"&gt;I'm Exhausted&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;2063 pts — A developer with 15 years in software writes about exhaustion amid rapid AI-driven change in how the work is done, while doubting AI alone is to blame.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/centendwiz/status/2137249654743941211"&gt;Anthropic is stealing researchers' work and banning their accounts?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;1993 pts — Viral post accusing Anthropic of appropriating researchers' work and banning their accounts, fueling the day's anti-Anthropic backlash.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://de-claude.net/"&gt;Time to DeClaude&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;1794 pts — DeClaude, a community site calling on users to cancel Claude and move elsewhere, tracking account bans, policy changes, and alternatives.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"&gt;US launches airstrikes on Cuba&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;1099 pts — AP reports the US launched airstrikes on Cuba on Dec 28.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LayoutXML/Umber-Finch-check"&gt;Check if Claude Desktop's hidden device check ran on your computer&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;998 pts — GitHub tool to check whether Claude Desktop's hidden Umber Finch device check was installed and ran on your machine.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"&gt;U.S. has launched military strike on Cuba&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;894 pts — NYT live coverage of the US military strike on Cuba.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/fournarin/claymation"&gt;Claymation with Three.js&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;875 pts — Draw something and it comes alive in clay: a stop-motion clay kit for Three.js, with a skill for coding agents.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"&gt;Linux man-pages are no longer maintained due to lack of funding&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;857 pts — The Linux man-pages project is no longer maintained for lack of funding, per a mailing-list message mirrored at LWN.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"&gt;Removing a fraud prevention test from Claude&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;765 pts — Anthropic's support article on removing the fraud-prevention device test from Claude Desktop.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"&gt;The Mind of a DeepSeek Engineer&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 28)&lt;/span&gt;&lt;br&gt;689 pts — DeepSeek kernel engineer Liu Shengyu's year-end essay on the China-US AI race, open vs closed models, and a summer that already feels like a lost golden age.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-28.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — news stories published Dec 27</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-27.html#rss-bleepingcomputer-news-stories-published-dec-27"/>
@@ -254,39 +291,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/"&gt;There's currently no reason to use Fable 5.2 or Opus 5.5&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 646 pts)&lt;/span&gt;&lt;br&gt;Argument that current Anthropic model tiers are dominated on price/performance by alternatives.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — 2 news stories published Dec 20 (quiet Sunday)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss-bleepingcomputer-2-news-stories-published-dec-20-quiet-sunday"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-20.html#rss-bleepingcomputer-2-news-stories-published-dec-20-quiet-sunday</id>
-<published>2026-12-20T12:00:03Z</published>
-<updated>2026-12-20T12:00:03Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"&gt;Critical Keycloak flaw reportedly exploited to hijack accounts&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20)&lt;/span&gt;&lt;br&gt;A critical Keycloak authentication-bypass flaw (CVE-2026-127227, CVSS 9.6) in external identity-brokering setups is reportedly being exploited, letting attackers take over accounts — including administrators' — without passwords or MFA; incident responders are investigating suspected attacks, but Keycloak logging limits prevent conclusive confirmation, and a public PoC exists. Fixed upstream in Keycloak 26.8.3 (disclosed Dec 15).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"&gt;Hacker sentenced for Russian-backed attacks on U.S. energy sector&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20)&lt;/span&gt;&lt;br&gt;A hacker was sentenced to 100 months in prison for working with a Russian state-sponsored group to breach and disrupt systems at U.S. oil and gas infrastructure facilities.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 21 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-21-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-20.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-21-morning</id>
-<published>2026-12-20T12:00:04Z</published>
-<updated>2026-12-20T12:00:04Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LEXUGE/robotic"&gt;Block Anthropic traffic from your websites&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 1579 pts)&lt;/span&gt;&lt;br&gt;LEXUGE/robotic packages Anthropic's ASNs, published crawler IPs, and service ranges into nftables and Cloudflare WAF blocklists so site owners can block Anthropic's traffic in protest of its research restrictions.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://verne.sh/goodbye-anthropic/"&gt;Goodbye, Anthropic&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 1461 pts)&lt;/span&gt;&lt;br&gt;A Claude power user who spent $5,945.90 since March 2024 cancels all Claude subscriptions, exports his data, and deletes the app over Anthropic's new safeguards blocking LLM research.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"&gt;It's already too late&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 828 pts)&lt;/span&gt;&lt;br&gt;George Hotz argues Anthropic's research limits are outrage-driven theater and that AI is driving the cost of everything digital to zero, ending intellectual property and IP-heavy businesses — Anthropic included.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://paul.koeck.dev/writeups/gemini-chat-titles"&gt;I got a live feed of everyone's Gemini chat titles&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 794 pts)&lt;/span&gt;&lt;br&gt;Researcher Paul Koeck found Gemini's per-user task notifications were marked public in Google's Punctual pub/sub service, so dropping the user-ID filter streamed other users' generated chat titles live, even signed out; Google fixed it Nov 19 and paid a $31,337 bounty.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;Cloudflare blocks users who try to avoid being fingerprinted&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 747 pts)&lt;/span&gt;&lt;br&gt;Screenshot post showing Cloudflare blocking users who attempt to avoid browser fingerprinting.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50977627"&gt;Ask HN: What are your predictions for 2027?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 633 pts)&lt;/span&gt;&lt;br&gt;Annual predictions thread; 1,293 comments as of query time.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://danclark.org/blog/anthropic-verified-ai-guardrails"&gt;Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 569 pts)&lt;/span&gt;&lt;br&gt;Strategy assessment arguing Anthropic is moving from 'trust us, our AI is safe' to building laws, auditors, and zero-knowledge-proof tooling (FlashProve) so safety claims can be independently verified — potentially a regulatory moat.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://colinhacks.com/essays/typescript-content-mappers"&gt;TypeScript's new Content Mapper API is a big deal&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 565 pts)&lt;/span&gt;&lt;br&gt;Colin McDonnell on TypeScript 7.1 Content Mappers: a first-party compiler plugin system (JSON-RPC over stdio) letting tsc and editors type-check imported .sql, .vue, .graphql, .toml and other non-TS files without codegen watchers or wrapper compilers.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"&gt;Anthropic to block Claude from being used to pretrain new AI models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 553 pts)&lt;/span&gt;&lt;br&gt;CNBC report on Anthropic's Dec 18 announcement that its next Opus model will refuse LLM-pretraining work (data, tokenizers, architectures, optimizers, scaling) for public users while internal research models stay unrestricted.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/hanoverr56/status/2134663585133412667"&gt;Anthropic's developer backlash has officially broken a GitHub record&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 20 · 529 pts)&lt;/span&gt;&lt;br&gt;X post reporting that a protest PR deleting all 13,271,239 lines of Anthropic's new Rattle language repo became the most-reacted-to PR in GitHub history (8,000+ reactions, 1,000+ comments).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-20.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
