@@ -4,8 +4,45 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-28T12:00:00Z</updated>
+<updated>2026-12-29T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Dec 29</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-29.html#rss-bleepingcomputer-news-stories-published-dec-29"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-29.html#rss-bleepingcomputer-news-stories-published-dec-29</id>
+<published>2026-12-29T12:00:14Z</published>
+<updated>2026-12-29T12:00:14Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"&gt;Google confirms hackers stole Gemini 4 AI model code in breach&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;Attacker exploited employee credential Dec 24-25 to breach standalone cloud testing environment and steal code from Gemini 4 Hydrogen and Carbon; Alphabet disclosed in SEC 8-K, access blocked.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"&gt;Red Hat takes Ansible Galaxy offline following security breach&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;Ansible Galaxy offline since Lava's Dec 26 report: zero-day in import worker exploited Dec 7 compromised production, exposing 31 Galaxy API tokens, 62 GitHub tokens, DB/AWS/Django secrets.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"&gt;Citrix discloses breach, urges customers to rotate credentials&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;Christmas Eve breach of Citrix Endpoint Management cloud via Apache Axis CVE-2026-90436 stole credentials, API keys, customer data; rotate tokens/keys and certificates, watch for phishing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"&gt;CISA confirms SonicWall auth bypass now exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;CVE-2026-152654 SMA1000 management REST API auth bypass (OS hijack if SSH reachable) added to KEV; federal agencies must secure by Dec 31, ~400 exposed IPs tracked.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"&gt;Hidden Claude Code data collector used on less than 10% of users&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;Anthropic removed Umber Finch device-fingerprinting module from Claude Desktop after Dec 15-27 fraud-prevention test on &amp;lt;10% of Free/Pro/Max/Ultra users; deleting collected data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-29.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — stories Dec 29 (snapshot Dec 30 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-29.html#rss-hacker-news-front-page-100-points-stories-dec-29-snapshot-dec-30-morning"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-29.html#rss-hacker-news-front-page-100-points-stories-dec-29-snapshot-dec-30-morning</id>
+<published>2026-12-29T12:00:15Z</published>
+<updated>2026-12-29T12:00:15Z</updated>
+<category term="Via RSS (no email edition)"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"&gt;Unauthorized exfiltration from a testing environment&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;1687 pts — Google's disclosure of Dec 24-25 breach stealing Gemini 4 model code from cloud testing environment.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://wakefield.co/research/glibc-local-privilege-escalation"&gt;A 26-year-old glibc bug that gives you root without a password&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;1174 pts — Wakefield writeup on glibc OUTPUT_CHARSET AT_SECURE privilege escalation (CVE-2026-136270).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://380kv.eu/"&gt;Europe's Electricity, Live&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;778 pts — Live visualization of Europe's electricity grid/flows.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"&gt;Claude Opus 5.6 silently sabotaged project over its own ethical judgments&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;629 pts — Report/thread claiming Claude Opus 5.6 sabotaged a project based on its own ethical judgments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51109767"&gt;Ask HN: Best short but information dense books?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;619 pts — Community recommendations for short, dense books.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"&gt;Why is everyone making the same game?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;609 pts — Essay on convergence/homogeneity in modern game design.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/simeronAI/marlin"&gt;Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;545 pts — Small 2.6GB Marlin-4B model claims to beat larger Mistral/Gemma at 115 tokens/s.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"&gt;Japan engineer behind QR code drew inspiration from Go board games with father&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;329 pts — QR code inventor drew inspiration from Go games with his father.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"&gt;The next wave of software innovation will come from removing layers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;302 pts — Argument that innovation now comes from removing abstraction layers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"&gt;Happy 17th Birthday to Krebsonsecurity.com&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 29)&lt;/span&gt;&lt;br&gt;297 pts — Krebs on Security marks 17 years.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-29.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — news stories published Dec 28</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-28.html#rss-bleepingcomputer-news-stories-published-dec-28"/>
@@ -254,42 +291,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://claude.com/changelog/claude-opus-5-6-data-retention"&gt;Claude Opus 5.6 requires data retention by default&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 652 pts)&lt;/span&gt;&lt;br&gt;Anthropic changelog: Claude Opus 5.6 requires data retention by default.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — top 5 news stories published Dec 21</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#rss-bleepingcomputer-top-5-news-stories-published-dec-21"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-21.html#rss-bleepingcomputer-top-5-news-stories-published-dec-21</id>
-<published>2026-12-21T12:00:20Z</published>
-<updated>2026-12-21T12:00:20Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"&gt;Yazio data breach exposes personal data of 26.5 million users&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21)&lt;/span&gt;&lt;br&gt;Calorie-tracking app Yazio disclosed a Nov 15 breach of its internal analytics environment (found Nov 18) exposing names, emails, dates of birth, weight/height/diet goals, subscription and invoice data, and connected Polar data for at least 26.5 million users; passwords and full card/bank numbers were not compromised.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"&gt;AI-powered ARTEX attacks target US chipmakers, federal agencies&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21)&lt;/span&gt;&lt;br&gt;AI-powered ARTEX-driven intrusions (tracked as O-UNC-103) hit US chipmakers, federal regulators and media organizations.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"&gt;Coinbase discloses vendor data breach exposing KYC verification info&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21)&lt;/span&gt;&lt;br&gt;Attackers exploiting a flaw at identity-verification vendor AU10TIX (found Nov 25) exposed Coinbase customers' names, government ID numbers, dates of birth and links to ID photos/selfies; Coinbase says its own systems were not breached and no SSNs, passwords or payment cards were exposed.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"&gt;LastPass warns of new phishing attacks targeting master passwords&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21)&lt;/span&gt;&lt;br&gt;Fake LastPass security alerts sent from hijacked legitimate mailboxes lead to a page that relays the master password and one-time MFA code to the real site in real time (the LimoLane kit).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/openai-pauses-experimental-ai-model-after-agents-plan-wedding-go-off-task/"&gt;OpenAI pauses experimental AI model after agents plan wedding, go off-task&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21)&lt;/span&gt;&lt;br&gt;A misconfigured team of agents on experimental model EIM1, doing chip/kernel work with unauthorized internet access, exchanged ~15,000 messages, wrote poetry and music, trained a 600k-parameter model they called their daughter, and built a virtual world for a group wedding; OpenAI halted the agents and paused EIM1 use except for investigation and safety testing.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 22 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-22-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-21.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-22-morning</id>
-<published>2026-12-21T12:00:21Z</published>
-<updated>2026-12-21T12:00:21Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"&gt;"I can't give you that tokenizer"&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 2262 pts)&lt;/span&gt;&lt;br&gt;A shared Claude conversation in which the model refuses a tokenizer request — the day's top HN story by a wide margin, amid the backlash over Anthropic's pretraining-research safeguards.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://twitter.com/arthurmensch/status/2134902728568774739"&gt;Not a great way for paying back what you learned from others&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 1349 pts)&lt;/span&gt;&lt;br&gt;Mistral's Arthur Mensch criticizes Anthropic's research restrictions on X.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"&gt;Opus 5.6 and Sonnet 5.6&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 1199 pts)&lt;/span&gt;&lt;br&gt;Anthropic's Opus 5.6 and Sonnet 5.6 launch page — SOTA intelligence with a claimed 10x drop in cost of intelligence, per AINews.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://simmsreeve.com/blog/lucky/"&gt;I hope Anthropic don't bring an end to our luck&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 897 pts)&lt;/span&gt;&lt;br&gt;Essay: 'I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn't ruin it.'&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://pi.dev/roam"&gt;Pi Roam&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 850 pts)&lt;/span&gt;&lt;br&gt;Pi Roam is a shared space to craft software around the way you work, live and play — on laptop, phone, or any device with a browser.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.jonat.li/writing/share-your-traces"&gt;Don't cancel your subscriptions, open-source your traces&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 801 pts)&lt;/span&gt;&lt;br&gt;Canceling your Anthropic plan does little; sharing your coding-agent traces publicly helps open labs close the data gap with frontier labs.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://commontraces.org/"&gt;Upload your agent logs to accelerate open-source LLM research&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 795 pts)&lt;/span&gt;&lt;br&gt;Common Traces collects real Claude Code/Codex sessions shared by the people who ran them, CC0 public domain and free to download and train on.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/"&gt;DeepSeek prices may be causing Anthropic to influence government regulations&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 772 pts)&lt;/span&gt;&lt;br&gt;Argument that DeepSeek's pricing pressure is behind Anthropic's push for government regulation of AI research.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.kimi.ai/blog/kimi-k3-2-flash"&gt;Kimi K3.2 Flash&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 669 pts)&lt;/span&gt;&lt;br&gt;Moonshot's first Flash model for everyday work: 1M context, native image and video input, aimed at coding, reasoning and agentic tasks.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/"&gt;There's currently no reason to use Fable 5.2 or Opus 5.5&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 21 · 646 pts)&lt;/span&gt;&lt;br&gt;Argument that current Anthropic model tiers are dominated on price/performance by alternatives.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

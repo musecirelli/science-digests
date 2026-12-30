@@ -4,8 +4,91 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-security.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-security.xml</id>
-<updated>2026-12-28T12:00:00Z</updated>
+<updated>2026-12-29T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Krebs on Security — [Krebs on Security] Happy 17th Birthday to KrebsOnSecurity.com</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-29.html#issue-krebs-dec-29"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-29.html#issue-krebs-dec-29</id>
+<published>2026-12-29T12:00:10Z</published>
+<updated>2026-12-29T12:00:10Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="17th-anniversary"&gt;&lt;strong&gt;17th anniversary.&lt;/strong&gt; KrebsOnSecurity marked its 17th anniversary on Dec. 29, with Brian Krebs thanking readers after a tumultuous year that, in his words, ceaselessly tested nearly everything learned about security. Despite publishing far fewer stories than ever before, the blog attracted a record number of readers in 2026.&lt;/p&gt;
+&lt;p id="notable-stories-11"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"&gt;Happy 17th Birthday to KrebsOnSecurity.com&lt;/a&gt; &amp;mdash; 17th anniversary post; record readership in 2026 despite fewer stories.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://krebsonsecurity.com/"&gt;Krebs on Security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-29.html#full-krebs-dec-29"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>CISA — CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-29.html#issue-cisa-kev-dec-29"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-29.html#issue-cisa-kev-dec-29</id>
+<published>2026-12-29T12:00:11Z</published>
+<updated>2026-12-29T12:00:11Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="four-kev-additions"&gt;&lt;strong&gt;Four KEV additions.&lt;/strong&gt; CISA added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog on Dec. 29, based on evidence of active exploitation, warning that such flaws are a frequent attack vector and pose significant risks to the federal enterprise.&lt;/p&gt;
+&lt;p id="cve-2020-15175-teclib-glpi"&gt;&lt;strong&gt;CVE-2020-15175 — Teclib GLPI.&lt;/strong&gt; A Files or Directories Accessible to External Parties vulnerability in Teclib GLPI was added to the catalog.&lt;/p&gt;
+&lt;p id="cve-2026-52728-pluginsglpi-genericobject"&gt;&lt;strong&gt;CVE-2026-52728 — pluginsGLPI GenericObject.&lt;/strong&gt; An Improper Control of Generation of Code vulnerability in the pluginsGLPI GenericObject plugin was added.&lt;/p&gt;
+&lt;p id="cve-2026-149358-carel-boss-supervisors"&gt;&lt;strong&gt;CVE-2026-149358 — CAREL boss Supervisors.&lt;/strong&gt; A Use of Weak Credentials vulnerability in CAREL boss Supervisors was added.&lt;/p&gt;
+&lt;p id="cve-2026-161211-validator-nu-validator"&gt;&lt;strong&gt;CVE-2026-161211 — Validator Nu.Validator.&lt;/strong&gt; An Improper Control of Generation of Code vulnerability in Validator Nu.Validator was added.&lt;/p&gt;
+&lt;p id="bod-26-04-context"&gt;&lt;strong&gt;BOD 26-04 context.&lt;/strong&gt; CISA cited Binding Operational Directive 26-04, which requires Federal Civilian Executive Branch agencies to prioritize rapid remediation of high-risk KEV vulnerabilities on publicly exposed assets that grant total control post-exploitation, defer lower-risk flaws, and check whether systems were compromised before patching; CISA encourages all organizations to adopt the same risk-based approach.&lt;/p&gt;
+&lt;p id="notable-stories-12"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2020-15175"&gt;CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability&lt;/a&gt; &amp;mdash; Actively exploited; added to KEV Dec. 29.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-52728"&gt;CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability&lt;/a&gt; &amp;mdash; Actively exploited; added to KEV Dec. 29.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-149358"&gt;CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability&lt;/a&gt; &amp;mdash; Weak credentials; actively exploited, added to KEV Dec. 29.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-161211"&gt;CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability&lt;/a&gt; &amp;mdash; Actively exploited; added to KEV Dec. 29.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/"&gt;CISA&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-29.html#full-cisa-kev-dec-29"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>NIST — Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-29.html#issue-nist-dec-29"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-29.html#issue-nist-dec-29</id>
+<published>2026-12-29T12:00:12Z</published>
+<updated>2026-12-29T12:00:12Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="nist-sp-1800-41-finalized"&gt;&lt;strong&gt;NIST SP 1800-41 finalized.&lt;/strong&gt; The NIST National Cybersecurity Center of Excellence (NCCoE) released the final version of Special Publication 1800-41, &lt;em&gt;Responding to and Recovering from a Cyber Attack: Cybersecurity for the Manufacturing Sector&lt;/em&gt;, a practice guide showing how manufacturers can use commercial technologies and best practices to respond to cyber operations and minimize operational disruptions.&lt;/p&gt;
+&lt;p id="why-manufacturing-ot-is-exposed"&gt;&lt;strong&gt;Why manufacturing OT is exposed.&lt;/strong&gt; Industrial Control Systems operating manufacturing environments are critical to the supply chain, and as Operational Technology systems become more interconnected with IT networks, manufacturers face greater exposure that puts factory operations, safety, and property at risk.&lt;/p&gt;
+&lt;p id="how-the-guide-was-built"&gt;&lt;strong&gt;How the guide was built.&lt;/strong&gt; Working with 11 industry collaborators specializing in response and recovery, NCCoE demonstrated cybersecurity technologies in an emulated manufacturing environment; the guide includes reference architectures and describes three functional response and recovery scenarios.&lt;/p&gt;
+&lt;p id="what-it-covers"&gt;&lt;strong&gt;What it covers.&lt;/strong&gt; The guide aims to help manufacturers understand how cyber incidents affect operations and safety, strengthen incident response and recovery with practical standards-based workflows, and reduce downtime and restore operations using commercially available technologies and backups.&lt;/p&gt;
+&lt;p id="notable-stories-13"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nccoe.nist.gov/manufacturing/responding-and-recovering-cyber-attack"&gt;Responding to and Recovering from a Cyber Attack: Cybersecurity for the Manufacturing Sector (NIST SP 1800-41)&lt;/a&gt; &amp;mdash; Final NCCoE practice guide with reference architectures and three response/recovery scenarios.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;NIST&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-29.html#full-nist-dec-29"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Openwall oss-security — 14 posts Dec 29 — ConfusedTCP Linux kernel RCE, Mojolicious 69 CVEs, musl, rsyslog, OpenSSL</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-29.html#issue-oss-security-dec-29"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-29.html#issue-oss-security-dec-29</id>
+<published>2026-12-29T12:00:13Z</published>
+<updated>2026-12-29T12:00:13Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="14-posts-dec-29"&gt;&lt;strong&gt;14 posts Dec 29.&lt;/strong&gt; 5 reached the mailbox (all in Spam); 9 were recovered from the Openwall archive. Notable disclosures below; every post is linked in the story list.&lt;/p&gt;
+&lt;p id="cve-2026-157840-confusedtcp-linux-remote-kernel-memory"&gt;&lt;strong&gt;CVE-2026-157840 &amp;quot;ConfusedTCP&amp;quot;: Linux remote kernel memory corruption on default configurat.&lt;/strong&gt; Remote unauthenticated flaw in Linux IP/TCP stack (dual IPv4/IPv6 servers) allows OOB read used as pointer increment; remote panic on production, RCE in lab. Fixed in 7.4 / 7.3.11 / 6.18.71; no 6.12/6.6/6.1 stable patch as of Dec 29, iptables/sysctl mitigations given.&lt;/p&gt;
+&lt;p id="mojolicious-for-perl-69-cves"&gt;&lt;strong&gt;Mojolicious for Perl (69 CVEs).&lt;/strong&gt; 69 CVEs in Mojolicious Perl web framework (pre-9.56/9.55/9.51), incl. memory exhaustion via decompressed/nested multipart, header injection, static-file path bypass, proxy credential leak on redirect/tunnel reuse, and cookie/URL parsing flaws.&lt;/p&gt;
+&lt;p id="ove-20261229-0001-musl-libc-elevation-from-cap-net-admin-to"&gt;&lt;strong&gt;OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes .&lt;/strong&gt; musl netlink backend for if_nameindex/getifaddrs trusts netlink data; a CAP_NET_ADMIN process can forge packets to clobber memory / gain code execution in calling processes. Affects 1.1.4-1.2.6; patch rejects non-kernel/oversized packets.&lt;/p&gt;
+&lt;p id="rsyslog-5-security-advisories-published-2026-12-29"&gt;&lt;strong&gt;rsyslog: 5 security advisories published 2026-12-29.&lt;/strong&gt; Five rsyslog advisories; lead GHSA-wff6-g33m-whhp: closed imdtls DTLS sessions stay open, spinning a full CPU core and locking out new clients (CVSS 7.5, non-default module).&lt;/p&gt;
+&lt;p id="openssl-4-low-severity-fixes-merged-publicly"&gt;&lt;strong&gt;OpenSSL: 4 Low severity fixes merged publicly.&lt;/strong&gt; Four Low-severity OpenSSL fixes merged publicly, releases scheduled Jan 26 2027; incl. CVE-2026-72896 CCM nonce truncation after post-key parameter changes (two-time-pad risk, not reachable via TLS).&lt;/p&gt;
+&lt;p id="re-musl-cve-2026-107891-musl-libc-multiple-integer-overflow"&gt;&lt;strong&gt;Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly lead.&lt;/strong&gt; Original fix for CVE-2026-107891 (regcomp integer overflows) was incomplete; attached follow-up patch closes remaining overflow avenues.&lt;/p&gt;
+&lt;p id="also-disclosed"&gt;&lt;strong&gt;Also disclosed.&lt;/strong&gt; Multiple terminal emulators: Kitty Graphics protocol size/existence oracle — Kitty graphics protocol file-based image display (t=f/t=t/t=s) in kitty, wezterm, ghostty acts as file existence/size oracle (demo via ssh hoopsnake.rya.nc), leaking e.g. browsing history; recommends restricting to inline t=d only. Re: The GNU C Library security advisories update for 2026-12-08 — Pointer to Wakefield writeup on GLIBC-SA-2026-0033 / CVE-2026-136270: unsanitized OUTPUT_CHARSET passed to AT_SECURE (setuid) programs enables local privilege escalation (glibc 2.2-2.44, CVSS 7.8). IO-Socket-SSL versions before 2.100 for Perl (3 CVEs) — 3 CVEs pre-2.100: memory leak on TLS handshake error in start_SSL, OCSP requests to arbitrary URLs via out-of-chain certs (SSL_OCSP_FULL_CHAIN), and memory exhaustion via unlimited OCSP responses. Upgrade to 2.100. CVE-2026-161366: MIME::Lite versions from 3.039 before 3.040 for Perl send mail  — Without Mail::Address, MIME::Lite&amp;#x27;s parser ends quoted display name at escaped quote, so attacker address hidden in display name receives mail meant for victim (incomplete fix for CVE-2026-118509). Upgrade to 3.040. DateTime versions before 1.69 for Perl (2 CVEs) — CVE-2026-161367 CPU exhaustion via per-day leap-second loop when adding/subtracting large seconds; CVE-2026-161368 wrong dates/OOB read via integer overflow for very large years. Upgrade to 1.69. CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds wh — Audio::Scan pre-1.15 scans APE tag keys/values without bounds checks; crafted audio file causes OOB read/crash. Upgrade to 1.15. CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value  — NaN key compares undef with &amp;lt;=&amp;gt;, treated as in-range, so attacker can read/replace arbitrary range value. No fixed release; apply patch or validate numeric keys. Re: CVE-2026-157840 &amp;quot;ConfusedTCP&amp;quot;: Linux remote kernel memory corruption on defa — Correction: web archive mangled the iptables mitigation rule (mistook part for email); use correct command at agus.red/ConfusedTCP#mitigation, do not copy from archive.&lt;/p&gt;
+&lt;p id="notable-stories-14"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/9"&gt;CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4&lt;/a&gt; &amp;mdash; Remote unauthenticated flaw in Linux IP/TCP stack (dual IPv4/IPv6 servers) allows OOB read used as pointer increment; remote panic on produc&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/4"&gt;Mojolicious for Perl (69 CVEs)&lt;/a&gt; &amp;mdash; 69 CVEs in Mojolicious Perl web framework (pre-9.56/9.55/9.51), incl. memory exhaustion via decompressed/nested multipart, header injection,&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/3"&gt;OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs&lt;/a&gt; &amp;mdash; musl netlink backend for if_nameindex/getifaddrs trusts netlink data; a CAP_NET_ADMIN process can forge packets to clobber memory / gain cod&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/6"&gt;rsyslog: 5 security advisories published 2026-12-29&lt;/a&gt; &amp;mdash; Five rsyslog advisories; lead GHSA-wff6-g33m-whhp: closed imdtls DTLS sessions stay open, spinning a full CPU core and locking out new clien&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/10"&gt;OpenSSL: 4 Low severity fixes merged publicly&lt;/a&gt; &amp;mdash; Four Low-severity OpenSSL fixes merged publicly, releases scheduled Jan 26 2027; incl. CVE-2026-72896 CCM nonce truncation after post-key pa&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/2"&gt;Re: [musl] CVE-2026-107891: musl libc: multiple integer overflow in regcomp, possibly leading to incorrect allocation sizes and out-of-bounds heap writes&lt;/a&gt; &amp;mdash; Original fix for CVE-2026-107891 (regcomp integer overflows) was incomplete; attached follow-up patch closes remaining overflow avenues.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/4"&gt;Multiple terminal emulators: Kitty Graphics protocol size/existence oracle&lt;/a&gt; &amp;mdash; Kitty graphics protocol file-based image display (t=f/t=t/t=s) in kitty, wezterm, ghostty acts as file existence/size oracle (demo via ssh h&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/12"&gt;Re: The GNU C Library security advisories update for 2026-12-08&lt;/a&gt; &amp;mdash; Pointer to Wakefield writeup on GLIBC-SA-2026-0033 / CVE-2026-136270: unsanitized OUTPUT_CHARSET passed to AT_SECURE (setuid) programs enabl&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/13"&gt;IO-Socket-SSL versions before 2.100 for Perl (3 CVEs)&lt;/a&gt; &amp;mdash; 3 CVEs pre-2.100: memory leak on TLS handshake error in start_SSL, OCSP requests to arbitrary URLs via out-of-chain certs (SSL_OCSP_FULL_CHA&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/7"&gt;CVE-2026-161366: MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed&lt;/a&gt; &amp;mdash; Without Mail::Address, MIME::Lite's parser ends quoted display name at escaped quote, so attacker address hidden in display name receives ma&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/8"&gt;DateTime versions before 1.69 for Perl (2 CVEs)&lt;/a&gt; &amp;mdash; CVE-2026-161367 CPU exhaustion via per-day leap-second loop when adding/subtracting large seconds; CVE-2026-161368 wrong dates/OOB read via &lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/1"&gt;CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag&lt;/a&gt; &amp;mdash; Audio::Scan pre-1.15 scans APE tag keys/values without bounds checks; crafted audio file causes OOB read/crash. Upgrade to 1.15.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/5"&gt;CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key&lt;/a&gt; &amp;mdash; NaN key compares undef with &amp;lt;=&amp;gt;, treated as in-range, so attacker can read/replace arbitrary range value. No fixed release; apply patch or v&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/29/11"&gt;Re: CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4&lt;/a&gt; &amp;mdash; Correction: web archive mangled the iptables mitigation rule (mistook part for email); use correct command at agus.red/ConfusedTCP#mitigatio&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-29.html#full-oss-security-dec-29"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Dark Reading — Top Cybersecurity News of 2026</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-28.html#issue-dark-reading-dec-28"/>
@@ -481,112 +564,5 @@
 &lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/3"&gt;Mail-Make versions before 0.24.0 for Perl (7 CVEs)&lt;/a&gt; &amp;mdash; Seven CVEs in Perl Mail-Make (local-file attachment, hidden recipients, Bcc disclosure, gpg option injection, more).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-oss-security-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading — Dec. 21 - Amid Increasing Attacks, Small Businesses Need More Government Support</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-dark-reading-dec-21"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-dark-reading-dec-21</id>
-<published>2026-12-21T12:00:15Z</published>
-<updated>2026-12-21T12:00:15Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="small-businesses-need-more-government-support"&gt;&lt;strong&gt;Small businesses need more government support.&lt;/strong&gt; The G7 Working Group on Cybersecurity warns that rising attacks on small and midsize enterprises put supply chains and the broader economy at risk, because attackers use poorly defended small suppliers to reach larger companies; tight resources and limited expertise leave SMEs behind.&lt;/p&gt;
-&lt;p id="max-severity-cisco-and-barracuda-edge-flaws-under-attack"&gt;&lt;strong&gt;Max-severity Cisco and Barracuda edge flaws under attack.&lt;/strong&gt; Critical, unauthenticated remote-code-execution bugs in Cisco Secure Firewall ASA/FTD VPN Web server (CVE-2026-131524, CVSS 10) and Barracuda Email Security Gateway (CVE-2026-151754, CVSS 9.2) are being exploited and are now in CISA's Known Exploited Vulnerabilities catalog; patch or replace edge devices quickly.&lt;/p&gt;
-&lt;p id="hackers-hit-two-polish-energy-companies"&gt;&lt;strong&gt;Hackers hit two Polish energy companies.&lt;/strong&gt; Separate attacks disrupted oil and gas firm Orlen — including fuel supply and payment processing — and exposed customer data at electricity and heating utility Tauron, with governments warning that major attacks on critical infrastructure will grow more common in the AI era.&lt;/p&gt;
-&lt;p id="cisos-compress-post-quantum-migration-plans"&gt;&lt;strong&gt;CISOs compress post-quantum migration plans.&lt;/strong&gt; Recent warnings about cryptographic weaknesses, including an NSA advisory, have security leaders accelerating post-quantum cryptography migration and reprioritizing budgets, but moving faster without breaking systems is hard.&lt;/p&gt;
-&lt;p id="time-to-ownership-is-the-hidden-delay"&gt;&lt;strong&gt;Time to ownership is the hidden delay.&lt;/strong&gt; Commentary argues the largest unmeasured gap in risk reduction is the time between a finding landing and a named human accepting it as theirs; teams that cannot report time to ownership should build that metric.&lt;/p&gt;
-&lt;p id="ot-has-no-air-gap"&gt;&lt;strong&gt;OT has no air gap.&lt;/strong&gt; In a video interview, Omdia's Hollie Hennessy explains why air gapping and legacy defenses no longer protect operational-technology environments, and how AI, weak visibility, and slow identity-management adoption widen the gaps.&lt;/p&gt;
-&lt;p id="elsewhere-us-agencies-fail-on-email-impersonation"&gt;&lt;strong&gt;Elsewhere: US agencies fail on email impersonation.&lt;/strong&gt; Cybersecurity Dive reports US government agencies are failing to prevent hackers from impersonating them, a DMARC-related shortcoming flagged by Sen. Ron Wyden.&lt;/p&gt;
-&lt;p id="elsewhere-australia-puts-security-before-uptime"&gt;&lt;strong&gt;Elsewhere: Australia puts security before uptime.&lt;/strong&gt; TechTarget Cybersecurity covers Australian cyberattacks prompting calls to prioritize security over uptime.&lt;/p&gt;
-&lt;p id="elsewhere-fork-pull-requests-stole-secrets"&gt;&lt;strong&gt;Elsewhere: fork pull requests stole secrets.&lt;/strong&gt; SafeDep details how fork pull requests stole Gemini CLI's API key and ran code in Supabase, MUI, and six more projects.&lt;/p&gt;
-&lt;p id="notable-stories-16"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"&gt;Amid Increasing Attacks, Small Businesses Need More Government Support&lt;/a&gt; &amp;mdash; G7 Working Group on Cybersecurity: SME attacks threaten supply chains and the economy.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"&gt;Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack&lt;/a&gt; &amp;mdash; CVE-2026-131524 (CVSS 10) and CVE-2026-151754 (CVSS 9.2), both in CISA KEV.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"&gt;Hackers Hit 2 Polish Energy Companies, Cause Disruption&lt;/a&gt; &amp;mdash; Orlen operations/payments disrupted; Tauron customer data exposed.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"&gt;How CISOs Are Compressing Post-Quantum Migration Plans&lt;/a&gt; &amp;mdash; Crypto-weakness warnings accelerate PQC migration timelines.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk"&gt;Time to Ownership Is Your Largest Hidden Delay in Reducing Risk&lt;/a&gt; &amp;mdash; Commentary: measure time from finding to named owner.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Hollie Hennessy: OT has no air gap. Here’s what leaders must fix&lt;/strong&gt; &amp;mdash; Video: Omdia's Hennessy on OT visibility, identity, and AI gaps; direct URL not resolved from the email or search.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/"&gt;US government agencies fail to prevent hackers from impersonating them&lt;/a&gt; &amp;mdash; Cybersecurity Dive, via Elsewhere in cyber.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.techtarget.com/news/australian-cyberattacks-prompt-calls-to-put-security-before-uptime/886350/"&gt;Australian cyberattacks prompt calls to put security before uptime&lt;/a&gt; &amp;mdash; TechTarget Cybersecurity, via Elsewhere in cyber.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"&gt;Fork Pull Requests Stole Gemini CLI’s API Key and Ran Code in Supabase, MUI and Six More&lt;/a&gt; &amp;mdash; SafeDep, via Elsewhere in cyber.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-dark-reading-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Krebs on Security — [Krebs on Security] Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-krebs-on-security-dec-21"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-krebs-on-security-dec-21</id>
-<published>2026-12-21T12:00:16Z</published>
-<updated>2026-12-21T12:00:16Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="alleged-shinyhunters-members-indicted"&gt;&lt;strong&gt;Alleged ShinyHunters members indicted.&lt;/strong&gt; The US Department of Justice unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, the prolific data-theft and cyber-extortion group.&lt;/p&gt;
-&lt;p id="murder-for-hire-charges-in-the-netherlands"&gt;&lt;strong&gt;Murder-for-hire charges in the Netherlands.&lt;/strong&gt; The alleged leader of the gang faced murder-for-hire charges in a Netherlands court the same day, accused of plotting to kill one of the French suspects and a security researcher at Google.&lt;/p&gt;
-&lt;p id="notable-stories-17"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"&gt;Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge&lt;/a&gt; &amp;mdash; DOJ indictment of two French nationals; alleged leader accused of plotting two murders.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://krebsonsecurity.com/"&gt;Krebs on Security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-krebs-on-security-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>NIST — NIST List Of Certified Devices 104.00</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-nist-dec-21"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-nist-dec-21</id>
-<published>2026-12-21T12:00:17Z</published>
-<updated>2026-12-21T12:00:17Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="nist-list-of-certified-devices-updated-to-version-104-00"&gt;&lt;strong&gt;NIST List of Certified Devices updated to version 104.00.&lt;/strong&gt; NIST's Public Safety Communications Research (PSCR) division announced a new version of the NIST List of Certified Devices for FirstNet, downloadable as an Excel file or PDF from the list's process-document page.&lt;/p&gt;
-&lt;p id="notable-stories-18"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/ctl/pscr/process-document-nist-list-certified-devices"&gt;NIST List Of Certified Devices 104.00&lt;/a&gt; &amp;mdash; Version 104.00 of the FirstNet certified-devices list, as Excel or PDF.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;NIST&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-nist-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Unsupervised Learning — My Predictions for 2027</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-unsupervised-learning-dec-21"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-unsupervised-learning-dec-21</id>
-<published>2026-12-21T12:00:18Z</published>
-<updated>2026-12-21T12:00:18Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="thirteen-predictions-for-2027-with-odds"&gt;&lt;strong&gt;Thirteen predictions for 2027, with odds.&lt;/strong&gt; Daniel Miessler's single essay lays out 13 calls for 2027 — each with a likelihood word (probable ≈75%, chances about even ≈50%, almost certain ≈93%) and a concrete “how we'll know” test dated Dec 31, 2027 — spanning cybersecurity, ASI, work, AI in daily life, media, and games.&lt;/p&gt;
-&lt;p id="first-prompt-injection-worm-probable"&gt;&lt;strong&gt;First prompt injection worm (probable).&lt;/strong&gt; He predicts a self-spreading prompt-injection worm in the wild in 2027, documented across at least 1,000 people's or organizations' AI agents; damage scales with how integrated — and how undefended — each target's AI is across their life and work.&lt;/p&gt;
-&lt;p id="asi-arrives-and-open-models-turn-dangerous"&gt;&lt;strong&gt;ASI arrives, and open models turn dangerous.&lt;/strong&gt; He predicts ASI in 2027 (chances about even it reaches open-source models that year, 90% by 2028), an Opus 5.5-level open model being abliterated and causing real harm (probable), and governments responding by pushing open-weight models behind licensed, identity-checked gateways (chances about even) — a crackdown he opposes, favoring his narrow SAFE standard instead.&lt;/p&gt;
-&lt;p id="work-splits-in-two"&gt;&lt;strong&gt;Work splits in two.&lt;/strong&gt; Companies that rebuild themselves as “one intelligence” — ideal state, context domains, SOPs, and agentic workflows — survive while old-structure firms don't (probable); AI-pilled, high-agency end-to-end employees become the most sought-after ever amid mass layoffs (probable), and UBI talk gets serious, including automation-tax funding proposals from US Democrats and Europe (probable).&lt;/p&gt;
-&lt;p id="voice-first-ai-and-wearable-eyes"&gt;&lt;strong&gt;Voice-first AI and wearable eyes.&lt;/strong&gt; Natural voice interaction with personal and work AI reaches sci-fi-like “AS3” proactivity (probable), and multiple wearable video devices launch to give your AI real-time sight of your surroundings (almost certain).&lt;/p&gt;
-&lt;p id="ai-media-and-games-top-the-charts"&gt;&lt;strong&gt;AI media and games top the charts.&lt;/strong&gt; AI video passes the uncanny valley (probable), top-tier AI-made content — a most-watched show, series, or book — emerges (chances about even), the most viral game ever is likely AI-generated by a small team (above 50%), and completely custom, interview-built games rise as a category (chances about even).&lt;/p&gt;
-&lt;p id="recommendations"&gt;&lt;strong&gt;Recommendations.&lt;/strong&gt; Know your direction (a personal TELOS), build AI skills and opinions on how the world works, prepare your AI stack for attack by mapping where parsers touch it, and become an end-to-end problem solver.&lt;/p&gt;
-&lt;p id="notable-stories-19"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://danielmiessler.com/blog/predictions-2027"&gt;My Predictions for 2027&lt;/a&gt; &amp;mdash; Thirteen predictions with odds, from a prompt injection worm to UBI plans to AI-made hit games.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://danielmiessler.com/"&gt;Unsupervised Learning&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-unsupervised-learning-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Openwall oss-security — 17 posts Dec 21: OpenWrt uhttpd pre-auth RCE; 16 Apache Mynewt/NimBLE CVEs</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-21.html#issue-oss-security-dec-21"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-21.html#issue-oss-security-dec-21</id>
-<published>2026-12-21T12:00:19Z</published>
-<updated>2026-12-21T12:00:19Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="openwrt-25-12-7-fixes-a-pre-auth-root-rce-in-uhttpd"&gt;&lt;strong&gt;OpenWrt 25.12.7 fixes a pre-auth root RCE in uhttpd.&lt;/strong&gt; The critical flaw (CVSS 9.8, heap corruption in the ubus JSON-RPC &lt;code&gt;list&lt;/code&gt; method) lets anyone who can reach the LuCI web interface run commands as root without authentication; the default firewall blocks WAN access, so an attacker needs LAN-side reach. The release also fixes uhttpd DoS (7.5) and over-read (3.7), a stack of dnsmasq issues (cache poisoning, DNS-over-TCP blocking, DNSSEC/DHCPv6 memory bugs in the optional full packages), two unauthenticated odhcpd LAN issues, and a nat46 kernel crash triggerable by a single ICMPv6 error packet where MAP-T/464XLAT is configured. Updating is strongly recommended.&lt;/p&gt;
-&lt;p id="apache-mynewt-6-cves-from-szymon-janc"&gt;&lt;strong&gt;Apache Mynewt: 6 CVEs from Szymon Janc.&lt;/strong&gt; Five rated important — mcumgr CBOR input validation (CVE-2026-107233), OIC/CoAP option parsing and use-after-free (CVE-2026-107234), configuration-name stack overflow (CVE-2026-107235), TinyUSB mass-storage LBA checks (CVE-2026-125426), and JSON escape-sequence stack overflow (CVE-2026-125427) — plus a moderate lwIP socket out-of-bounds read/assertion (CVE-2026-125413).&lt;/p&gt;
-&lt;p id="apache-nimble-10-cves-same-reporter"&gt;&lt;strong&gt;Apache NimBLE: 10 CVEs, same reporter.&lt;/strong&gt; Important-rated: L2CAP credit-based channel validation (CVE-2026-125416), authentication bypass and bond overwrite in the host security manager during legacy pairing (CVE-2026-125417), Bluetooth Mesh provisioning length validation (CVE-2026-125425), and controller link-layer control-procedure handling in the central role (CVE-2026-151692). The other six are moderate: controller assertions and OOB reads in extended advertising, host OOB read in advertising data, memory leak in Multiple Handle Value Notification, use-after-free/NULL deref in EATT, and OOB access in LE Audio broadcast sink/BASS.&lt;/p&gt;
-&lt;p id="mailbox-completeness"&gt;&lt;strong&gt;Mailbox completeness.&lt;/strong&gt; Only 3 of the day's 17 posts reached the mailbox (all in Spam); the 14 Mynewt/NimBLE posts above were recovered from the Openwall archive.&lt;/p&gt;
-&lt;p id="notable-stories-20"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/21/1"&gt;OpenWRT: uhttpd pre-auth RCE etc. prior to 25.12.7&lt;/a&gt; &amp;mdash; Critical CVSS 9.8 pre-auth root RCE via LuCI/ubus; LAN-side by default; plus dnsmasq/odhcpd/nat46 fixes&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/2"&gt;CVE-2026-107233: Apache Mynewt mcumgr input validation&lt;/a&gt; &amp;mdash; Important; CBOR decoder nesting/buffer checks&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/3"&gt;CVE-2026-107234: Apache Mynewt OIC (CoAP) input validation&lt;/a&gt; &amp;mdash; Important; CoAP option lengths, freed-transaction pointer&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/4"&gt;CVE-2026-107235: Apache Mynewt configuration name stack overflow&lt;/a&gt; &amp;mdash; Important&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/5"&gt;CVE-2026-125413: Apache Mynewt lwIP socket OOB read&lt;/a&gt; &amp;mdash; Moderate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/6"&gt;CVE-2026-125426: Apache Mynewt USB mass storage input validation&lt;/a&gt; &amp;mdash; Important; unchecked LBA in READ10/WRITE10&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/7"&gt;CVE-2026-125427: Apache Mynewt JSON string decoding stack overflow&lt;/a&gt; &amp;mdash; Important; escape sequences not length-checked&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/8"&gt;CVE-2026-107749: Apache NimBLE controller assertion (periodic advertising sync)&lt;/a&gt; &amp;mdash; Moderate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/9"&gt;CVE-2026-107760: Apache NimBLE OOB read in extended advertising PDU handling&lt;/a&gt; &amp;mdash; Moderate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/10"&gt;CVE-2026-125416: Apache NimBLE L2CAP credit based channels input validation&lt;/a&gt; &amp;mdash; Important&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/11"&gt;CVE-2026-125417: Apache NimBLE authentication bypass and bond overwrite&lt;/a&gt; &amp;mdash; Important; legacy pairing confirm accepted out of order&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/12"&gt;CVE-2026-125420: Apache NimBLE OOB read in advertising data parsing&lt;/a&gt; &amp;mdash; Moderate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/13"&gt;CVE-2026-125421: Apache NimBLE memory leak in Multiple Handle Value Notification&lt;/a&gt; &amp;mdash; Moderate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/14"&gt;CVE-2026-125422: Apache NimBLE use after free and NULL deref in EATT&lt;/a&gt; &amp;mdash; Moderate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/15"&gt;CVE-2026-125425: Apache NimBLE OOB access in Bluetooth Mesh provisioning&lt;/a&gt; &amp;mdash; Important&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/16"&gt;CVE-2026-125428: Apache NimBLE OOB access in LE Audio broadcast sink and BASS&lt;/a&gt; &amp;mdash; Moderate&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/17"&gt;CVE-2026-151692: Apache NimBLE link layer control procedures input validation&lt;/a&gt; &amp;mdash; Important; controller central role&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/21/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-21.html#full-oss-security-dec-21"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
