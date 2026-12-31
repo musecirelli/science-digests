@@ -4,8 +4,33 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-29T12:00:00Z</updated>
+<updated>2026-12-30T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — Hackers steal Gemini 🤖, SpaceX lunar internet 🛰️, removing software layers 🧑‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-tldr-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-tldr-dec-30</id>
+<published>2026-12-30T12:00:06Z</published>
+<updated>2026-12-30T12:00:06Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="hackers-stole-gemini-code"&gt;&lt;strong&gt;Hackers stole Gemini code.&lt;/strong&gt; Copies of code from Gemini 4 Hydrogen and Carbon were stolen using a vulnerability involving an employee credential. Google has not specified what code was accessed or whether model weights were obtained.&lt;/p&gt;
+&lt;p id="google-labs-chasing-the-future"&gt;&lt;strong&gt;Google Labs chasing the future.&lt;/strong&gt; Google's Labs Group makes dozens of small bets working backwards from where employees think the world is going, as Google works to turn AI breakthroughs into hit agentic products.&lt;/p&gt;
+&lt;p id="spacex-lunar-network"&gt;&lt;strong&gt;SpaceX lunar network.&lt;/strong&gt; SpaceX filed with the FCC to launch up to 288 satellites into lunar orbit plus 317 into cislunar space — a 605-spacecraft network pitched as accelerating US space exploration.&lt;/p&gt;
+&lt;p id="what-ai-needs-next"&gt;&lt;strong&gt;What AI needs next.&lt;/strong&gt; Models are ahead of everything around them, so the next companies will be built in slower-moving areas: checking models' work, reorganizing companies, deploying AI in the physical world, building power, patching new security threats.&lt;/p&gt;
+&lt;p id="github-alternatives-and-removing-layers"&gt;&lt;strong&gt;GitHub alternatives and removing layers.&lt;/strong&gt; GitHub's reliability dropped under a 10x-or-more increase in agent-generated code; a Pragmatic Engineer post ranks alternatives, Entire the most serious contender. Separately, AI lets users replace large third-party libraries with smaller custom code, some projects removing entire runtime layers and migrating to Rust.&lt;/p&gt;
+&lt;p id="year-end-essays"&gt;&lt;strong&gt;Year-end essays.&lt;/strong&gt; AI coding agents went from barely working to swarms of tens of thousands in 2026, with recursive self-improvement underway in three leading labs. Redwood Research argues poorly secured US model weights let Chinese projects catch up by stealing IP.&lt;/p&gt;
+&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e"&gt;Google Says Hackers Stole Code From Two Gemini Models&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products"&gt;Google's Labs Group Is 'Chasing the Future' to Find Its Next Big AI Hit&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications"&gt;SpaceX Asks to Launch Satellite Network for Moon Communications&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.mixtureofexperts.co/p/what-ai-needs-next"&gt;What AI Needs Next&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/"&gt;GitHub alternatives for the “AI era”&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"&gt;The next wave of software innovation will come from removing layers&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://zhengdongwang.com/2026/12/29/2026-letter.html"&gt;2026 letter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the"&gt;Could Chinese IP theft destroy the US AI lead?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-tldr-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-29.html#issue-tldr-dec-29"/>
@@ -216,44 +241,5 @@
 &lt;li&gt;&lt;a href="https://read.mir0n.pro/decomposition/"&gt;Decomposition is not microservices&lt;/a&gt; &amp;mdash; packaging is the second half&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-tldr-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-tldr-dec-22"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-tldr-dec-22</id>
-<published>2026-12-22T12:00:07Z</published>
-<updated>2026-12-22T12:00:07Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="claude-opus-5-6-and-sonnet-5-6-launch"&gt;&lt;strong&gt;Claude Opus 5.6 and Sonnet 5.6 launch.&lt;/strong&gt; Anthropic launched both models at flat API prices with improved benchmarks across agentic coding, legal analysis, healthcare and robotics, debuted Claude 3D Builds (prompts/sketches to physics-tested 3D-printable designs, in beta), doubled holiday usage limits, and rolled out stricter safeguards plus constitution v2 rewriting alignment rules for autonomous multi-agent swarms.&lt;/p&gt;
-&lt;p id="meta-launches-muse-network"&gt;&lt;strong&gt;Meta launches Muse Network.&lt;/strong&gt; Users' personal Muse agents can now work with trusted people's agents to coordinate plans and share information, with user-control protections; available in the Muse app, WhatsApp soon.&lt;/p&gt;
-&lt;p id="spacex-catches-super-heavy-again"&gt;&lt;strong&gt;SpaceX catches Super Heavy again.&lt;/strong&gt; On Starship's 16th test flight, SpaceX caught the returning Super Heavy booster with the launch tower's chopstick arms minutes after liftoff in its second double-catch attempt, and will attempt upper-stage recovery too.&lt;/p&gt;
-&lt;p id="ai-drug-discovery-valuations-sky-high"&gt;&lt;strong&gt;AI drug-discovery valuations sky-high.&lt;/strong&gt; Startups promise to cut therapy time and cost by automating away years of wet-lab work, raising hundreds of millions at billion-dollar valuations before trials or proven efficacy, with results claimed behind corporate secrecy.&lt;/p&gt;
-&lt;p id="pdd-kit-proof-driven-development"&gt;&lt;strong&gt;PDD Kit: proof-driven development.&lt;/strong&gt; GitHub Next's kit gives coding agents tools to specify software behavior as logical rules, write proofs the code satisfies them, verify them, and enforce the checks in CI.&lt;/p&gt;
-&lt;p id="ask-hn-where-is-all-the-improvement"&gt;&lt;strong&gt;Ask HN: where is all the improvement?&lt;/strong&gt; A Hacker News thread asks why no big-tech product has significantly improved in the last year despite AI changing how companies work, pointing to unreleased work, legacy compatibility, and people building their own tools instead.&lt;/p&gt;
-&lt;p id="the-software-singularity"&gt;&lt;strong&gt;The software singularity.&lt;/strong&gt; Boris Cherny argues software is becoming faster to build than to plan: small teams can do an order of magnitude more work and tackle previously inaccessible problems, needing only machines that turn ideas into working software faster than humans decide what's next.&lt;/p&gt;
-&lt;p id="san-francisco-s-ai-gold-rush"&gt;&lt;strong&gt;San Francisco's AI gold rush.&lt;/strong&gt; A first-person account of living in a city of internal contradictions that this year feels weirder, more hyperbolic and more excessive than ever.&lt;/p&gt;
-&lt;p id="ai-giants-recruit-energy-experts"&gt;&lt;strong&gt;AI giants recruit energy experts.&lt;/strong&gt; Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft have all posted openings for energy traders, contract negotiators and engineers to meet massive AI power needs.&lt;/p&gt;
-&lt;p id="specialist-models-in-the-age-of-generalists"&gt;&lt;strong&gt;Specialist models in the age of generalists.&lt;/strong&gt; Specialist models are faster and cheaper and cover output gaps leading generalist models may have.&lt;/p&gt;
-&lt;p id="machines-i-built-in-my-sleep"&gt;&lt;strong&gt;Machines I Built in My Sleep.&lt;/strong&gt; One Useful Thing showcases projects completed with Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Carbon.&lt;/p&gt;
-&lt;p id="google-s-ai-answers-squeeze-its-ad-business"&gt;&lt;strong&gt;Google's AI answers squeeze its ad business.&lt;/strong&gt; Search queries are growing at the fastest rate in five years, but an increasing share of users aren't clicking ads in the results.&lt;/p&gt;
-&lt;p id="jensen-huang-vows-to-regain-trust"&gt;&lt;strong&gt;Jensen Huang vows to regain trust.&lt;/strong&gt; Nvidia's CEO promised in a holiday letter to work 'tirelessly' to regain trust, with shares down more than 40% since October's record.&lt;/p&gt;
-&lt;p id="security-saves-saas"&gt;&lt;strong&gt;Security saves SaaS?&lt;/strong&gt; Packaged AI SaaS secures a codebase once and spreads the cost across thousands of customers.&lt;/p&gt;
-&lt;p id="notable-stories-8"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"&gt;Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution&lt;/a&gt; &amp;mdash; Flat prices; 3D Builds beta; constitution v2 for multi-agent swarms&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"&gt;Meta launches Muse Network, letting users' personal AI agents work together&lt;/a&gt; &amp;mdash; Trusted people's agents coordinate; Muse app now, WhatsApp soon&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"&gt;SpaceX recovers Super Heavy booster in its second Starship double catch attempt&lt;/a&gt; &amp;mdash; Flight 16 booster caught by tower chopsticks&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newcomer.co/p/drug-discovery-startups-aim-to-show"&gt;Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations &amp;amp; Valuations Are Sky-High&lt;/a&gt; &amp;mdash; Billion-dollar valuations before trials&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/githubnext/pdd-kit"&gt;PDD Kit (GitHub Repo)&lt;/a&gt; &amp;mdash; Proof-Driven Development Kit; formal verification for coding agents, CI checks&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50993690"&gt;Ask HN: So, where is all the improvement?&lt;/a&gt; &amp;mdash; Why big-tech products haven't visibly improved&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://borischerny.com/ai/2026/12/21/software-singularity.html"&gt;We are entering the software singularity&lt;/a&gt; &amp;mdash; Software faster to build than to plan&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.startingfromnix.com/p/what-living-in-san-francisco-feels"&gt;San Francisco and the AI gold rush: what it feels like living here&lt;/a&gt; &amp;mdash; Living in SF during the AI gold rush&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom"&gt;AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs&lt;/a&gt; &amp;mdash; Energy traders/negotiators/engineers hired across Big Tech&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists"&gt;Specialist Models in the Age of Generalists&lt;/a&gt; &amp;mdash; Faster, cheaper, cover generalists' gaps&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"&gt;Machines I Built in My Sleep&lt;/a&gt; &amp;mdash; Projects with Opus 5.6, GPT-6.3 Astra, Gemini 4 Carbon&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1"&gt;Google's AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business&lt;/a&gt; &amp;mdash; Queries up fastest in 5 years; fewer ad clicks&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"&gt;Nvidia CEO Jensen Huang vows to work ‘tirelessly' to regain trust. Here's his holiday letter to employees&lt;/a&gt; &amp;mdash; Shares down &amp;gt;40% since October record&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://tomtunguz.com/security-saves-saas"&gt;Security Saves SaaS?&lt;/a&gt; &amp;mdash; Secure once, spread cost across thousands of customers&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-tldr-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

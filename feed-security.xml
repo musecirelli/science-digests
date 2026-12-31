@@ -4,8 +4,112 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-security.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-security.xml</id>
-<updated>2026-12-29T12:00:00Z</updated>
+<updated>2026-12-30T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>Dark Reading — Top Cybersecurity Trends of 2026</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-dark-reading-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-dark-reading-dec-30</id>
+<published>2026-12-30T12:00:15Z</published>
+<updated>2026-12-30T12:00:15Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="2026-was-about-scale"&gt;&lt;strong&gt;2026 was about scale.&lt;/strong&gt; AI increased the volume of attacks, flaws and failures more than it changed any single technique, progressing from assisting adversaries to operating autonomously and chaining attacks at machine speed.&lt;/p&gt;
+&lt;p id="vulnerability-overload"&gt;&lt;strong&gt;Vulnerability overload.&lt;/strong&gt; Microsoft fixed a then-record 206 vulnerabilities in June Patch Tuesday, followed by 1,413 in October, with security bypasses and unauthenticated RCE flaws among October's "zero-days."&lt;/p&gt;
+&lt;p id="artex-weaponization-and-defense"&gt;&lt;strong&gt;Artex weaponization and defense.&lt;/strong&gt; Forks of the open-source Artex framework and 45 similar pen-testing tools conduct credential attacks and cloud breaches at machine speed; researchers built ArtexPot, a honeypot to hijack malicious Artex agents from inside their own containers.&lt;/p&gt;
+&lt;p id="ai-attack-speed"&gt;&lt;strong&gt;AI attack speed.&lt;/strong&gt; Dark Reading's reader poll found security teams focused on keeping up with fast, relentless, automated AI-powered attacks.&lt;/p&gt;
+&lt;p id="outages-exposed-fragility"&gt;&lt;strong&gt;Outages exposed fragility.&lt;/strong&gt; A router upgrade grounded all US flights, a global Microsoft 365 outage lasted close to 24 hours, and November's FAA and Microsoft disruptions traced to authorized changes gone wrong.&lt;/p&gt;
+&lt;p id="cyber-kinetic-conflict"&gt;&lt;strong&gt;Cyber-kinetic conflict.&lt;/strong&gt; Iran reportedly hacked IP cameras to help plan missile strikes; breach attempts against the UAE tripled within weeks, many targeting critical infrastructure.&lt;/p&gt;
+&lt;p id="operational-technology-risk"&gt;&lt;strong&gt;Operational-technology risk.&lt;/strong&gt; ICS/OT experts devised a "Richter Scale" for OT cyber incidents; hundreds of European grocery stores lost millions after third parties managed outdated refrigeration firmware attackers targeted.&lt;/p&gt;
+&lt;p id="notable-stories-16"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/artex-ai-pen-test-tool-hackers-weapon"&gt;Artex: The AI Pen-Test Tool Hackers Turned Into a Weapon&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/cyber-risk/ai-attacks-security-strategies"&gt;Need for Speed: AI-Driven Attacks Are Changing Security Strategies&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/vulnerabilities-threats/zero-days-microsoft-october-patch-tuesday"&gt;Zero-Days Lurk in Microsoft's Overgrown October Patch Tuesday&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"&gt;ArtexPot Looks to Turn Tables on AI Pen Testing Tool&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call"&gt;November's Outages Are a Resilience Wake-Up Call&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast"&gt;Ready, Set, Remediate! Lessons From the Outlook Outage &amp;amp; Beyond&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/threat-intelligence/iran-cyber-kinetic-war-doctrine"&gt;Iran's Cyber-Kinetic War Doctrine Takes Shape&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/middle-east-cyber-battle-field-broadens-uae"&gt;Middle East Cyber Battle Field Broadens — Especially in UAE&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/ics-ot-security/richter-scale-model-measures-cyber-incidents"&gt;'Richter Scale' Model Measures Magnitude of OT Cyber Incidents&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.darkreading.com/ics-ot-security/eu-grocers-unpatched-fridge-firmware"&gt;EU Grocers Pay a Steep Price for Unpatched Fridge Firmware&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-dark-reading-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>CISA — CISA Adds Eight Known Exploited Vulnerabilities to Catalog</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-cisa-kev-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-cisa-kev-dec-30</id>
+<published>2026-12-30T12:00:16Z</published>
+<updated>2026-12-30T12:00:16Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="eight-actively-exploited-flaws-added"&gt;&lt;strong&gt;Eight actively exploited flaws added.&lt;/strong&gt; CISA added eight vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation, affecting Trellix HX Console, PaperCut NG/MF and Broadcom VMware vCenter.&lt;/p&gt;
+&lt;p id="trellix-hx-console"&gt;&lt;strong&gt;Trellix HX Console.&lt;/strong&gt; CVE-2026-13403 (server-side request forgery), CVE-2026-107101 (authentication bypass by spoofing) and CVE-2026-107105 (authentication bypass via alternate path/channel).&lt;/p&gt;
+&lt;p id="papercut-ng-mf"&gt;&lt;strong&gt;PaperCut NG/MF.&lt;/strong&gt; Four additions: CVE-2026-94182 (weak authentication, NG/MF), CVE-2026-160616 (insufficient access-control granularity, NG/MF), CVE-2026-160618 (external control of file name/path, MF) and CVE-2026-160619 (deserialization of untrusted data, MF).&lt;/p&gt;
+&lt;p id="broadcom-vmware-vcenter"&gt;&lt;strong&gt;Broadcom VMware vCenter.&lt;/strong&gt; CVE-2026-149566, an OS command injection vulnerability — the sole VMware entry.&lt;/p&gt;
+&lt;p id="remediation-priority"&gt;&lt;strong&gt;Remediation priority.&lt;/strong&gt; Binding Operational Directive 26-04 requires federal civilian agencies to prioritize rapid remediation of high-risk KEVs, especially publicly exposed flaws granting total control, checking for compromise before patching where required; CISA encourages all organizations to adopt the same approach.&lt;/p&gt;
+&lt;p id="notable-stories-17"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"&gt;CISA Adds Eight Known Exploited Vulnerabilities to Catalog&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-13403"&gt;CVE-2026-13403 — Trellix HX Console SSRF&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-94182"&gt;CVE-2026-94182 — PaperCut NG/MF Weak Authentication&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-107101"&gt;CVE-2026-107101 — Trellix HX Console Auth Bypass by Spoofing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-107105"&gt;CVE-2026-107105 — Trellix HX Console Auth Bypass via Alternate Path&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-149566"&gt;CVE-2026-149566 — VMware vCenter OS Command Injection&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-160616"&gt;CVE-2026-160616 — PaperCut NG/MF Access Control&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-160618"&gt;CVE-2026-160618 — PaperCut MF External Control of File Name/Path&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-160619"&gt;CVE-2026-160619 — PaperCut MF Deserialization&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/"&gt;CISA&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-cisa-kev-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>NIST — USG Follow-Up Joint Statement on Post Quantum Cryptography</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-nist-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-nist-dec-30</id>
+<published>2026-12-30T12:00:17Z</published>
+<updated>2026-12-30T12:00:17Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="accelerated-pqc-migration"&gt;&lt;strong&gt;Accelerated PQC migration.&lt;/strong&gt; NIST, ODNI, the Office of the National Cyber Director, NSA and CISA released a joint statement calling for accelerated migration to post-quantum cryptography, with more detailed guidance on which algorithms to prioritize.&lt;/p&gt;
+&lt;p id="frontier-si-advances"&gt;&lt;strong&gt;Frontier SI advances.&lt;/strong&gt; The additional guidance comes in light of recent advancements by frontier super intelligence (SI) labs; the email does not name the prioritized algorithms.&lt;/p&gt;
+&lt;p id="notable-stories-18"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;USG Follow-Up Joint Statement on Post Quantum Cryptography&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;NIST&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-nist-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Openwall oss-security — 18 posts Dec 30 — musl netlink CAP_NET_ADMIN, Mojolicious 69 CVEs, SOGo actively exploited, glibc thread</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-oss-security-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-oss-security-dec-30</id>
+<published>2026-12-30T12:00:18Z</published>
+<updated>2026-12-30T12:00:18Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="18-posts-dec-30-archive-day"&gt;&lt;strong&gt;18 posts, Dec 30 archive day.&lt;/strong&gt; Six reached the mailbox (all in Spam); 12 were archive-sourced in reconciliation against openwall.com/lists/oss-security/2026/12/30/. The day mixed two musl libc issues, a 69-CVE Mojolicious dump, an actively exploited SOGo file-read, follow-ups on ConfusedTCP and the glibc advisories, and a batch of incomplete-fix advisories.&lt;/p&gt;
+&lt;p id="musl-libc-two-issues"&gt;&lt;strong&gt;musl libc, two issues.&lt;/strong&gt; Rich Felker posted a follow-up patch for CVE-2026-107891 (integer overflows in regcomp leading to incorrect allocation sizes and out-of-bounds heap writes) — the original fix left avenues unfixed — and OVE-20261229-0001: musl's netlink backend for if_nameindex/getifaddrs doesn't validate netlink data, so a process with CAP_NET_ADMIN can forge packets and clobber memory in a calling process, potentially gaining code execution; affected 1.1.4 through 1.2.6.&lt;/p&gt;
+&lt;p id="mojolicious-69-cves"&gt;&lt;strong&gt;Mojolicious 69 CVEs.&lt;/strong&gt; CPAN Security Group listed 69 CVEs in the Perl Mojolicious framework, mostly fixed in 9.56: memory exhaustion via compressed responses and nested multipart bodies, header injection, static-file path bypasses, proxy credentials sent to redirect targets, and more.&lt;/p&gt;
+&lt;p id="sogo-actively-exploited"&gt;&lt;strong&gt;SOGo actively exploited.&lt;/strong&gt; CVE-2026-160795, a SOPE web-server path traversal allowing unauthenticated file read in SOGo webmail/CalDAV, was found by Mailcow actively used in attacks; the fix was in SOPE master before any SOGo release, Mailcow 2026-12b ships it, Debian stable was still vulnerable with request-filter workarounds in the advisories.&lt;/p&gt;
+&lt;p id="confusedtcp-follow-up"&gt;&lt;strong&gt;ConfusedTCP follow-up.&lt;/strong&gt; Solar Designer asked whether CVE-2026-157840 (Linux remote kernel memory corruption, v3.6–v7.4) requires a configured, reachable IPv6 address or triggers via IPv4 when IPv6 is merely supported — Red Hat's statement implies active IPv6 interfaces are required, which the original report suggested is not the case.&lt;/p&gt;
+&lt;p id="glibc-advisory-thread"&gt;&lt;strong&gt;glibc advisory thread.&lt;/strong&gt; Seven posts debated the Dec 8 glibc security advisories: Donald Buczek objected that non-distribution users get no affected-release list or ready patch after embargoes lift, while Sam James, Siddhesh Poyarekar and Collin Funk pointed to fix commits, release branches and the published advisory, and questioned releasing for every vulnerability.&lt;/p&gt;
+&lt;p id="audio-scan"&gt;&lt;strong&gt;Audio::Scan.&lt;/strong&gt; CVE-2026-114632: Audio::Scan before 1.15 for Perl reads out of bounds scanning crafted APE tags (Monkey's Audio/Musepack/WavPack/MP3) — tag keys scanned for NUL with no bound, item sizes unchecked against remaining data; upgrade to 1.15.&lt;/p&gt;
+&lt;p id="incomplete-fix-batch-vciy"&gt;&lt;strong&gt;Incomplete-fix batch (vciy).&lt;/strong&gt; Five advisories on sibling endpoints left unpatched by earlier CVE fixes: CordysCRM &amp;le;1.9.7 missing permission/data-scope checks (CVE-2026-141983), Modoboa &amp;lt;2.12.0 unscoped account viewsets (fixed 2.12.0), Nightingale &amp;le;9.3.0 unauthenticated OpenSearch proxy routes and dashboard annotations, rustypaste &amp;le;0.18.1 residual path traversal (fixed 0.18.2), and Vvveb &amp;le;1.0.8.6 upload-deny bypass via missing 'tpl' extension (CVE-2026-126372, fixed 1.0.9.0).&lt;/p&gt;
+&lt;p id="notable-stories-19"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/1"&gt;CVE-2026-114632: Audio::Scan &amp;lt; 1.15 for Perl read out of bounds with crafted APE tag&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/2"&gt;Re: [musl] CVE-2026-107891: musl regcomp integer overflows — original fix incomplete&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/3"&gt;OVE-20261229-0001: musl elevation from CAP_NET_ADMIN to code execution via if_nameindex/getifaddrs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/4"&gt;Mojolicious for Perl (69 CVEs)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/5"&gt;Re: CVE-2026-157840 “ConfusedTCP”: Linux remote kernel memory corruption v3.6–v7.4&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/6"&gt;Re: The GNU C Library security advisories update for 2026-12-08 (Buczek)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/7"&gt;Re: The GNU C Library security advisories update for 2026-12-08 (Buczek follow-up)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/8"&gt;Re: The GNU C Library security advisories update for 2026-12-08 (Sam James)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/9"&gt;Re: The GNU C Library security advisories update for 2026-12-08 (Sam James)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/10"&gt;Re: The GNU C Library security advisories update for 2026-12-08 (Buczek)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/11"&gt;CVE-2026-160795 SOGo/SOPE path traversal allows unauthenticated file read (actively exploited)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/12"&gt;CVE-2026-141983: CordysCRM &amp;lt;= v1.9.7 incomplete CVE-2026-108692 fix (vciy-2026-0006)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/13"&gt;Modoboa &amp;lt; 2.12.0: incomplete CVE-2026-56780 fix (vciy-2026-0005)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/14"&gt;Nightingale &amp;lt;= v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/15"&gt;rustypaste &amp;lt;= 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (vciy-2026-0001)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/16"&gt;CVE-2026-126372: Vvveb &amp;lt;= 1.0.8.6 incomplete CVE-2026-41934 fix (vciy-2026-0009)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/17"&gt;Re: The GNU C Library security advisories update for 2026-12-08 (Poyarekar)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/30/18"&gt;Re: The GNU C Library security advisories update for 2026-12-08 (Collin Funk)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-oss-security-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Krebs on Security — [Krebs on Security] Happy 17th Birthday to KrebsOnSecurity.com</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-29.html#issue-krebs-dec-29"/>
@@ -467,102 +571,5 @@
 &lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/11"&gt;Apache Artemis: 17 CVEs fixed in 2.58.0&lt;/a&gt; &amp;mdash; Upgrade to 2.58.0&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-oss-security-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading — Dec. 22 - 1Password Breach Illustrates the Dangers of Fake Interviews</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-dark-reading-dec-22"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-dark-reading-dec-22</id>
-<published>2026-12-22T12:00:16Z</published>
-<updated>2026-12-22T12:00:16Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="1password-breach-via-fake-interview"&gt;&lt;strong&gt;1Password breach via fake interview.&lt;/strong&gt; A phony “live coding challenge” posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps — the lead story in today's Daily Edition.&lt;/p&gt;
-&lt;p id="pig-butchering-scam-adds-mobile-malware"&gt;&lt;strong&gt;Pig-butchering scam adds mobile malware.&lt;/strong&gt; The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims, adding mobile malware aimed at crypto and keychains.&lt;/p&gt;
-&lt;p id="ai-auditors-train-to-prove-governance"&gt;&lt;strong&gt;AI auditors train to prove governance.&lt;/strong&gt; From The Edge: a new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace, but is being followed and enforced.&lt;/p&gt;
-&lt;p id="selectquote-turns-compliance-into-access-control"&gt;&lt;strong&gt;SelectQuote turns compliance into access control.&lt;/strong&gt; From DR Technology: four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.&lt;/p&gt;
-&lt;p id="rik-turner-on-ai-and-2027-risks"&gt;&lt;strong&gt;Rik Turner on AI and 2027 risks.&lt;/strong&gt; In a video, Omdia chief analyst Rik Turner examines AI's dual role as both a cybersecurity force multiplier and a threat, plus the digital-sovereignty and quantum risks CISOs must prepare for in 2027.&lt;/p&gt;
-&lt;p id="commentary-america-s-cybersecurity-wake-up-call"&gt;&lt;strong&gt;Commentary: America's cybersecurity wake-up call.&lt;/strong&gt; A commentary piece argues the US cybersecurity community should put its expertise and know-how behind solutions to today's mounting risk.&lt;/p&gt;
-&lt;p id="commentary-time-to-ownership"&gt;&lt;strong&gt;Commentary: time to ownership.&lt;/strong&gt; A second commentary argues that if your team can't report time to ownership, you need to build that metric — calling it the largest hidden delay in reducing risk.&lt;/p&gt;
-&lt;p id="elsewhere-senators-press-banks-regulators"&gt;&lt;strong&gt;Elsewhere: senators press banks' regulators.&lt;/strong&gt; Cybersecurity Dive reports senators pressing regulators on banks' cyber preparedness.&lt;/p&gt;
-&lt;p id="elsewhere-palo-alto-s-clutch-deal"&gt;&lt;strong&gt;Elsewhere: Palo Alto's Clutch deal.&lt;/strong&gt; TechTarget Cybersecurity reports Palo Alto's Clutch deal caps a bumper year for cybersecurity M&amp;A.&lt;/p&gt;
-&lt;p id="elsewhere-crypto-theft-tops-10-billion"&gt;&lt;strong&gt;Elsewhere: crypto theft tops $10 billion.&lt;/strong&gt; Chainalysis reports crypto theft topping $10 billion amid rising nation-state and AI threats.&lt;/p&gt;
-&lt;p id="notable-stories-17"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"&gt;1Password Breach Illustrates the Dangers of Fake Interviews&lt;/a&gt; &amp;mdash; Phony live coding challenge let attackers pivot from a developer's personal device into the corporate network.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"&gt;Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains&lt;/a&gt; &amp;mdash; AuroraEx crypto investment scam adds mobile malware to steal funds and keychains.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"&gt;AI Auditors Are Training Up to Find Proof of Governance In Action&lt;/a&gt; &amp;mdash; New certificate trains auditors to evaluate evidence that AI governance is actually enforced.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;How SelectQuote Turned Compliance Into Better Access Control&lt;/strong&gt; &amp;mdash; Four years after a SOX-compliance push, the $1.6B insurance marketplace gained broader security and operational benefits; direct article URL could not be resolved from the export.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks"&gt;Rik Turner on AI’s double-edged impact on cybersecurity and 2027 risks&lt;/a&gt; &amp;mdash; Video: Omdia's Rik Turner on AI as force multiplier and threat, digital sovereignty, and quantum risks for 2027.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call"&gt;America’s Cybersecurity Wake-Up Call&lt;/a&gt; &amp;mdash; Commentary urging the US cyber community to put its expertise behind solutions to mounting risk.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk"&gt;Time to Ownership Is Your Largest Hidden Delay in Reducing Risk&lt;/a&gt; &amp;mdash; Commentary: measure time to ownership or build the metric.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886304/"&gt;Senators press regulators on banks’ cyber preparedness&lt;/a&gt; &amp;mdash; Elsewhere in cyber, via Cybersecurity Dive.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.techtarget.com/news/palo-altos-clutch-deal-caps-a-bumper-year-for-cybersecurity-ma/886500/"&gt;Palo Alto’s Clutch deal caps a bumper year for cybersecurity M&amp;amp;A&lt;/a&gt; &amp;mdash; Elsewhere in cyber, via TechTarget Cybersecurity.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"&gt;Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats&lt;/a&gt; &amp;mdash; Elsewhere in cyber, via Chainalysis.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-dark-reading-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>CISA — CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-cisa-dec-22"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-cisa-dec-22</id>
-<published>2026-12-22T12:00:17Z</published>
-<updated>2026-12-22T12:00:17Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="two-vulnerabilities-added-to-the-kev-catalog"&gt;&lt;strong&gt;Two vulnerabilities added to the KEV Catalog.&lt;/strong&gt; On Dec. 22 CISA added two vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation: CVE-2026-138442, a ServiceNow AI Platform unsafe reflection vulnerability, and CVE-2026-145459, an Apple iOS and iPadOS SQL injection vulnerability.&lt;/p&gt;
-&lt;p id="bod-26-04-risk-based-prioritization"&gt;&lt;strong&gt;BOD 26-04 risk-based prioritization.&lt;/strong&gt; CISA cites Binding Operational Directive 26-04, which requires federal civilian agencies to prioritize rapid remediation of high-risk KEV vulnerabilities on publicly exposed assets that grant total control post-exploitation, defer lower-risk ones, and check whether threat actors compromised a system before the patch was applied; CISA encourages all organizations to adopt the same risk-based approach.&lt;/p&gt;
-&lt;p id="notable-stories-18"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"&gt;CISA Adds Two Known Exploited Vulnerabilities to Catalog&lt;/a&gt; &amp;mdash; KEV additions: CVE-2026-138442 (ServiceNow AI Platform unsafe reflection) and CVE-2026-145459 (Apple iOS/iPadOS SQL injection), both actively exploited.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.cisa.gov/"&gt;CISA&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-cisa-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>NIST Tech Beat — Measuring Hurricane Ian, Identifying Deepfakes</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-nist-tech-beat-dec-22"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-nist-tech-beat-dec-22</id>
-<published>2026-12-22T12:00:18Z</published>
-<updated>2026-12-22T12:00:18Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="hurricane-ian-wind-damage-report"&gt;&lt;strong&gt;Hurricane Ian wind-damage report.&lt;/strong&gt; A NIST report assessing wind damage from Hurricane Ian's landfall in Florida identifies a need to better measure hurricane wind speeds and address the real-world performance of asphalt shingles to further inform improvements to building codes.&lt;/p&gt;
-&lt;p id="distinguishing-deepfakes-from-real-evidence"&gt;&lt;strong&gt;Distinguishing deepfakes from real evidence.&lt;/strong&gt; With deepfaked images, videos, and audio getting easier to create and harder to distinguish from real content, NIST is asking forensic examiners to share their methods for spotting inauthentic media.&lt;/p&gt;
-&lt;p id="a-nist-carol"&gt;&lt;strong&gt;A NIST Carol.&lt;/strong&gt; The issue also links a Dickens-inspired holiday tale covering NIST's past, present, and future, as NIST celebrates 125 years.&lt;/p&gt;
-&lt;p id="internet-time-service-at-100-billion-requests-a-day"&gt;&lt;strong&gt;Internet Time Service at 100 billion requests a day.&lt;/strong&gt; A 125-years retrospective notes Judah Levine wrote most of the software for the NIST Internet Time Service, introduced in 1993, which now responds to more than 100 billion requests a day.&lt;/p&gt;
-&lt;p id="evaluating-si-driven-uplift"&gt;&lt;strong&gt;Evaluating SI-driven uplift.&lt;/strong&gt; NIST's Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) is requesting public comment through Feb. 22, 2027, on a draft toward best practices for evaluating how much super-intelligence systems “uplift” the work of people and organizations.&lt;/p&gt;
-&lt;p id="notable-stories-19"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida"&gt;NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida&lt;/a&gt; &amp;mdash; Calls for better hurricane wind-speed measurement and attention to real-world asphalt-shingle performance for building codes.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"&gt;NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence&lt;/a&gt; &amp;mdash; NIST asks forensic examiners to share methods for spotting deepfaked images, videos, and audio.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/blogs/taking-measure/nist-carol"&gt;A NIST Carol&lt;/a&gt; &amp;mdash; Dickens-inspired holiday tale of NIST's past, present, and future in its 125th year.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nist.gov/pml/time-and-frequency-division/time-distribution/internet-time-service-its"&gt;The Internet Time Service&lt;/a&gt; &amp;mdash; Judah Levine's 1993 service now answers more than 100 billion requests a day.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Toward Best Practices for Evaluating SI-Driven Uplift&lt;/strong&gt; &amp;mdash; CAISSI draft open for public comment through Feb. 22, 2027; no direct article link in the export.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.nist.gov/"&gt;NIST Tech Beat&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-nist-tech-beat-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Openwall oss-security — 19 posts Dec 22 (6 in mailbox, 13 archive-sourced)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-oss-security-dec-22"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-oss-security-dec-22</id>
-<published>2026-12-22T12:00:19Z</published>
-<updated>2026-12-22T12:00:19Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="19-posts"&gt;&lt;strong&gt;19 posts.&lt;/strong&gt; Dec 22 ET saw 19 oss-security posts; only 6 reached the mailbox (all in Spam), the other 13 were recovered from the Openwall archive.&lt;/p&gt;
-&lt;p id="couchdb-3-5-4"&gt;&lt;strong&gt;CouchDB 3.5.4.&lt;/strong&gt; Nine Apache CouchDB CVEs fixed in 3.5.4, worst CVE-2026-147195 (CVSS 4.0 8.2, unauthenticated memory-exhaustion DoS), plus gzip-inflation DoS (6.6) and admin OS command execution via config denylist bypass (6.1).&lt;/p&gt;
-&lt;p id="syncope-24-cves"&gt;&lt;strong&gt;Syncope 24 CVEs.&lt;/strong&gt; Apache Syncope 4.2.0 / 4.1.5 fix 24 vulnerabilities affecting 3.0.0-M0–3.0.16, 4.0.0-M0–4.0.9 and 4.1.0-M0–4.1.4.&lt;/p&gt;
-&lt;p id="perl-batch"&gt;&lt;strong&gt;Perl batch.&lt;/strong&gt; CPAN Security Group: CryptX 2 CVEs (RSA CPU exhaustion), CHI 5 CVEs (cache cross-key/expiry/memory issues), Mail-Make 7 CVEs (local-file attachment, Bcc disclosure, gpg option injection).&lt;/p&gt;
-&lt;p id="emacs-openssl-hashcat-chicken"&gt;&lt;strong&gt;Emacs, OpenSSL, hashcat, CHICKEN.&lt;/strong&gt; Two Emacs arbitrary-code-execution flaws; 3 low-severity OpenSSL fixes (X.509, EVP base64, DTLS); hashcat 8.1.0 fixes a --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix, CVSS 7.0) and a --debug-mode stack leak; CVE requests for CHICKEN intarweb DoS and Spiffy request smuggling.&lt;/p&gt;
-&lt;p id="state-of-cves"&gt;&lt;strong&gt;State of CVEs.&lt;/strong&gt; Peter Gutmann: CVE times have gone negative — vulnerabilities are under active exploit days before CVE assignment, and security firms are building AI exploit engines to front-run CVEs.&lt;/p&gt;
-&lt;p id="notable-stories-20"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/1"&gt;Some thoughts on the state of CVEs, and vulns in general&lt;/a&gt; &amp;mdash; Peter Gutmann: CVE times have gone negative — vulns exploited days before CVE assignment; AI exploit engines front-running CVEs.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/18"&gt;Apache Syncope 4.2.0 / 4.1.5: 24 CVEs fixed (combined announcement)&lt;/a&gt; &amp;mdash; 24 CVEs fixed in Syncope 4.2.0/4.1.5 (released Dec 18); upgrade recommended.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/19"&gt;CVE request for denial of service in intarweb (HTTP library for CHICKEN)&lt;/a&gt; &amp;mdash; CHICKEN intarweb DoS CVE request.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/20"&gt;CVE request for request smuggling vulnerability in Spiffy (HTTP server for CHICKEN)&lt;/a&gt; &amp;mdash; CHICKEN Spiffy request-smuggling CVE request.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/21"&gt;Two Emacs arbitrary code execution vulnerabilities&lt;/a&gt; &amp;mdash; Two Emacs arbitrary code execution vulnerabilities.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/22"&gt;OpenSSL: 3 Low severity fixes merged publicly: X.509, EVP (base64 encoding) and DTLS&lt;/a&gt; &amp;mdash; Three low-severity OpenSSL fixes merged publicly.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/23"&gt;hashcat 8.0.0: --restore quoting bypass in fish/PowerShell (incomplete CVE-2026-68766 fix), --debug-mode stack leak&lt;/a&gt; &amp;mdash; hashcat 8.1.0 fixes --restore quoting bypass (CVSS 7.0) and --debug-mode stack leak; no CVEs assigned yet.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/28"&gt;CVE-2026-147195: Apache CouchDB: Low-privilege atom-table exhaustion via replication socket_options/ibrowse_options&lt;/a&gt; &amp;mdash; Worst CouchDB item: CVSS 4.0 8.2 high, unauthenticated DoS via memory exhaustion; fixed in 3.5.4.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/32"&gt;CVE-2026-147205: Apache CouchDB: Gzip request bodies inflate to the 4 GB default limit&lt;/a&gt; &amp;mdash; CouchDB gzip DoS, CVSS 6.6; fixed in 3.5.4.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/31"&gt;CVE-2026-147198: Apache CouchDB: Authenticated configuration denylist bypass via the log file leads to OS command execution&lt;/a&gt; &amp;mdash; CouchDB server-admin OS command execution, CVSS 6.1; fixed in 3.5.4.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/24"&gt;Apache CouchDB: six further CVEs fixed in 3.5.4&lt;/a&gt; &amp;mdash; CRLF injection, Proxy-Authorization exposure, credential/document disclosure, replicator owner change, _rewrite escape, blind SSRF (CVE-2026-121605, -141361, -147182, -147194, -147196, -147197).&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/1"&gt;CryptX versions before 0.092_001 for Perl (2 CVEs)&lt;/a&gt; &amp;mdash; Two RSA CPU-exhaustion CVEs in Perl CryptX.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/2"&gt;CHI for Perl (5 CVEs)&lt;/a&gt; &amp;mdash; Five CVEs in Perl CHI cache drivers (cross-key values, expiry, memory exhaustion, shared-dir planting).&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/23/3"&gt;Mail-Make versions before 0.24.0 for Perl (7 CVEs)&lt;/a&gt; &amp;mdash; Seven CVEs in Perl Mail-Make (local-file attachment, hidden recipients, Bcc disclosure, gpg option injection, more).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/22/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-oss-security-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

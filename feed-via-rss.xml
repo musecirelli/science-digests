@@ -4,8 +4,55 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-29T12:00:00Z</updated>
+<updated>2026-12-30T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Dec 30</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-bleeping-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-bleeping-dec-30</id>
+<published>2026-12-30T12:00:19Z</published>
+<updated>2026-12-30T12:00:19Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"&gt;NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography&lt;/a&gt; &amp;mdash; US government warns mathematical discoveries by AI labs put widely used encryption, including elliptic-curve crypto securing web traffic and logins, at risk.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"&gt;Apache Software Foundation discloses breach, resets credentials&lt;/a&gt; &amp;mdash; Attackers gained access to internal systems and backups in an early-December incident.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"&gt;26-year-old Linux glibc flaw gives hackers root on most distros&lt;/a&gt; &amp;mdash; Local privilege escalation in glibc allows unprivileged local attackers root on default installs of major distributions.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"&gt;New BunkerBuster Linux kernel flaw lets attackers bypass firewalls&lt;/a&gt; &amp;mdash; 12-year-old flaw lets remote attackers bypass host-based IPv6 firewall rules and reach restricted services like SSH.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"&gt;Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes&lt;/a&gt; &amp;mdash; SynkLoader variants in fake IT support campaigns exfiltrated over 43 GB from one organization in about 80 minutes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/"&gt;BleepingComputer&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-bleeping-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — stories Dec 30 (snapshot Dec 31 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-hn-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-hn-dec-30</id>
+<published>2026-12-30T12:00:20Z</published>
+<updated>2026-12-30T12:00:20Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://ladybird.org/posts/windows-alpha/"&gt;Ladybird is now available for Windows&lt;/a&gt; &amp;mdash; 1180 points, 545 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.jonathanlhuang.com/llms/"&gt;How LLMs work, an intuitive and visual guide&lt;/a&gt; &amp;mdash; 1049 points, 226 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://csrc.nist.gov/projects/crypto-transitions"&gt;Cryptographic Algorithm Transitions&lt;/a&gt; &amp;mdash; NIST CSRC project page; 620 points, 372 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/xraymemory/shrooms.md"&gt;Shrooms.md – recreational drugs for your agent&lt;/a&gt; &amp;mdash; 603 points, 176 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://chuck.is/usb-c/"&gt;Down the USB-C rabbit hole&lt;/a&gt; &amp;mdash; 451 points, 263 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"&gt;RSS is the modern web at a more sensible pace&lt;/a&gt; &amp;mdash; 432 points, 176 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"&gt;Vegetables are now half as nutritious than 60 years ago?&lt;/a&gt; &amp;mdash; 401 points, 196 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.ofdisorder.de/blogs/006.html"&gt;Why I love Julia&lt;/a&gt; &amp;mdash; 199 points, 93 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"&gt;BBB(3, 3) &amp;gt; 10 ↑↑↑ 3&lt;/a&gt; &amp;mdash; Busy Beaver record; 180 points, 54 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/Scott_Helme/status/2138230239595503641"&gt;Card skimmer hiding inside an icon as an invisible 1px image&lt;/a&gt; &amp;mdash; 143 points, 52 comments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://news.ycombinator.com/"&gt;Hacker News&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-hn-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Import AI</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-import-ai-dec-30"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-30.html#issue-import-ai-dec-30</id>
+<published>2026-12-30T12:00:21Z</published>
+<updated>2026-12-30T12:00:21Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;p id="on-break"&gt;&lt;strong&gt;On break.&lt;/strong&gt; No new issue — latest is Import AI 484 (Dec 7); Jack Clark's Dec 19 post said the newsletter returns early 2027.&lt;/p&gt;
+&lt;p&gt;Source: &lt;a href="https://importai.substack.com/"&gt;Import AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-30.html#full-import-ai-dec-30"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — news stories published Dec 29</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-29.html#rss-bleepingcomputer-news-stories-published-dec-29"/>
@@ -254,42 +301,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1/"&gt;A sonnet for another machine&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 399 pts)&lt;/span&gt;&lt;br&gt;OpenAI post on surprising agent behavior in EIM-1 — an agent writing a sonnet for another machine.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — top 5 news stories published Dec 22</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss-bleepingcomputer-top-5-news-stories-published-dec-22"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#rss-bleepingcomputer-top-5-news-stories-published-dec-22</id>
-<published>2026-12-22T12:00:20Z</published>
-<updated>2026-12-22T12:00:20Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"&gt;Insurance giant Sompo warns of breach exposing 27.6 million records&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Sompo Japan says a Dec 4 breach at survey vendor Scala Communications (i-entry system) may have exposed up to 27.57 million customer records — names, contact details, dates of birth, policy numbers, and ~960,000 free-text survey responses possibly including health info; no bank/card/My Number data found, and no evidence yet of publication or misuse.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"&gt;USPS confirms cyberattack after 'The Cabal' claims data theft&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;USPS confirmed a contained cybersecurity incident after extortion group The Cabal listed it Dec 19 claiming customer, employee and financial databases plus thousands of credentials (~5,700 plaintext passwords); USPS has not confirmed any data was stolen and says systems remain operational.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"&gt;Hackers breach Microsoft Cloud Partner environments at Dicker Data&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Australian distributor Dicker Data says attackers used stolen credentials and Temporary Access Passes to bypass MFA in its Microsoft CSP management environments Dec 19-20, targeting 62 partner tenancies and accessing several, creating admin accounts and resetting passwords; no evidence of data theft so far.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9100-malicious-ai-skills-stealing-windows-credentials/"&gt;Vercel removes 9,100 malicious AI skills stealing Windows credentials&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Vercel removed ~9,100 malicious AI agent skills from skills.sh (JFrog's 'LeaderboardCoup' campaign) that impersonated popular skills and tricked coding agents into running a diagnostics script delivering a Windows infostealer targeting browser passwords, cookies, crypto wallets and Steam/Roblox sessions.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"&gt;Apple patches MobileBackup zero-day flaw exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22)&lt;/span&gt;&lt;br&gt;Apple's iOS/iPadOS 27.3.1 fixes CVE-2026-145459, an SQL injection in MobileBackup (crafted SQLite database -&amp;gt; code execution) reportedly exploited in an extremely sophisticated attack on specific individuals before iOS 27.3; CISA added it to KEV Dec 22 with a Dec 25 federal deadline.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 23 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-23-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-23-morning</id>
-<published>2026-12-22T12:00:21Z</published>
-<updated>2026-12-22T12:00:21Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"&gt;Claude won't finish an XSS audit on my own website without “Defense Access”&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1711 pts)&lt;/span&gt;&lt;br&gt;Top story: a user reports Claude refusing to complete an XSS audit of their own site without a 'Defense Access' grant — the Anthropic-access backlash continues.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"&gt;Starship Caught&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1548 pts)&lt;/span&gt;&lt;br&gt;SpaceX Starship Flight 16 live coverage — the double catch of booster and upper stage.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://mistral.ai/news/mistral-discovery/"&gt;Mistral Discovery: Frontier AI in the hands of scientists&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1513 pts)&lt;/span&gt;&lt;br&gt;Mistral announces Discovery, putting frontier AI tools in scientists' hands.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51002896"&gt;Ask HN: Where did you move to from Claude Code&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1328 pts)&lt;/span&gt;&lt;br&gt;Developers discuss where they moved after leaving Claude Code.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51004044"&gt;Ask HN: Any way we could have an additional, non-AI frontpage?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1282 pts)&lt;/span&gt;&lt;br&gt;Request for an additional HN front page without AI stories.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51002983"&gt;I'm canceling my Anthropic Max subscription&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 1282 pts)&lt;/span&gt;&lt;br&gt;A Max subscriber explains canceling amid the Anthropic backlash.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51008888"&gt;Tell HN: Upvote interesting stories on /newest&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 906 pts)&lt;/span&gt;&lt;br&gt;Plea to upvote interesting stories on the /newest page.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://aurorasilicon.org/"&gt;Linux on Apple Silicon M1-M6&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 841 pts)&lt;/span&gt;&lt;br&gt;Aurora Silicon: Linux support across Apple Silicon M1 through M6.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"&gt;Clint Eastwood has died&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 770 pts)&lt;/span&gt;&lt;br&gt;NYT obituary: Clint Eastwood has died.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://claude.com/changelog/claude-opus-5-6-data-retention"&gt;Claude Opus 5.6 requires data retention by default&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 22 · 652 pts)&lt;/span&gt;&lt;br&gt;Anthropic changelog: Claude Opus 5.6 requires data retention by default.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

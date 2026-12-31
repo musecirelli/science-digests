@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-29T12:00:00Z</updated>
+<updated>2026-12-30T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>Adafruit — New nEw NEWS: Adafruit will be closed on Friday January 1, 2027 for New Years</title>
@@ -57,24 +57,5 @@
 &lt;li&gt;&lt;a href="https://spectrum.ieee.org/magazine/2026/december/"&gt;Read the December 2026 issue of IEEE Spectrum&lt;/a&gt; &amp;mdash; AI superintelligence, an inventor, a retirement&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org/"&gt;IEEE Spectrum&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-ieee-spectrum-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Adafruit — New nEw NEWS: Gift Certificates Galore 🎁💸</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-22.html#issue-adafruit-dec-22"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-22.html#issue-adafruit-dec-22</id>
-<published>2026-12-22T12:00:08Z</published>
-<updated>2026-12-22T12:00:08Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p id="square-mipi-dsi-displays"&gt;&lt;strong&gt;Square MIPI DSI displays.&lt;/strong&gt; Two new 4-inch 480x480 square TFT modules with a 30-pin MIPI DSI interface join the shop, one with a bonded capacitive touchscreen and one without — aimed at hosts with native DSI support rather than everyday microcontrollers.&lt;/p&gt;
-&lt;p id="esp-mosaico-dev-kit"&gt;&lt;strong&gt;ESP-Mosaico dev kit.&lt;/strong&gt; Espressif's own ESP32-S31 interaction development kit is new in the shop, an expandable board with a square touch display, camera and microphone, sensors, and headers for external modules.&lt;/p&gt;
-&lt;p id="rf-jumper-cable"&gt;&lt;strong&gt;RF jumper cable.&lt;/strong&gt; A 3 cm w.FL-to-w.FL RF jumper cable (wFL / MHF3 / IPEX3) rounds out the four new products.&lt;/p&gt;
-&lt;p id="glowing-snowflake-ornament"&gt;&lt;strong&gt;Glowing snowflake ornament.&lt;/strong&gt; A project note points to making a glowing snowflake ornament for a tree or Christmas sweater using snowflake filament and items from the shop.&lt;/p&gt;
-&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.adafruit.com/product/6558"&gt;Square MIPI DSI 30-pin TFT Display - 4" 480x480 with Touchscreen&lt;/a&gt; &amp;mdash; New product; bonded capacitive touch&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.adafruit.com/product/6556"&gt;Square MIPI DSI 30-pin TFT Display - 4" 480x480 No Touchscreen&lt;/a&gt; &amp;mdash; New product; display module only&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.adafruit.com/product/6576"&gt;ESP-Mosaico - ESP32-S31 Interaction Development Kit&lt;/a&gt; &amp;mdash; Espressif-built expandable kit with touch display, camera, mic and sensors&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;w.FL to w.FL RF Jumper Cable - 3 cm Long - wFL / MHF3 / IPEX3&lt;/strong&gt; &amp;mdash; New product&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.adafruit.com/"&gt;Adafruit&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-22.html#full-adafruit-dec-22"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
