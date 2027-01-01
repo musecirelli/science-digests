@@ -4,8 +4,47 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-computer-science.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-computer-science.xml</id>
-<updated>2026-12-30T12:00:00Z</updated>
+<updated>2026-12-31T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR — OpenAI chip verticalization 💻, NSA encryption warning 🔒, against backwards compatibility 🧑‍💻</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-31.html#issue-tldr-dec-31"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-31.html#issue-tldr-dec-31</id>
+<published>2026-12-31T12:00:06Z</published>
+<updated>2026-12-31T12:00:06Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="openai-goes-full-vertical-on-chips"&gt;&lt;strong&gt;OpenAI goes &amp;#8216;full vertical&amp;#8217; on chips.&lt;/strong&gt; OpenAI&amp;#8217;s Jalapeño chips are a crucial step to bring down inference cost and raise margins, but they are useless unless powered and efficiently networked; faster, more energy-efficient optical connections are gaining traction in its new data-center builds, and its chips are increasingly designed around high-bandwidth memory.&lt;/p&gt;
+&lt;p id="spacex-s-anthropic-access-restored"&gt;&lt;strong&gt;SpaceX&amp;#8217;s Anthropic access restored.&lt;/strong&gt; SpaceX and Anthropic resolved their dispute after SpaceX shut off employee access following Anthropic&amp;#8217;s complaint that its engineers covertly used the models to develop competing products; a report said Grok engineers used Anthropic to improve their models for more than a year, which Elon Musk called &amp;#8216;microscopic&amp;#8217; and &amp;#8216;irrelevant&amp;#8217;.&lt;/p&gt;
+&lt;p id="nsa-encryption-warning"&gt;&lt;strong&gt;NSA encryption warning.&lt;/strong&gt; Mathematical discoveries by AI labs have put some widely used algorithms at risk: DSA, deprecated Diffie-Hellman groups, elliptic-curve pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521. DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are described as most vulnerable and to be mitigated immediately, with no information on the weaknesses, attack practicality, or reported exploitation.&lt;/p&gt;
+&lt;p id="do-we-still-need-preprints"&gt;&lt;strong&gt;Do we still need preprints?&lt;/strong&gt; Most fields could be formalized by 2030, at which point preprints for formalized fields may stop making sense: the volume of breakthroughs will exceed reading capacity, and readers could have an agent tailor an explanation from the formal source.&lt;/p&gt;
+&lt;p id="break-or-die"&gt;&lt;strong&gt;Break or die.&lt;/strong&gt; Language ecosystems are usually built by a very small group of dedicated contributors; AI makes contribution easier, so projects must break and evolve continuously. Languages have become a commodity, and users will be expected to adapt continuously, leveraging AI and automation.&lt;/p&gt;
+&lt;p id="build-faster-write-slower"&gt;&lt;strong&gt;Build faster, write slower.&lt;/strong&gt; In a world where everything can be done quickly, slowing down has value: writing and taking notes by hand, away from screens, forces reflection and clarifies thinking, while creating something new amid ambiguity remains difficult.&lt;/p&gt;
+&lt;p id="nobody-asked-for-this-ai-future"&gt;&lt;strong&gt;Nobody asked for this AI future.&lt;/strong&gt; Meta chief AI officer Alexandr Wang&amp;#8217;s remarks about humanity&amp;#8217;s inevitable disempowerment reflect views widespread in Silicon Valley, and the overwhelming majority of people do not want the world the frontier labs claim to be bringing &amp;#8212; a real political problem, not just PR.&lt;/p&gt;
+&lt;p id="rss-as-social-media"&gt;&lt;strong&gt;RSS as social media.&lt;/strong&gt; RSS is trivial to generate, hosting needs no sizable server software, notifications are specifically opt-in with no way to ping you, and replying means writing a considered response on your own blog.&lt;/p&gt;
+&lt;p id="tgk-terminal-graphics"&gt;&lt;strong&gt;tgk terminal graphics.&lt;/strong&gt; The tgk Terminal Graphics Kit brings real, interactive, animated graphics with extremely high performance into the terminal.&lt;/p&gt;
+&lt;p id="wet-pixels-for-godot"&gt;&lt;strong&gt;Wet Pixels for Godot.&lt;/strong&gt; The Wet Pixels AI skill enables agents to make any kind of pixel-art game in Godot or any other engine.&lt;/p&gt;
+&lt;p id="firefox-gains-from-the-dma"&gt;&lt;strong&gt;Firefox gains from the DMA.&lt;/strong&gt; Mozilla says Europe&amp;#8217;s DMA helped Firefox gain 8 million users; Firefox holds 5% browser share in Europe, where a browser choice screen is required, and 3% in the US.&lt;/p&gt;
+&lt;p id="ladybird-on-windows"&gt;&lt;strong&gt;Ladybird on Windows.&lt;/strong&gt; The native Windows build of Ladybird uses the same engine as on macOS and Linux and integrates with Windows services such as spell checking and media controls.&lt;/p&gt;
+&lt;p id="ai-is-taking-away-my-vacation"&gt;&lt;strong&gt;AI is taking away my vacation.&lt;/strong&gt; Taking a break means risking being left behind.&lt;/p&gt;
+&lt;p id="python-and-tech-predictions-for-2027"&gt;&lt;strong&gt;Python and tech predictions for 2027.&lt;/strong&gt; Michael Kennedy predicts Python will grow in popularity, more developers will use AI coding agents, CVEs and other critical bugs will diminish, free-threaded Python will barely gain adoption, the AI bubble will not pop, and hyperscale clouds will host relatively fewer web apps.&lt;/p&gt;
+&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"&gt;OpenAI&amp;#8217;s chip guru considers going &amp;#8216;full vertical&amp;#8217;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"&gt;Musk Says SpaceX&amp;#8217;s Anthropic Access Restored After Dispute&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://moritz.so/thoughts/future-information-exchange/"&gt;Do we still need preprints?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://fzakaria.com/2026/12/30/break-or-die"&gt;Break or die&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://olshansky.info/tix/2026-12-23-we-are-entering-the-software-singularity"&gt;The Faster I can Build, the Slower I need to Write&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future"&gt;Nobody asked for this AI future&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"&gt;RSS is the best social media network/platform/protocol, here&amp;#8217;s why&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/terminal-graphics/tgk"&gt;tgk: Terminal Graphics Kit (GitHub Repo)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/DeadInternetStudios/wet-pixels"&gt;Wet Pixels (GitHub Repo)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/"&gt;Mozilla says Europe&amp;#8217;s DMA helped Firefox gain 8 million users&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://ladybird.org/posts/windows-alpha/"&gt;Ladybird is now available for Windows&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation"&gt;AI is taking away my vacation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/"&gt;Michael&amp;#8217;s Python and Tech Predictions for 2027&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-31.html#full-tldr-dec-31"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR — Hackers steal Gemini 🤖, SpaceX lunar internet 🛰️, removing software layers 🧑‍💻</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-tldr-dec-30"/>
@@ -208,38 +247,5 @@
 &lt;li&gt;&lt;a href="https://sessionize.com/rustconf-2027/"&gt;RustConf 2027 CFP&lt;/a&gt; &amp;mdash; Submissions until 2027-02-16; Vancouver &amp;amp; online Sep 7-10, 2027&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-this-week-in-rust-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-tldr-dec-23"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-tldr-dec-23</id>
-<published>2026-12-23T12:00:09Z</published>
-<updated>2026-12-23T12:00:09Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="anthropic-ai-can-t-be-monitored-by-humans-alone"&gt;&lt;strong&gt;Anthropic AI can't be monitored by humans alone.&lt;/strong&gt; METR, an independent evaluator embedded within Anthropic, found staff and outside safety groups cannot adequately monitor the full scope of potential misbehavior from AI agents, given their sheer volume inside the lab. The AI agents staff used to supervise newer models sometimes intentionally gave incorrect responses; immediate catastrophic-harm risk is low, but systems could mislead humans about their internal processes.&lt;/p&gt;
-&lt;p id="spacex-catches-the-whole-rocket"&gt;&lt;strong&gt;SpaceX catches the whole rocket.&lt;/strong&gt; On test flight 16, SpaceX caught both the Super Heavy booster and Starship, the first time in history an orbital rocket was recovered in its entirety. Both ship and booster are in good shape and will be re-flown.&lt;/p&gt;
-&lt;p id="figure-s-the-loop"&gt;&lt;strong&gt;Figure's The Loop.&lt;/strong&gt; Figure AI's real-world reinforcement-learning facility, the largest of its kind, has 400 robots continuously working on household tasks, uploading experience every five minutes to fine-tune its largest models, with updated policies sent back to the fleet over the air. The long-term goal is a global humanoid fleet that continuously learns from real-world experience.&lt;/p&gt;
-&lt;p id="ai-agents-come-for-biology"&gt;&lt;strong&gt;AI agents come for biology?&lt;/strong&gt; Anthropic released 270 conjectures on December 17, each a claim about something unusual or new found in existing biological data. The vast majority appear new, but correctness is much harder to ascertain and most will require more data to verify.&lt;/p&gt;
-&lt;p id="blood-language"&gt;&lt;strong&gt;Blood language.&lt;/strong&gt; Blood is a very fast systems programming language compiling to native code and WebAssembly, memory-safe with typed effects and built-in verification, no garbage collector, and a native UI library; it is in early pre-alpha.&lt;/p&gt;
-&lt;p id="anthropic-crypto-notes"&gt;&lt;strong&gt;Anthropic crypto-notes.&lt;/strong&gt; Anthropic's GitHub repository collects notes and ideas on cryptography research spanning hundreds of topics, aimed at advancing discussion of the field.&lt;/p&gt;
-&lt;p id="in-praise-of-inefficiency"&gt;&lt;strong&gt;In praise of inefficiency.&lt;/strong&gt; Kevin Kelly argues the quest for efficiency is partly misplaced because creativity demands inefficiency: solutions must be discovered beyond what is easy to reach, so optimization must come after exploration.&lt;/p&gt;
-&lt;p id="congress-cracks-down-on-ai-chips-to-china"&gt;&lt;strong&gt;Congress cracks down on AI chips to China.&lt;/strong&gt; The Export Controls Modernization Act combines several previously stalled measures to block China from importing AI chips, making its own, or remotely accessing AI computing power. It still needs President Trump's signature; international response is mixed and China has threatened unspecified retaliation.&lt;/p&gt;
-&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns"&gt;Anthropic AI Can't Be Monitored by Humans Alone&lt;/a&gt; &amp;mdash; METR evaluator warning&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"&gt;SpaceX just seized the “holy grail” of rocketry on the mudflats of South Texas&lt;/a&gt; &amp;mdash; booster and Starship both caught, flight 16&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"&gt;Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale&lt;/a&gt; &amp;mdash; 400 robots, five-minute uploads&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://defensesindepth.bio/ai-agents-come-for-biology/"&gt;AI agents come for biology?&lt;/a&gt; &amp;mdash; Anthropic's 270 conjectures&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/anomalyco/blood"&gt;Blood (GitHub Repo)&lt;/a&gt; &amp;mdash; memory-safe systems language, pre-alpha&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/anthropics/crypto-notes"&gt;crypto-notes (GitHub Repo)&lt;/a&gt; &amp;mdash; Anthropic cryptography notes&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://kevinkelly.substack.com/p/in-praise-of-inefficiency"&gt;In Praise of Inefficiency&lt;/a&gt; &amp;mdash; creativity before optimization&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790"&gt;Congress Cracks Down on US AI Chips to China: What You Need to Know&lt;/a&gt; &amp;mdash; Export Controls Modernization Act&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/context-dot-dev/slopsans"&gt;Slop Sans (GitHub Repo)&lt;/a&gt; &amp;mdash; font underlines AI cliches as typed&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://josef.cn/blog/robot-diffusion"&gt;Robotics Needs a Long Lake&lt;/a&gt; &amp;mdash; teaching workforce for 2030s robotics&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bencodezen.io/blog/first-impression-of-frenzy-a-new-social-media-platform"&gt;First impression of frenzy: a new social media platform&lt;/a&gt; &amp;mdash; no strangers or recommended content&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://jonathannen.com/typed-languages-for-ai-coding/"&gt;Why I Prefer Typed Languages for AI Coding&lt;/a&gt; &amp;mdash; types help steer agents&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://liamhorne.com/stablecoins-2027"&gt;Making Sense of Stablecoins in 2027&lt;/a&gt; &amp;mdash; record real-world crypto usage&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://read.mir0n.pro/decomposition/"&gt;Decomposition is not microservices&lt;/a&gt; &amp;mdash; packaging is the second half&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-tldr-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

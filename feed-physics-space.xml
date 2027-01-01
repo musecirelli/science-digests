@@ -4,8 +4,21 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-physics-space.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-physics-space.xml</id>
-<updated>2026-12-30T12:00:00Z</updated>
+<updated>2026-12-31T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>SpaceNews — Breaking: FCC approves Starcloud’s orbital data center constellation</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-31.html#issue-spacenews-breaking-dec-31"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-31.html#issue-spacenews-breaking-dec-31</id>
+<published>2026-12-31T12:00:09Z</published>
+<updated>2026-12-31T12:00:09Z</updated>
+<category term="Physics/Space"/>
+<content type="html">&lt;p id="fcc-approves-starcloud-s-orbital-data-centers"&gt;&lt;strong&gt;FCC approves Starcloud&amp;#8217;s orbital data centers.&lt;/strong&gt; The Federal Communications Commission approved startup Starcloud&amp;#8217;s proposed constellation of 88,000 orbital data-center satellites, the second such constellation the FCC has authorized; Starcloud must launch its first satellite no later than Dec. 30, 2033 (Jeff Foust).&lt;/p&gt;
+&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;FCC approves Starcloud&amp;#8217;s orbital data center constellation&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://spacenews.com/"&gt;SpaceNews&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-31.html#full-spacenews-breaking-dec-31"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>SpaceNews FIRST UP — Cislunar space and the national security space strategy</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-spacenews-first-up-dec-30"/>
@@ -205,91 +218,5 @@
 &lt;li&gt;&lt;a href="https://bigthink.com/starts-with-a-bang/true-cost-million-ai-data-centers-space/"&gt;The unaffordable true cost of 1 million AI data centers in space&lt;/a&gt; &amp;mdash; Other Interesting Space Stuff link.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://www.universetoday.com/"&gt;Universe Today Guide to Space&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-26.html#full-universe-today-dec-26"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>SpaceNews FIRST UP — NASA schedules ISS repair spacewalks</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-spacenews-first-up-dec-23"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-spacenews-first-up-dec-23</id>
-<published>2026-12-23T12:00:15Z</published>
-<updated>2026-12-23T12:00:15Z</updated>
-<category term="Physics/Space"/>
-<content type="html">&lt;p id="starship-fully-recovered"&gt;&lt;strong&gt;Starship fully recovered.&lt;/strong&gt; SpaceX caught Starship's upper stage at Starbase, Texas, at 2:45 p.m. Eastern Tuesday, after the same tower had captured the Super Heavy booster minutes after Monday's liftoff — the first recovery of both stages on one launch, which SpaceX calls the 'holy grail' of reusability. Elon Musk said both booster and ship will be reused, without giving a date.&lt;/p&gt;
-&lt;p id="iss-coolant-repair-spacewalks"&gt;&lt;strong&gt;ISS coolant repair spacewalks.&lt;/strong&gt; NASA scheduled spacewalks for Thursday and Saturday, with an optional third on Dec. 29, after one of the station's two coolant loops malfunctioned Monday. Astronauts will remove a failed pump and install a spare; Anil Menon and Canada's Joshua Kutryk will perform the first spacewalk.&lt;/p&gt;
-&lt;p id="italian-satellite-factory-opens"&gt;&lt;strong&gt;Italian satellite factory opens.&lt;/strong&gt; Turin-based Space Industries opened its 'Stellar HUB' factory this fall to build and test components and satellites for clients, with flexible space for primes needing extra room. Power-plant builder Comat financed the 20-million-euro ($21.4 million) facility, drawing on automotive, aviation and energy expertise.&lt;/p&gt;
-&lt;p id="rocket-lab-launches-loxsat"&gt;&lt;strong&gt;Rocket Lab launches LOXSAT.&lt;/strong&gt; An Electron lifted off from Launch Complex 1 in New Zealand at 12:16 a.m. Eastern Wednesday, placing Eta Space's NASA-funded LOXSAT in low Earth orbit to test storing liquid oxygen with passive and active cooling and transferring it between tanks. It was Electron's 25th launch this year, including four suborbital HASTE missions.&lt;/p&gt;
-&lt;p id="ariane-6-delayed-to-january"&gt;&lt;strong&gt;Ariane 6 delayed to January.&lt;/strong&gt; Arianespace postponed the MetOp-SGB1 weather satellite launch after a Tuesday ground-equipment 'technical event,' following earlier ground-system and weather delays. It will end 2026 with five Ariane 6 launches, below forecasts of six to seven; four were for Amazon Leo.&lt;/p&gt;
-&lt;p id="pld-space-tests-miura-5"&gt;&lt;strong&gt;PLD Space tests Miura 5.&lt;/strong&gt; The Spanish startup completed a first-stage wet dress rehearsal and a 120-second static-fire test of its TERPEL-C engine. A full-duration engine firing and integrated second-stage test remain before a first launch from French Guiana in the first half of 2027.&lt;/p&gt;
-&lt;p id="northstar-financial-warning"&gt;&lt;strong&gt;NorthStar financial warning.&lt;/strong&gt; The space-tracking company says Canada's Department of National Defence owes it 25.5 million Canadian dollars ($17.7 million) for unpaid space-surveillance work and warned it may not continue operations if not paid. NorthStar, public since an October SPAC merger, withdrew guidance projecting 41 million Canadian dollars in 2026 revenue.&lt;/p&gt;
-&lt;p id="beer-yeast-brewed-in-orbit"&gt;&lt;strong&gt;Beer yeast brewed in orbit.&lt;/strong&gt; Takasago Electric and brewery Isekado mixed yeast and wort in bottles aboard the ISS; the bottles return to Earth in May. The yeast will then brew a 'Space-grown Yeast Ale' that may be sold commercially.&lt;/p&gt;
-&lt;p id="notable-stories-16"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;SpaceX catches Starship upper stage, completing full recovery&lt;/strong&gt; &amp;mdash; first both-stage recovery&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;NASA schedules ISS repair spacewalks&lt;/strong&gt; &amp;mdash; coolant-loop pump replacement&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Space Industries opens Stellar HUB satellite factory in Turin&lt;/strong&gt; &amp;mdash; 20M euro facility&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rocket Lab launches NASA-funded LOXSAT cryogenic depot test&lt;/strong&gt; &amp;mdash; Electron's 25th launch of 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Arianespace postpones Ariane 6 MetOp-SGB1 launch to January&lt;/strong&gt; &amp;mdash; ground equipment issue&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;PLD Space completes Miura 5 wet dress rehearsal and engine test&lt;/strong&gt; &amp;mdash; first launch H1 2027&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;NorthStar Earth and Space issues financial warning over unpaid Canadian defence bill&lt;/strong&gt; &amp;mdash; C$25.5M owed&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Japanese companies brew beer yeast aboard the ISS&lt;/strong&gt; &amp;mdash; Reuters; returns in May&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://spacenews.com/"&gt;SpaceNews FIRST UP&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-spacenews-first-up-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>SpaceNews Europe Report — Europe Report: ESA funds new human spaceflight program</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-spacenews-europe-dec-23"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-spacenews-europe-dec-23</id>
-<published>2026-12-23T12:00:16Z</published>
-<updated>2026-12-23T12:00:16Z</updated>
-<category term="Physics/Space"/>
-<content type="html">&lt;p id="esa-funds-its-own-human-spaceflight"&gt;&lt;strong&gt;ESA funds its own human spaceflight.&lt;/strong&gt; ESA member states meeting in Rome on Dec. 15 agreed to redirect 260 million euros from exploration programs — mainly the canceled lunar Gateway and Mars Sample Return efforts and unneeded Rosalind Franklin rover reserves — to a new European human spaceflight program. Director General Josef Aschbacher called it a historic step toward autonomy, with work starting immediately ahead of the 2028 ministerial meeting that will shape spacecraft and technology priorities.&lt;/p&gt;
-&lt;p id="german-space-command-to-quintuple"&gt;&lt;strong&gt;German Space Command to quintuple.&lt;/strong&gt; Germany plans to add 1,100 posts by 2029 to its roughly 250-person Space Command, part of a wider expansion adding 7,100 posts to the Air and Space Force (to 34,500) and about 3,800 to the Cyber and Information Domain Service (to roughly 19,000). The plan includes a new satellite control center, a space academy, and a battalion for electronic warfare in space.&lt;/p&gt;
-&lt;p id="arianespace-nears-22-launch-iris-deal"&gt;&lt;strong&gt;Arianespace nears 22-launch IRIS² deal.&lt;/strong&gt; The European Commission is finalizing an agreement for 22 Ariane 6 launches for the 348-satellite IRIS² sovereign connectivity constellation, starting in low Earth orbit, then medium Earth orbit, then a large LEO batch. Launching all IRIS² satellites on Ariane 6 would validate Arianespace but squeeze European startups PLD Space, MaiaSpace, and Isar Aerospace.&lt;/p&gt;
-&lt;p id="germany-s-responsive-space-satellites"&gt;&lt;strong&gt;Germany's responsive-space satellites.&lt;/strong&gt; The German Space Agency DLR is spearheading a national program to launch four domestically built satellites for rendezvous and proximity operations by 2028.&lt;/p&gt;
-&lt;p id="missile-warning-from-geo"&gt;&lt;strong&gt;Missile warning from GEO.&lt;/strong&gt; Germany's Armed Forces contracted Airbus Defence and Space, with OHB, to build a pair of heat-sensing early-warning satellites, putting Germany in the small circle of nations able to detect missile launches from orbit.&lt;/p&gt;
-&lt;p id="bodyguard-satellites-raise-seed-money"&gt;&lt;strong&gt;Bodyguard satellites raise seed money.&lt;/strong&gt; German-U.S. startup iSEE closed an 11 million euro (about $12 million) seed round to advance bodyguard and space domain awareness satellites.&lt;/p&gt;
-&lt;p id="european-industry-moves"&gt;&lt;strong&gt;European industry moves.&lt;/strong&gt; Turin's Space Industries opened a differentiated 20 million euro ($21.4 million) factory in October; Spain's Arquimea pledged 50 million euros for two prototype LEO broadband satellites toward a possible 288-satellite constellation; and Denmark's Terma bought small-satellite builder Space Inventor for over 100 million euros.&lt;/p&gt;
-&lt;p id="servicing-and-laser-links"&gt;&lt;strong&gt;Servicing and laser links.&lt;/strong&gt; Astroscale is opening a new cleanroom in France, sold its Israeli entity, and is eyeing Germany as debris-removal funding shifts, while Lithuania's Astrolight linked a satellite to its suitcase-sized POLARIS optical ground terminal, a potential alternative to conventional optical ground stations.&lt;/p&gt;
-&lt;p id="notable-stories-17"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;ESA funds human spaceflight and exploration&lt;/strong&gt; &amp;mdash; 260M euros redirected; Rome Dec. 15&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;German Space Command plans five-fold expansion&lt;/strong&gt; &amp;mdash; 1,100 posts by 2029&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Arianespace finalizing 22-launch deal for IRIS²&lt;/strong&gt; &amp;mdash; 348 satellites on Ariane 6&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;German Space Agency jumpstarts four-satellite responsive space mission&lt;/strong&gt; &amp;mdash; Rendezvous/proximity ops by 2028&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Italian startup Space Industries maps growth plans for new factory&lt;/strong&gt; &amp;mdash; 20M euro Turin factory&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Germany tasks Airbus, OHB with building GEO missile-warning satellites&lt;/strong&gt; &amp;mdash; Heat-sensing early warning pair&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Spanish company pledges 50 million euros for prototype LEO broadband satellites&lt;/strong&gt; &amp;mdash; Arquimea; up to 288 satellites&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;iSEE raises $12 million for bodyguard satellites&lt;/strong&gt; &amp;mdash; 11M euro seed round&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Terma acquires Space Inventor, eyes European defense market&lt;/strong&gt; &amp;mdash; Deal over 100M euros&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Astroscale expands in France, exits Israel as debris removal market evolves&lt;/strong&gt; &amp;mdash; New French cleanroom&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Astrolight established an optical link between a satellite and a suitcase-sized ground terminal&lt;/strong&gt; &amp;mdash; POLARIS laser terminal demo&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://spacenews.com/"&gt;SpaceNews Europe Report&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-spacenews-europe-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>SpaceNews Editor's Choice — Editor's Choice: SpaceX completes full Starship catch</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#issue-spacenews-editors-choice-dec-23"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-23.html#issue-spacenews-editors-choice-dec-23</id>
-<published>2026-12-23T12:00:17Z</published>
-<updated>2026-12-23T12:00:17Z</updated>
-<category term="Physics/Space"/>
-<content type="html">&lt;p id="spacex-catches-the-whole-starship"&gt;&lt;strong&gt;SpaceX catches the whole Starship.&lt;/strong&gt; On Flight 16, launched Dec. 21, Ship 43 reached orbit and was caught on return while Super Heavy Booster 23 was caught by the launch tower six and a half minutes after liftoff — the first current-version booster to return successfully. “For the first time in human history, we have fully recovered an orbital launch system,” webcast host Kate Tice said; the test now is whether SpaceX can repeat it reliably.&lt;/p&gt;
-&lt;p id="a-landmark-year-in-space"&gt;&lt;strong&gt;A landmark year in space.&lt;/strong&gt; The editor's year-end pick sits alongside Voyager reaching one light-day from Earth, the Roman space telescope sending back its first views, and confirmation of a space-based interceptor test.&lt;/p&gt;
-&lt;p id="china-sets-a-launch-record"&gt;&lt;strong&gt;China sets a launch record.&lt;/strong&gt; China reached 95 launch attempts this calendar year after a trio of recent missions, breaking its previous record of 92 launches in 2025.&lt;/p&gt;
-&lt;p id="nasa-organizes-its-moon-base"&gt;&lt;strong&gt;NASA organizes its moon base.&lt;/strong&gt; NASA is centralizing control of its Moon Base initiative with a planned mission control center to integrate landers, rovers, and other commercial systems from older programs into one coordinated lunar-surface operation. Program manager Carlos García-Galán said the basis for that coordination must be set now.&lt;/p&gt;
-&lt;p id="propellant-depot-test-flies"&gt;&lt;strong&gt;Propellant depot test flies.&lt;/strong&gt; A Rocket Lab Electron launched a NASA-funded spacecraft to test technologies needed for orbital propellant depots.&lt;/p&gt;
-&lt;p id="iss-coolant-repairs"&gt;&lt;strong&gt;ISS coolant repairs.&lt;/strong&gt; NASA announced plans for as many as three spacewalks outside the International Space Station in the next week to repair the station's coolant system.&lt;/p&gt;
-&lt;p id="export-controls-eased"&gt;&lt;strong&gt;Export controls eased.&lt;/strong&gt; The U.S. State Department dropped more than a dozen spacecraft components and services from ITAR, easing export controls in a long-awaited bid to make U.S. companies more competitive.&lt;/p&gt;
-&lt;p id="new-space-command-leader"&gt;&lt;strong&gt;New Space Command leader.&lt;/strong&gt; The Senate confirmed Lt. Gen. David Miller on Dec. 20 to lead U.S. Space Command; the Space Force's top strategy and budget official will receive a fourth star and succeed Gen. Stephen Whiting.&lt;/p&gt;
-&lt;p id="notable-stories-18"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;SpaceX completes full Starship catch on Flight 16&lt;/strong&gt; &amp;mdash; Ship 43 and Booster 23 both caught&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Voyager reaches one light-day from Earth&lt;/strong&gt; &amp;mdash; 2026 milestone&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Roman space telescope sends back first views&lt;/strong&gt; &amp;mdash; 2026 milestone&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Space-based interceptor test confirmed&lt;/strong&gt; &amp;mdash; 2026 milestone&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;China reaches 95 launch attempts, breaking 2025 record of 92&lt;/strong&gt; &amp;mdash; Significant digit&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;NASA centralizes control of its moon base initiative&lt;/strong&gt; &amp;mdash; Planned lunar mission control center&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rocket Lab Electron launches NASA propellant-depot technology test&lt;/strong&gt; &amp;mdash; Orbital depot tech&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;NASA plans up to three ISS spacewalks to repair coolant system&lt;/strong&gt; &amp;mdash; Next week&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;State Department drops spacecraft items from ITAR&lt;/strong&gt; &amp;mdash; Export controls eased&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Senate confirms Lt. Gen. David Miller to lead U.S. Space Command&lt;/strong&gt; &amp;mdash; Succeeds Gen. Stephen Whiting&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://spacenews.com/"&gt;SpaceNews Editor&amp;#x27;s Choice&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#full-spacenews-editors-choice-dec-23"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

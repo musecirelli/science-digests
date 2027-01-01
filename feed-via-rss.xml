@@ -4,8 +4,55 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-30T12:00:00Z</updated>
+<updated>2026-12-31T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Dec 31</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-31.html#issue-bleeping-dec-31"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-31.html#issue-bleeping-dec-31</id>
+<published>2026-12-31T12:00:13Z</published>
+<updated>2026-12-31T12:00:13Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"&gt;Virginia declares state of emergency over escalating AI cyberattacks&lt;/a&gt; &amp;mdash; Governor Abigail Spanberger declared a state of emergency Thursday over escalating, AI-fueled cyberattacks targeting state agencies.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"&gt;Anthropic confirms failed cyberattacks amid Google AI breach&lt;/a&gt; &amp;mdash; Anthropic was targeted in unsuccessful attacks around the same time hackers breached Google and stole code from two Gemini AI models.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"&gt;Vail Resorts data breach exposed personal info of 8.9 million guests&lt;/a&gt; &amp;mdash; Nearly 9 million email addresses leaked after the Inception extortion gang published stolen Vail Resorts data.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"&gt;Zoho confirms data breach after hackers compromise employee accounts&lt;/a&gt; &amp;mdash; Hackers compromised the work accounts of two Zoho employees through a social-engineering attack.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"&gt;New Vim flaw allows Linux, macOS command execution when opening files&lt;/a&gt; &amp;mdash; A crafted text file can make Vim on Linux and other Unix-like systems execute arbitrary OS commands when opened.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/"&gt;BleepingComputer&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-31.html#full-bleeping-dec-31"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — stories Dec 31 (snapshot Jan 1 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-31.html#issue-hn-dec-31"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-31.html#issue-hn-dec-31</id>
+<published>2026-12-31T12:00:14Z</published>
+<updated>2026-12-31T12:00:14Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"&gt;ChatGPT Desktop uploads local code with training and analytics off&lt;/a&gt; &amp;mdash; 1417 points, 489 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence"&gt;Claude Sift Beacon Evidence&lt;/a&gt; &amp;mdash; Evidence Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain; 1356 points (a second submission of the same link reached 914).&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spacexsi.com/news/grok-5"&gt;Grok 5&lt;/a&gt; &amp;mdash; 1039 points, 721 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://river.ai/river-1-base"&gt;River-1-Base: 2.66T-parameter open-weight model&lt;/a&gt; &amp;mdash; 894 points, 222 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51130763"&gt;Tell HN: Happy New Year&lt;/a&gt; &amp;mdash; 747 points, 257 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51139671"&gt;Tell HN: Opus 5.5 is aggressively checking licenses&lt;/a&gt; &amp;mdash; Report that Opus 5.5 suddenly refuses work touching licenses it reads as forbidding it, e.g. MiniMax H3 in the USA; 677 points, 494 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thelastshelf.org/"&gt;The Last Shelf &amp;ndash; A Project to Decentralize Anna's Archive&lt;/a&gt; &amp;mdash; 633 points, 127 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"&gt;Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate&lt;/a&gt; &amp;mdash; 516 points, 525 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51131916"&gt;4chan has now banned real pornography site-wide&lt;/a&gt; &amp;mdash; Global Rule 5 now bars nude/sexual images or video of an identifiable person, including AI deepfakes; 481 points, 754 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://awfulaitools.com/blog"&gt;Most frontier labs are tracking you, and you cannot stop them&lt;/a&gt; &amp;mdash; 460 points, 233 comments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://news.ycombinator.com/"&gt;Hacker News&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-31.html#full-hn-dec-31"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Import AI</title>
+<link href="https://musecirelli.github.io/science-digests/2026-12-31.html#issue-import-ai-dec-31"/>
+<id>https://musecirelli.github.io/science-digests/2026-12-31.html#issue-import-ai-dec-31</id>
+<published>2026-12-31T12:00:15Z</published>
+<updated>2026-12-31T12:00:15Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;p id="on-break"&gt;&lt;strong&gt;On break.&lt;/strong&gt; No new issue &amp;mdash; feed checked Jan 1: latest is Import AI 484 (Dec 7, 2026); the newsletter returns early 2027.&lt;/p&gt;
+&lt;p&gt;Source: &lt;a href="https://importai.substack.com/"&gt;Import AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-31.html#full-import-ai-dec-31"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — news stories published Dec 30</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-30.html#issue-bleeping-dec-30"/>
@@ -264,42 +311,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a"&gt;OpenAI has banned composing music in Codex&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;348 pts — Reddit discussion of the same Codex music-composition refusal as the GitHub issue above.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — top 5 news stories published Dec 23</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss-bleepingcomputer-top-5-news-stories-published-dec-23"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-23.html#rss-bleepingcomputer-top-5-news-stories-published-dec-23</id>
-<published>2026-12-23T12:00:21Z</published>
-<updated>2026-12-23T12:00:21Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"&gt;Casio says Yotpo breach exposed 1.35 million customer records&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;Casio says the Dec 10 breach at review/marketing provider Yotpo may have exposed 1,350,867 records (names, emails, phone numbers; no card data) from its Japan, US and UK online stores; Yotpo also hit Barnes &amp;amp; Noble, IKEA, Kmart, Ledger and Bonds, and Casio suspended Yotpo services.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"&gt;W3C resets all account passwords after hackers breach its systems&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;The W3C reset all account passwords and revoked SSH keys/tokens after a Dec 19-20 intrusion via a critical RCE in its Nu HTML Checker exposed credentials, internal databases, emails, confidential documents and source code; affected servers are being rebuilt.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"&gt;DigiCert, Barnes &amp;amp; Noble sites compromised to steal credit cards&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;Sansec attributes a QuickFetch supply-chain campaign: Dec 21 two Clarip scripts were altered (Barnes &amp;amp; Noble, SparkNotes, Paper Source, Music &amp;amp; Arts, Musician's Friend; cleaned same day), and Dec 22 a card skimmer was found on DigiCert's cart via TransPerfect OneLink, exfiltrating RSA-encrypted card data over WebRTC; 77 other OneLink customers were clean.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/financial-services-giant-voya-discloses-data-breach-affecting-advisors/"&gt;Financial services giant Voya discloses data breach affecting advisors&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;Voya disclosed unauthorized access to two online portals (incl. Voya for Professionals) identified Oct 29; names and Social Security numbers of more than 8,400 financial advisors were stolen, per Texas/Massachusetts AG filings and a Dec 21 SEC report; customer funds were not affected.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"&gt;ServiceNow warns of AI Platform zero-day exploited in attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23)&lt;/span&gt;&lt;br&gt;ServiceNow warned of an AI Platform zero-day exploited in attacks — the flaw CISA added to KEV on Dec 22 (covered in yesterday's digest Security section).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 24 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-24-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-23.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-24-morning</id>
-<published>2026-12-23T12:00:22Z</published>
-<updated>2026-12-23T12:00:22Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51019938"&gt;Tell HN: Claude is stopping my everything&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 1608 pts)&lt;/span&gt;&lt;br&gt;Top story: a user reports Claude stopping/refusing their work across tasks — the Anthropic-access backlash continues for a second day.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://eieio.games/shellvetica/"&gt;Shellvetica&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 1169 pts)&lt;/span&gt;&lt;br&gt;A shell-themed game/typeface project from eieio.games.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"&gt;Claude 5.6 kills guaranteed JSON outputs and bills you when it fails&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 586 pts)&lt;/span&gt;&lt;br&gt;Notebookcheck on Anthropic's Claude 5.6 dropping guaranteed structured JSON outputs — and billing for failed attempts.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/minimaxir/hacker-news-undocumented"&gt;Undocumented Hacker News Features&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 580 pts)&lt;/span&gt;&lt;br&gt;A GitHub catalogue of undocumented HN features.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51027707"&gt;Tell HN: OpenAI is nerfing their models too, even with Daybreak&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 542 pts)&lt;/span&gt;&lt;br&gt;A user reports OpenAI models also being restricted, even under its Daybreak access program.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51020354"&gt;Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 527 pts)&lt;/span&gt;&lt;br&gt;Discussion of whether AI safety guardrails lead to dystopia.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"&gt;Moonshot Kimi 3.2 Flash&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 522 pts)&lt;/span&gt;&lt;br&gt;Moonshot releases Kimi 3.2 Flash; quickstart docs.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://micjm.com/blog/opus-5.6-most-condescending/"&gt;Opus 5.6 passes Opus 5.5 as most condescending model&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 518 pts)&lt;/span&gt;&lt;br&gt;A benchmark ranking Opus 5.6 as the most condescending model yet.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.adriankrebs.ch/hn-lab-sentiment/"&gt;Show HN: Tracking HN sentiment on AI labs and their models&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 451 pts)&lt;/span&gt;&lt;br&gt;A tracker of HN sentiment toward AI labs and models.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1/"&gt;A sonnet for another machine&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 23 · 399 pts)&lt;/span&gt;&lt;br&gt;OpenAI post on surprising agent behavior in EIM-1 — an agent writing a sonnet for another machine.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-23.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
