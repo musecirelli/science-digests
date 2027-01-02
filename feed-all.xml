@@ -4,8 +4,421 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-all.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-all.xml</id>
-<updated>2026-12-31T12:00:00Z</updated>
+<updated>2027-01-01T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>TLDR AI — Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-tldr-ai-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-tldr-ai-jan-1</id>
+<published>2027-01-01T12:00:00Z</published>
+<updated>2027-01-01T12:00:00Z</updated>
+<category term="AI/Tech"/>
+<content type="html">&lt;p id="introducing-grok-5"&gt;&lt;strong&gt;Introducing Grok 5.&lt;/strong&gt; Grok 5 is built for hard problems in engineering, math, and science, with API pricing 50% off during the beta. The model is described as helpful without compromising on security, on the Pareto frontier of cost-efficiency, and costing less than half of other frontier models on some benchmarks.&lt;/p&gt;
+&lt;p id="chatgpt-desktop-sends-code-with-analytics-off"&gt;&lt;strong&gt;ChatGPT Desktop sends code with analytics off.&lt;/strong&gt; A security analysis found ChatGPT Desktop sends local code changes to an OpenAI analytics endpoint even with model training and analytics turned off. Each turn can upload up to 1 MiB of code changes in plain text, including work that was never committed.&lt;/p&gt;
+&lt;p id="ai-labs-hire-outside-safety-auditors"&gt;&lt;strong&gt;AI labs hire outside safety auditors.&lt;/strong&gt; OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon, Microsoft, and other major tech companies signed a non-binding White House accord to hire independent auditors to monitor AI safety, create designated internal assurance teams, and form board-level committees to monitor internal controls. The firms must now define what makes a 'safe' model; external auditing has previously been criticized as industry-funded and unable to fully scrutinize model behavior.&lt;/p&gt;
+&lt;p id="the-state-of-llms-in-2026"&gt;&lt;strong&gt;The state of LLMs in 2026.&lt;/strong&gt; Sebastian Raschka's annual review finds the best open-weight models now trail the best proprietary ones by roughly three to six months, counts 98 major open-weight releases in 2026 with December the busiest month, and says efficiency drove most of the year's architecture changes.&lt;/p&gt;
+&lt;p id="ai-auditors-catch-more-errors-working-alone-first"&gt;&lt;strong&gt;AI auditors catch more errors working alone first.&lt;/strong&gt; In a 240-session experiment, the developer of Chorus found agents that reviewed files independently before comparing notes caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a single agent. On one tricky billing error, independent reviewers caught it 19 times in 20 attempts; a single agent caught it nine times.&lt;/p&gt;
+&lt;p id="four-people-built-river-s-2-66t-model"&gt;&lt;strong&gt;Four people built River's 2.66T model.&lt;/strong&gt; River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters, built by a team of four in about 60 days.&lt;/p&gt;
+&lt;p id="blood-wants-a-standard-library-for-everything"&gt;&lt;strong&gt;Blood wants a standard library for everything.&lt;/strong&gt; Blood is a new programming language intended to be a vertically integrated everything language whose standard library will include almost everything so compiler and libraries can be upgraded together, preventing packages from clashing due to external dependencies. It still relies on outside projects such as Clang, OpenSSL, and AWS-LC for some of the hardest parts.&lt;/p&gt;
+&lt;p id="meta-s-rml-agent-checks-failed-experiments"&gt;&lt;strong&gt;Meta's RML-Agent checks failed experiments.&lt;/strong&gt; RML-Agent is a set of methods from Meta that help AI agents doing machine learning research avoid being misled by a single experiment: one finds the cause of a failed experiment before counting it against an idea, and a second, still in progress, retests promising results before trusting them.&lt;/p&gt;
+&lt;p id="the-time-you-didn-t-hear"&gt;&lt;strong&gt;The time you didn't hear.&lt;/strong&gt; An essay argues humans have discovered how to build a vast industrial apparatus that can convert electricity into progress on an increasingly broad range of scientific and technological problems, but who decides how the machine will be used, how it will reshape the economy, and what humans will do with the progress is yet to be determined — and the political system has so far drawn blanks.&lt;/p&gt;
+&lt;p id="2026-s-most-insightful-ai-interviews-were-in-chinese"&gt;&lt;strong&gt;2026's most insightful AI interviews were in Chinese.&lt;/strong&gt; A curated set of 2026 Mandarin podcast interviews with prominent researchers; Chinese interviewees tend to share more openly and speak in more concrete, grounded terms, while Western interviewees spend most of their time on vague timelines while avoiding safety issues and dodging concrete questions.&lt;/p&gt;
+&lt;p id="enterprise-ai-diffusion-in-2027"&gt;&lt;strong&gt;Enterprise AI diffusion in 2027.&lt;/strong&gt; A few thoughts on what the diffusion of enterprise AI looks like in 2027: AI is improving in some areas faster than others, giving time to figure out how to adapt to a new way of working and handle the change as a society and economy.&lt;/p&gt;
+&lt;p id="what-to-expect-from-anthropic"&gt;&lt;strong&gt;What to expect from Anthropic.&lt;/strong&gt; Anthropic will publish a set of principles on how it will operate around user privacy, audit its vendor relationships and data collection practices, and increase staffing and infrastructure investments in the area.&lt;/p&gt;
+&lt;p id="gemini-4-neon-2-spotted"&gt;&lt;strong&gt;Gemini 4 Neon 2 spotted.&lt;/strong&gt; Gemini 4 Neon 2 was spotted in a Linux kernel bug test, where the model found four of ten kernel bugs that an AI code reviewer had missed.&lt;/p&gt;
+&lt;p id="alibaba-releases-three-piccolo-models"&gt;&lt;strong&gt;Alibaba releases three Piccolo models.&lt;/strong&gt; Alibaba's AgentScope team released 4B, 9B, and 27B Piccolo models that choose actions from text or screenshots.&lt;/p&gt;
+&lt;p id="baseten-opens-trusted-access-applications"&gt;&lt;strong&gt;Baseten opens Trusted Access applications.&lt;/strong&gt; Approved teams are expected to get access in early 2027.&lt;/p&gt;
+&lt;p id="notable-stories"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://spacexsi.com/news/grok-5"&gt;Introducing Grok 5&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://smooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"&gt;ChatGPT Desktop Sends Code With Analytics Off&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"&gt;AI labs hire outside safety auditors under White House accord&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"&gt;The State of LLMs in 2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness"&gt;AI Auditors Catch More Errors Working Alone First&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://river.ai/river-1-base"&gt;Four People Built River&amp;#x27;s 2.66T Model&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.sulat.com/2027/01/01/blood-standard-library/"&gt;Blood wants a standard library for everything&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/facebookresearch/rml-agent"&gt;Meta&amp;#x27;s RML-Agent Checks Failed Experiments&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.hyperdimensional.co/p/the-time-you-didnt-hear"&gt;The Time You Didn&amp;#x27;t Hear&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://teapearce.github.io/blog/zhongwenpodcasts/"&gt;2026&amp;#x27;s most insightful AI interviews were in Chinese&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://threadreaderapp.com/thread/2138684821333537222.html"&gt;Thoughts on what the diffusion of enterprise AI looks like in 2027&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://threadreaderapp.com/thread/2138823724597948788.html"&gt;What you can expect from Anthropic over the next few days and weeks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/"&gt;Gemini 4 Neon 2 spotted in a Linux kernel bug test&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.sulat.com/2027/01/01/piccolo-1-5"&gt;Alibaba Releases Three Piccolo Models&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.baseten.co/blog/introducing-baseten-trusted-access/"&gt;Baseten Opens Trusted Access Applications&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech/ai"&gt;TLDR AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-tldr-ai-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>The Rundown AI — 🔮 The Rundown’s 2027 AI predictions</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-rundown-ai-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-rundown-ai-jan-1</id>
+<published>2027-01-01T12:00:01Z</published>
+<updated>2027-01-01T12:00:01Z</updated>
+<category term="AI/Tech"/>
+<content type="html">&lt;p id="the-rundown-s-2027-ai-predictions"&gt;&lt;strong&gt;The Rundown's 2027 AI predictions.&lt;/strong&gt; Darren predicts Adobe rolls out something big in 2027 seamlessly building in AI video and motion graphics, a make-or-break moment; Zach predicts AI discovers a cure for a major disease like a type of cancer from a frontier lab's internal model, as 2026's math progress plays out in drug discovery; Jennifer predicts robotaxis spread to dozens more cities, humanoids face the test of working full shifts day after day, and more home humanoids reach living rooms after 1X's first deliveries; Jason predicts embodied AI breaks out, with far more AI in cameras, robots, and cars and home robots becoming real consumer products.&lt;/p&gt;
+&lt;p id="rowan-s-corner-talk-it-out-with-voice-mode"&gt;&lt;strong&gt;Rowan's Corner: talk it out with voice mode.&lt;/strong&gt; Voice mode in ChatGPT or Claude lets you have a full conversation hands-free — useful as a thought partner on long drives, for practicing difficult conversations, learning a language with corrections, and getting personalized lessons with quizzes on a walk. It can now be interrupted mid-sentence and research while you talk, and with connected apps can do things for you while you talk.&lt;/p&gt;
+&lt;p id="build-a-january-kanban-board-with-ai"&gt;&lt;strong&gt;Build a January Kanban board with AI.&lt;/strong&gt; List tasks, minutes, and blockers with work in progress limited to one task; ask AI for one tab-separated row per task (name, minutes, status, no header) to paste into a Kanban tool; finish one card before moving the next into Doing, keep blocked tasks in Waiting, and update minutes when a task runs long.&lt;/p&gt;
+&lt;p id="anthropic-s-hidden-claude-checks-cause-backlash"&gt;&lt;strong&gt;Anthropic's hidden Claude checks cause backlash.&lt;/strong&gt; Anthropic pulled a hidden fraud test, Umber Finch, from Claude's desktop app that hit under 10% of personal accounts and could count key presses with no warning; two subscribers filed a would-be class action saying the app sought Anthropic's sign-off to scan a computer but never asked the customer. A researcher found a separate tracker that sent chat titles and links, account ID, and Mac hardware profile to fraud firm Sift; Anthropic confirmed it unintentionally sent Sift chat titles plus some users' locations, and engineering head Rahul Patil apologized for both incidents. OpenAI admitted its own slip: a bug introduced in June had its Codex app uploading users' code changes even if they had opted out of analytics.&lt;/p&gt;
+&lt;p id="jean-r-mi-s-ai-bot-finishes-reports-on-the-drive-back"&gt;&lt;strong&gt;Jean Rémi's AI bot finishes reports on the drive back.&lt;/strong&gt; A real estate agent in France built a Grok bot that reads photos of listing sheets and documents to create CRM listings, then takes property photos plus a voice price estimate and key points during the drive back to produce a full valuation report and draft client email within about 15 minutes.&lt;/p&gt;
+&lt;p id="trending-ai-tools"&gt;&lt;strong&gt;Trending AI tools.&lt;/strong&gt; Qwen-Audio-4 (Alibaba's voice models for live conversation, transcription, and speech), Gemini for Mac (Google's desktop app that clicks through tasks for you), Ideogram Canvas (visual workspace for reusable image and video workflows), and Voice Design v4 (ElevenLabs' tool that creates AI voices from a text description).&lt;/p&gt;
+&lt;p id="grok-5-in-beta"&gt;&lt;strong&gt;Grok 5 in beta.&lt;/strong&gt; SpaceXSI rolled out Grok 5 in beta, reporting scores that top rival frontier models on several coding and knowledge work tests, trailing only Anthropic and OpenAI models on Artificial Analysis' Intelligence Index.&lt;/p&gt;
+&lt;p id="river-1-base-released"&gt;&lt;strong&gt;River-1-Base released.&lt;/strong&gt; River AI, from xAI co-founder Igor Babuschkin, released River-1-Base, a new open model it says beats any other open model it has tested, using less than half the training data of DeepSeek V4 Pro's base version.&lt;/p&gt;
+&lt;p id="encryption-methods-most-at-risk"&gt;&lt;strong&gt;Encryption methods most at risk.&lt;/strong&gt; The NSA and four other US agencies named the encryption methods most at risk from AI labs' recent math discoveries, flagging three for immediate fixes and a fourth, widely used type for a quick replacement.&lt;/p&gt;
+&lt;p id="suleyman-s-15-predictions-for-2027"&gt;&lt;strong&gt;Suleyman's 15 predictions for 2027.&lt;/strong&gt; Microsoft AI CEO Mustafa Suleyman posted 15 predictions including AI out-diagnosing top doctors, 100K+ humanoid robots shipped, and rogue agents that humans have to fight out of a data center.&lt;/p&gt;
+&lt;p id="security-as-anthropic-s-top-priority"&gt;&lt;strong&gt;Security as Anthropic's top priority.&lt;/strong&gt; Anthropic CEO Dario Amodei named security the lab's top priority for the new year, with hackers reportedly trying and failing to get in around the time Google's Gemini 4 code was stolen.&lt;/p&gt;
+&lt;p id="notable-stories-2"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;The Rundown&amp;#x27;s 2027 AI predictions&lt;/li&gt;
+&lt;li&gt;Rowan&amp;#x27;s Corner: Talk it out with voice mode&lt;/li&gt;
+&lt;li&gt;Build a January Kanban board with AI that fits your day&lt;/li&gt;
+&lt;li&gt;Anthropic&amp;#x27;s hidden Claude checks cause backlash&lt;/li&gt;
+&lt;li&gt;Jean Rémi&amp;#x27;s AI bot finishes reports on the drive back&lt;/li&gt;
+&lt;li&gt;Qwen-Audio-4&lt;/li&gt;
+&lt;li&gt;Gemini for Mac&lt;/li&gt;
+&lt;li&gt;Ideogram Canvas&lt;/li&gt;
+&lt;li&gt;Voice Design v4&lt;/li&gt;
+&lt;li&gt;SpaceXSI rolled out Grok 5 in beta&lt;/li&gt;
+&lt;li&gt;River AI released River-1-Base&lt;/li&gt;
+&lt;li&gt;NSA and four other agencies named encryption methods most at risk&lt;/li&gt;
+&lt;li&gt;Mustafa Suleyman posted 15 predictions for 2027&lt;/li&gt;
+&lt;li&gt;Dario Amodei named security Anthropic&amp;#x27;s top priority&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.therundown.ai/"&gt;The Rundown AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-rundown-ai-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>TLDR — Optimus 3 🤖, Grok 5 🧠, 2027 predictions 🔮</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-tldr-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-tldr-jan-1</id>
+<published>2027-01-01T12:00:02Z</published>
+<updated>2027-01-01T12:00:02Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="tesla-flexes-optimus-gen-3-autonomy"&gt;&lt;strong&gt;Tesla flexes Optimus Gen 3 autonomy.&lt;/strong&gt; Tesla released a 159-second video showing Optimus Gen 3 handling autonomous tasks such as playing soccer, navigating outdoor environments, and moving furniture without teleoperation, using purely onboard cameras and AI compute. The team is currently recruiting engineers as the Fremont robot line ramps.&lt;/p&gt;
+&lt;p id="spacexsi-launches-grok-5-in-closed-beta"&gt;&lt;strong&gt;SpaceXSI launches Grok 5 in closed beta.&lt;/strong&gt; Grok 5 is designed for coding, engineering, and knowledge work, with discounted beta API access limited to select enterprise teams. The 1.8-trillion-parameter model was trained in 11 days on 220,000 Nvidia GPUs using SpaceXSI's new C++ training system, and is said to assist with legitimate cybersecurity, machine learning, and game development work while blocking requests that could cause serious harm.&lt;/p&gt;
+&lt;p id="orbital-data-centers-approved"&gt;&lt;strong&gt;Orbital data centers approved.&lt;/strong&gt; The US FCC approved Starcloud to operate as many as 88,000 data center satellites. The Redmond, Washington startup raised $250 million from investors including Nvidia in August, was the first to use an Nvidia H100 chip in space, and has booked launches with Rocket Lab and Firefly Aerospace.&lt;/p&gt;
+&lt;p id="notes-on-industrial-robotics-in-2027"&gt;&lt;strong&gt;Notes on industrial robotics in 2027.&lt;/strong&gt; 2027 will be the year of robotics, with industrial throughput becoming the main bottleneck. China will close the software gap by the end of the year, well before US companies can create a supply chain like China's; US developers using Chinese manufacturing are giving Chinese manufacturers experience making robotic components at a scale difficult for anyone else to match, driving robotic labor prices down further.&lt;/p&gt;
+&lt;p id="2027-software-availability-predictions"&gt;&lt;strong&gt;2027 software availability predictions.&lt;/strong&gt; 2027 will see an increase in software outages driven by security issues; formal verification won't make a dent in availability, and AI-generated code won't move availability in either direction. There will be more internal dev infra incidents due to increased velocity, and non-code-gen AI use cases will drive novel incidents.&lt;/p&gt;
+&lt;p id="daniel-miessler-s-predictions-for-2027"&gt;&lt;strong&gt;Daniel Miessler's predictions for 2027.&lt;/strong&gt; This year AI shakes up everything from software to cybersecurity to the wider economy; companies need to prepare for AI attacks and get really good at end-to-end problem solving. People who want to make things should focus on problems as much as solutions, starting with what problems their skills make them capable of solving.&lt;/p&gt;
+&lt;p id="on-the-twilight-of-the-last-normal-year"&gt;&lt;strong&gt;On the twilight of the last normal year.&lt;/strong&gt; Steve Klabnik writes that 2026 was a year where everything needed to be re-evaluated and some old ways no longer make sense; 2026 was pretty unusual, but next year will feel like 10 times this year, especially due to recursive self-improvement.&lt;/p&gt;
+&lt;p id="the-biggest-us-public-companies-have-become-job-destroyers"&gt;&lt;strong&gt;The biggest US public companies have become job destroyers.&lt;/strong&gt; S&amp;amp;P 500 companies collectively employed over 5% fewer people at the end of November than at the start of the year, not replacing people when they leave and hiring only when necessary. The steepest losses were at the largest companies; office jobs have become scarcer with middle managers prime layoff targets, non-white-collar hiring has dropped, and entry-level jobs have dried up by the millions — and with years of AI-replacement experience by the next recession, many jobs are expected not to return.&lt;/p&gt;
+&lt;p id="five-ai-questions-for-the-eve-of-2027"&gt;&lt;strong&gt;Five AI questions for the eve of 2027.&lt;/strong&gt; The AI-positive visions of the AI revolution conspicuously lack concern for the elevation of human beings.&lt;/p&gt;
+&lt;p id="a-year-of-building-apps"&gt;&lt;strong&gt;A year of building apps.&lt;/strong&gt; What one builder learnt from a year of building apps: they don't want to build apps — not everyone wants to wrestle with UX, backend, and syncing issues.&lt;/p&gt;
+&lt;p id="china-set-for-measured-retaliation-to-us-chip-move"&gt;&lt;strong&gt;China set for measured retaliation to US chip move.&lt;/strong&gt; The phased rollout of US chip restrictions gives Chinese officials room to calibrate their response.&lt;/p&gt;
+&lt;p id="what-do-people-do-all-day"&gt;&lt;strong&gt;What do people do all day?&lt;/strong&gt; Technology changes the way people work, and some jobs do disappear, but new ones are created too.&lt;/p&gt;
+&lt;p id="a-few-predictions-for-2027"&gt;&lt;strong&gt;A few predictions for 2027.&lt;/strong&gt; A list of more controversial and risky calls that depart from the consensus.&lt;/p&gt;
+&lt;p id="my-2027-bingo-card"&gt;&lt;strong&gt;My 2027 bingo card.&lt;/strong&gt; Will MacAskill predicts AI capabilities will improve much faster than in recent years, the US government will get heavily involved in frontier AI development, and there will still be limited impact on the overall economy and a substantial chance of 'AI bearish' outcomes.&lt;/p&gt;
+&lt;p id="notable-stories-3"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"&gt;Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"&gt;SpaceXSI launches Grok 5 in closed beta and Ultra users&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"&gt;Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://urlahmed.com/2026/12/31/notes-on-industrial-robotics-in-2027/"&gt;Notes on Industrial Robotics in 2027&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://surfingcomplexity.blog/2026/12/31/2027-software-availability-predictions/"&gt;2027 Software Availability Predictions&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://danielmiessler.com/blog/predictions-2027"&gt;My Predictions for 2027&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://steveklabnik.com/writing/on-the-twilight-of-the-last-normal-year/"&gt;On the twilight of the last normal year&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6"&gt;The Biggest US Public Companies Have Become Job Destroyers&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.writingruxandrabio.com/p/five-ai-questions-for-the-eve-of"&gt;Five AI Questions for the Eve of 2027&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building"&gt;What I learnt from a year of building apps: I don&amp;#x27;t want to build apps&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"&gt;China Set to Start With Measured Retaliation to US Chip Move&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"&gt;What Do People Do All Day?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://ex.rs/a-few-predictions-for-2027/"&gt;A few predictions for 2027&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://willmacaskill.substack.com/p/my-2027-bingo-card"&gt;My 2027 Bingo Card&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://tldr.tech"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-tldr-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>This Week in Rust — This Week in Rust #684</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-this-week-in-rust-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-this-week-in-rust-jan-1</id>
+<published>2027-01-01T12:00:03Z</published>
+<updated>2027-01-01T12:00:03Z</updated>
+<category term="Computer Science"/>
+<content type="html">&lt;p id="announcing-rust-1-101-0"&gt;&lt;strong&gt;Announcing Rust 1.101.0.&lt;/strong&gt; The official Rust blog announced the Rust 1.101.0 release.&lt;/p&gt;
+&lt;p id="rust-foundation-board-updates"&gt;&lt;strong&gt;Rust Foundation board updates.&lt;/strong&gt; The Rust Foundation published its December 2026 board updates.&lt;/p&gt;
+&lt;p id="rust-in-2027-runtime-safety-as-the-new-normal"&gt;&lt;strong&gt;Rust in 2027: runtime safety as the new normal.&lt;/strong&gt; Niko Matsakis's smallcultfollowing post looks ahead to runtime safety becoming the new normal in Rust in 2027.&lt;/p&gt;
+&lt;p id="securing-rust-s-supply-chain-with-trusted-publishing"&gt;&lt;strong&gt;Securing Rust's supply chain with Trusted Publishing.&lt;/strong&gt; A post on securing Rust's supply chain with Trusted Publishing and the mistakes to avoid.&lt;/p&gt;
+&lt;p id="inside-a-provably-safe-gpu-kernel"&gt;&lt;strong&gt;Inside a provably safe GPU kernel.&lt;/strong&gt; A walkthrough from spec to proof for a provably safe GPU kernel, alongside a post on putting the design where the proof can see it.&lt;/p&gt;
+&lt;p id="the-admin-panel-is-dead"&gt;&lt;strong&gt;The admin panel is dead.&lt;/strong&gt; Long live the admin panel — an observations/thoughts piece on admin panels.&lt;/p&gt;
+&lt;p id="rust-walkthroughs"&gt;&lt;strong&gt;Rust walkthroughs.&lt;/strong&gt; Highlights include Bevy for Broadcast, OS sandboxing and black-box evals in a native Rust coding agent, an RFID sensor with ESP32 and Rust, learning procedural macros by reinventing thiserror, building Rsht (a native cross-platform YouTube/Shorts/music desktop client in Rust, egui, and libmpv), and single-threaded speedups after rayon at 100K stars.&lt;/p&gt;
+&lt;p id="zero-allocation-autodiff-research"&gt;&lt;strong&gt;Zero-allocation autodiff research.&lt;/strong&gt; Research on zero-allocation compiler-level reverse-mode autodiff for real-time robotics in Rust, auditing std::autodiff / LLVM Enzyme and rt-autodiff.&lt;/p&gt;
+&lt;p id="crate-of-the-week-du-t3"&gt;&lt;strong&gt;Crate of the Week: du-t3.&lt;/strong&gt; This week's crate is du-t3, a dependent type theory eDSL that runs directly inside Rust.&lt;/p&gt;
+&lt;p id="project-updates-and-performance-triage"&gt;&lt;strong&gt;Project updates and performance triage.&lt;/strong&gt; 430 pull requests were merged in the last week across compiler, library (including Vec::try_from_fn), Cargo, rustdoc, Clippy, and rust-analyzer. Compiler performance triage was a quiet holiday week but overall positive — mostly from not marking large closures as inline anymore, plus a big incremental win from changing how drop glue for coroutines is placed in codegen units; primary improvements averaged -15.8% against 1.2% primary regressions.&lt;/p&gt;
+&lt;p id="rfcs"&gt;&lt;strong&gt;RFCs.&lt;/strong&gt; The security team charter RFC was approved for implementation, the funding team charter entered final comment period, and a new RFC proposes partial impl blocks. No calls for testing were issued this week.&lt;/p&gt;
+&lt;p id="notable-stories-4"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"&gt;Announcing Rust 1.101.0&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://rustfoundation.org/media/rust-foundation-board-updates-december-2026/"&gt;Rust Foundation Board Updates&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/"&gt;Rust in 2027: Runtime safety as the new normal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kerkour.com/trusted-publishing"&gt;Securing Rust&amp;#x27;s supply chain with Trusted Publishing (and the mistakes to avoid)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nihalpasham.github.io/posts/inside-a-provably-safe-gpu-kernel/"&gt;Inside a Provably Safe GPU Kernel: From Spec to Proof&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://debasishg.github.io/blog/proof-centralize/"&gt;Put the design where the proof can see it&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spencer.imbleau.com/blog/bevy-for-broadcast/"&gt;Bevy for Broadcast&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://ftooling.dev/blog/os-sandboxing-and-black-box-evals"&gt;OS sandboxing and black-box evals in a native Rust coding agent&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://suddle.dev/posts/proc-macros/"&gt;Learn Procedural Macros by Reinventing thiserror&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://vilgelm.com/blog/34-after-rayon-getting-the-next-4-300-speedups-at-100k-stars-with/"&gt;After rayon: Single-Threaded Speedups at 100K Stars&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.5281/zenodo.25525336"&gt;Zero-Allocation Compiler-Level Reverse-Mode Autodiff for Real-Time Robotics in Rust&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://crates.io/crates/du-t3"&gt;du-t3 — Crate of the Week&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/rust-lang/rfcs/pull/4032"&gt;Security team charter (approved RFC)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/rust-lang/rfcs/pull/4045"&gt;RFC: partial impl blocks&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-this-week-in-rust-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>New Scientist Daily — Lifestyle tweaks for a healthier 2027</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-new-scientist-daily-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-new-scientist-daily-jan-1</id>
+<published>2027-01-01T12:00:04Z</published>
+<updated>2027-01-01T12:00:04Z</updated>
+<category term="General Science"/>
+<content type="html">&lt;p id="daily-multivitamin"&gt;&lt;strong&gt;Daily multivitamin.&lt;/strong&gt; Senior editor Chelsea Whyte started taking a daily multivitamin this year, based on a podcast on the surprising supplement pill that actually helps your brain.&lt;/p&gt;
+
+&lt;p id="light-bulbs-and-metabolism"&gt;&lt;strong&gt;Light bulbs and metabolism.&lt;/strong&gt; She changed out some home light bulbs after reporting that light bulbs may be wrecking your metabolism.&lt;/p&gt;
+
+&lt;p id="collagen-moisturiser-dropped"&gt;&lt;strong&gt;Collagen moisturiser dropped.&lt;/strong&gt; She quit an expensive face moisturiser after learning collagen supplements were not doing much for ageing skin.&lt;/p&gt;
+
+&lt;p id="midlife-diet-tweaks"&gt;&lt;strong&gt;Midlife diet tweaks.&lt;/strong&gt; From about 40 onwards, diet needs fine-tuning as systems that cope with excess blood sugar break down; focusing on specific nutrients might add a decade to your life.&lt;/p&gt;
+
+&lt;p id="sleep-perception-over-sleep-hours"&gt;&lt;strong&gt;Sleep perception over sleep hours.&lt;/strong&gt; New research suggests how we think about sleep can matter more than hours slept &amp;#8212; believing you are well rested can itself create the benefits of peaceful slumber.&lt;/p&gt;
+
+&lt;p id="reversing-frailty"&gt;&lt;strong&gt;Reversing frailty.&lt;/strong&gt; Frailty can arrive decades before old age, with some people in their 30s or 40s already pre-frail, but there are surprising ways to stay strong beyond weight training.&lt;/p&gt;
+
+&lt;p id="harnessing-brain-regeneration"&gt;&lt;strong&gt;Harnessing brain regeneration.&lt;/strong&gt; The controversial finding that brains generate new neurons surprisingly late in life points toward better treatments for stroke, dementia, and depression.&lt;/p&gt;
+
+&lt;p id="turn-things-around"&gt;&lt;strong&gt;Turn things around.&lt;/strong&gt; Dan Cossins details how he used psychology to come back from the worst year of his life, amid stressors like work, illness, and divorce.&lt;/p&gt;
+
+&lt;p id="delay-dementia-onset-by-13-years"&gt;&lt;strong&gt;Delay dementia onset by 13 years.&lt;/strong&gt; A study of 12,000 US adults suggests acting on three big dementia-prevention factors during your 50s can make a large difference later.&lt;/p&gt;
+
+&lt;p id="work-out-like-an-astronaut"&gt;&lt;strong&gt;Work out like an astronaut.&lt;/strong&gt; The principles that keep astronauts strong in microgravity can help resist the slow collapse of ageing, and it is not all about hitting the gym more.&lt;/p&gt;
+
+&lt;p id="salt-switch-and-iodine"&gt;&lt;strong&gt;Salt switch and iodine.&lt;/strong&gt; Iodine deficiency is rising in the UK, US, and Australia, and the fancy-salt fad may be reviving a problem that a century ago cut IQ, height, and thyroid health, writes Alice Klein.&lt;/p&gt;
+
+&lt;p id="resolutions-that-last-podcast"&gt;&lt;strong&gt;Resolutions that last (podcast).&lt;/strong&gt; A special &lt;em&gt;Change Your Mind&lt;/em&gt; episode covers the fresh-start effect, why adding a positive habit beats giving something up, and managing imposter syndrome.&lt;/p&gt;
+&lt;p id="notable-stories-5"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/podcasts/supplements-the-surprising-pill-that-actually-helps-your-brain/"&gt;Supplements: the surprising pill that actually helps your brain (podcast)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2582914-the-shock-revelation-that-light-bulbs-are-wrecking-your-metabolism/"&gt;The shock revelation that light bulbs are wrecking your metabolism&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2596816-the-scientific-truth-about-collagen-supplements/"&gt;The scientific truth about collagen supplements&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2579544-your-body-changes-as-you-age-and-so-should-your-diet-heres-how/"&gt;Midlife diet tweaks: your body changes as you age and so should your diet&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2515266-its-your-perception-of-sleep-thats-making-you-feel-tired-all-day/"&gt;Sleep deprived? Or do you just think so?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2516419-frailty-sets-in-far-earlier-than-youd-expect-but-you-can-reverse-it/"&gt;Reversing frailty: frailty sets in far earlier than you&amp;#8217;d expect, but you can reverse it&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2594221-your-brains-unexpected-ability-to-regenerate-and-how-to-harness-it/"&gt;Harnessing brain regeneration: your brain&amp;#8217;s unexpected ability to regenerate&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2526019-how-i-used-psychology-to-come-back-from-the-worst-year-of-my-life/"&gt;Turn things around: how I used psychology to come back from the worst year of my life&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Delay dementia onset by 13 years&lt;/li&gt;
+&lt;li&gt;Work out like an astronaut&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2520090-iodised-salt-has-become-uncool-but-many-of-us-need-to-eat-more-iodine/"&gt;Salt switch: iodised salt has become uncool but many of us need more iodine&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.newscientist.com/podcasts/the-scientific-secret-to-making-new-years-resolutions-that-last/"&gt;The scientific secret to making New Year&amp;#8217;s resolutions that last (podcast)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.newscientist.com/"&gt;New Scientist Daily&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-new-scientist-daily-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>ScienceAlert Daily — Today’s Top Science News</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-sciencealert-daily-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-sciencealert-daily-jan-1</id>
+<published>2027-01-01T12:00:05Z</published>
+<updated>2027-01-01T12:00:05Z</updated>
+<category term="General Science"/>
+<content type="html">&lt;p id="roman-concrete-mystery-solved"&gt;&lt;strong&gt;Roman concrete mystery solved.&lt;/strong&gt; We finally know how ancient Roman concrete stood the test of time.&lt;/p&gt;
+
+&lt;p id="destroying-forever-chemicals"&gt;&lt;strong&gt;Destroying &amp;#8216;forever chemicals&amp;#8217;.&lt;/strong&gt; Scientists found a key missing step in destroying PFAS &amp;#8216;forever chemicals&amp;#8217; &amp;#8212; blink and you&amp;#8217;ll miss it.&lt;/p&gt;
+
+&lt;p id="popcorn-universe"&gt;&lt;strong&gt;&amp;#8216;Popcorn Universe&amp;#8217;.&lt;/strong&gt; Astronomers propose that we live in a &amp;#8216;popcorn universe&amp;#8217;, with cosmic history literally poppin&amp;#8217;.&lt;/p&gt;
+
+&lt;p id="type-5-diabetes-recognized"&gt;&lt;strong&gt;Type 5 diabetes recognized.&lt;/strong&gt; A distinct new type of diabetes has officially been recognized in the US: type 5.&lt;/p&gt;
+
+&lt;p id="heart-death-days"&gt;&lt;strong&gt;Heart-death days.&lt;/strong&gt; Three days of the year stand out for heart-related deaths in the US, and experts warn the most dangerous time is happening right now.&lt;/p&gt;
+
+&lt;p id="2-000-species-at-home"&gt;&lt;strong&gt;2,000 species at home.&lt;/strong&gt; A study reveals we share our homes with more than 2,000 species of creepy crawlies.&lt;/p&gt;
+
+&lt;p id="fermented-a2-milk-in-mice"&gt;&lt;strong&gt;Fermented A2 milk in mice.&lt;/strong&gt; Fermented A2 milk with probiotics from human breast milk eased constipation in mice.&lt;/p&gt;
+
+&lt;p id="vanishing-y-chromosome"&gt;&lt;strong&gt;Vanishing Y chromosome.&lt;/strong&gt; The Y chromosome may be slowly vanishing, raising whether a new sex gene is the future of men.&lt;/p&gt;
+
+&lt;p id="jet-lag-lasts-longer-eastbound"&gt;&lt;strong&gt;Jet lag lasts longer eastbound.&lt;/strong&gt; Jet lag can affect sleep for up to two weeks after flying east, with exercise, timing, and direction all mattering.&lt;/p&gt;
+
+&lt;p id="seeing-an-atom-without-light"&gt;&lt;strong&gt;Seeing an atom without light.&lt;/strong&gt; A breakthrough lets physicists &amp;#8216;see&amp;#8217; an atom&amp;#8217;s quantum state without shining light on it, a potential quantum-computing upgrade.&lt;/p&gt;
+&lt;p id="notable-stories-6"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;We Finally Know How Ancient Roman Concrete Stood The Test of Time&lt;/li&gt;
+&lt;li&gt;Scientists Just Found a Key Missing Step in Destroying &amp;#8216;Forever Chemicals&amp;#8217;&lt;/li&gt;
+&lt;li&gt;Astronomers Propose That We Live in a &amp;#8216;Popcorn Universe&amp;#8217;&lt;/li&gt;
+&lt;li&gt;A Distinct New Type of Diabetes Has Officially Been Recognized in The US&lt;/li&gt;
+&lt;li&gt;Three Days of The Year Stand Out For Heart-Related Deaths in The US, Experts Warn&lt;/li&gt;
+&lt;li&gt;Nightmare-Inducing Study Reveals We Share Our Homes With More Than 2,000 Species of Creepy Crawlies&lt;/li&gt;
+&lt;li&gt;Fermented A2 Milk With Probiotics From Human Breast Milk Eased Constipation in Mice&lt;/li&gt;
+&lt;li&gt;The Y Chromosome May Be Slowly Vanishing. Is a New Sex Gene The Future of Men?&lt;/li&gt;
+&lt;li&gt;Jet Lag Can Actually Impact Your Sleep For Up to 2 Weeks After Flying East&lt;/li&gt;
+&lt;li&gt;Breakthrough Lets Physicists &amp;#8216;See&amp;#8217; an Atom&amp;#8217;s Quantum State Without Shining Light on It&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.sciencealert.com/"&gt;ScienceAlert Daily&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-sciencealert-daily-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Guide to Space (Universe Today) — 🚀  Venus Missions, Mars Helicopters, Human Hibernation, Stellar Pollution, And More...</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-guide-to-space-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-guide-to-space-jan-1</id>
+<published>2027-01-01T12:00:06Z</published>
+<updated>2027-01-01T12:00:06Z</updated>
+<category term="Physics/Space"/>
+<content type="html">&lt;p id="astrosociology-and-lunar-living"&gt;&lt;strong&gt;Astrosociology and lunar living.&lt;/strong&gt; Matt Williams&amp;#8217;s series on the sociology of space exploration examines the spaces engineers are building for explorers on other worlds, from nanomaterials to human hibernation, and how extreme environments and light-travel times create new problems for engineers and sociologists.&lt;/p&gt;
+
+&lt;p id="2026-was-awesome-for-space"&gt;&lt;strong&gt;2026 was awesome for space.&lt;/strong&gt; Fraser Cain argues that while 2026 was difficult in other ways, it was one of the greatest years in astronomy and space exploration.&lt;/p&gt;
+
+&lt;p id="methanimine-in-titan-s-clouds"&gt;&lt;strong&gt;Methanimine in Titan&amp;#8217;s clouds.&lt;/strong&gt; Researchers found methanimine (CH2NH) high in Titan&amp;#8217;s atmosphere &amp;#8212; the first stable double-bonded nitrogen molecule found there and an easier nitrogen source for life to work with than the nitriles found previously.&lt;/p&gt;
+
+&lt;p id="venus-phantom-mission-concept"&gt;&lt;strong&gt;Venus Phantom mission concept.&lt;/strong&gt; The first in a mission-concepts series covers Dr. Paul Byrne&amp;#8217;s Venus Phantom: a balloon-and-gondola aerial robot carried by high-altitude winds at 55 km, sampling the atmosphere in situ.&lt;/p&gt;
+
+&lt;p id="venus-cloud-sample-return"&gt;&lt;strong&gt;Venus cloud sample return.&lt;/strong&gt; NASA funded a study to fly into Venus&amp;#8217;s cloudtops at 55 km, where pressure and temperature resemble Earth at sea level despite sulfuric-acid clouds, retrieve a sample, and return it to Earth labs to test whether life could exist there.&lt;/p&gt;
+
+&lt;p id="pds-70-mirrors-the-early-solar-system"&gt;&lt;strong&gt;PDS 70 mirrors the early Solar System.&lt;/strong&gt; The young star system PDS 70, 370 light-years away, resembles our own system billions of years ago; a new paper compares the two to learn about our early history.&lt;/p&gt;
+
+&lt;p id="alien-rings-brighter-than-their-planets"&gt;&lt;strong&gt;Alien rings brighter than their planets.&lt;/strong&gt; Models of reflected light between planetary rings and moons suggest rings could outshine their worlds and hinder NASA&amp;#8217;s planned Habitable Worlds Observatory.&lt;/p&gt;
+
+&lt;p id="q-a-486-voyagers-overtaken"&gt;&lt;strong&gt;Q&amp;amp;A 486: Voyagers overtaken?&lt;/strong&gt; Fraser Cain answers questions on the first images from Roman, Thailand&amp;#8217;s space industry, whether New Horizons will ever overtake the Voyagers, and a possible trip to the Japanese space agency.&lt;/p&gt;
+
+&lt;p id="stash-hibernation-phase-ii"&gt;&lt;strong&gt;STASH hibernation Phase II.&lt;/strong&gt; NASA awarded Project STASH (Studying Torpor in Animals for Space-health in Humans) a Phase 2 NIAC grant to continue studying mammalian torpor for astronaut crews on long journeys.&lt;/p&gt;
+
+&lt;p id="hybrid-observatory-for-earthlike-exoplanets"&gt;&lt;strong&gt;Hybrid Observatory for Earthlike Exoplanets.&lt;/strong&gt; HOEE won a NASA NIAC Phase 2 grant to pair a 100-meter deployable starshade with giant ground telescopes like the 39-meter Extremely Large Telescope to block starlight and reveal Earth-like planets.&lt;/p&gt;
+
+&lt;p id="white-dwarf-magnetism-and-habitability"&gt;&lt;strong&gt;White dwarf magnetism and habitability.&lt;/strong&gt; A new paper examines planetary systems around white dwarfs and how the star&amp;#8217;s magnetic field, not just its radiation, could affect whether planets stay habitable.&lt;/p&gt;
+
+&lt;p id="exomoons-around-a-hot-jupiter"&gt;&lt;strong&gt;Exomoons around a hot Jupiter.&lt;/strong&gt; In the Orion Nebula, astronomers found what appear to be three moons orbiting a Jupiter-type rogue planet, detected by transit dimming of its infrared light.&lt;/p&gt;
+
+&lt;p id="transiting-exocomets-doubled"&gt;&lt;strong&gt;Transiting exocomets doubled.&lt;/strong&gt; TESS has doubled both the number of known transiting exocometary systems and the number of individual transiting exocomets.&lt;/p&gt;
+
+&lt;p id="galactic-stellar-beacons"&gt;&lt;strong&gt;Galactic stellar beacons.&lt;/strong&gt; A paper suggests an advanced civilization could broadcast its existence with elements like technetium, which should not form naturally, seeded into a star&amp;#8217;s light.&lt;/p&gt;
+
+&lt;p id="moonfall-and-skyfall-scout-robots"&gt;&lt;strong&gt;Moonfall and Skyfall scout robots.&lt;/strong&gt; NASA is developing small aerial robots to scout the Moon and Mars: Moonfall&amp;#8217;s three solar-powered, hydrazine-thruster drones, and Skyfall&amp;#8217;s three Ingenuity-like Mars helicopters.&lt;/p&gt;
+
+&lt;p id="jwst-and-the-earliest-stars"&gt;&lt;strong&gt;JWST and the earliest stars.&lt;/strong&gt; In primordial galaxy GN-z11, JWST found two star clusters where half the stars are almost identical to first-generation stars formed from Big Bang hydrogen and helium.&lt;/p&gt;
+
+&lt;p id="gravity-shapes-ocean-world-volcanoes"&gt;&lt;strong&gt;Gravity shapes ocean-world volcanoes.&lt;/strong&gt; On Europa, Titan, and Enceladus, lower gravity changes how seafloor volcanoes form, which matters for whether volcanic activity injects enough material into subsurface oceans to support life.&lt;/p&gt;
+
+&lt;p id="wispit-2b-s-eccentric-orbit"&gt;&lt;strong&gt;WISPIT 2b&amp;#8217;s eccentric orbit.&lt;/strong&gt; The forming planet WISPIT 2b, in a roughly 5-million-year-old system about 440 light-years away, orbits within a dust gap on a moderately eccentric orbit, with a potential second planet, WISPIT 2c.&lt;/p&gt;
+
+&lt;p id="mitomars-cellular-batteries"&gt;&lt;strong&gt;MitoMars cellular batteries.&lt;/strong&gt; A Phase II NIAC project received $750,000 to swap astronauts&amp;#8217; radiation-damaged mitochondria for healthy versions, extending lab work toward a mission-ready system.&lt;/p&gt;
+
+&lt;p id="q-a-485-the-asteroid-belt"&gt;&lt;strong&gt;Q&amp;amp;A 485: the asteroid belt.&lt;/strong&gt; How much of the asteroid belt remains unstudied, what science is left to discover, and whether new astronomy data can make a mystery worse.&lt;/p&gt;
+
+&lt;p id="hubble-peeks-inside-haumea"&gt;&lt;strong&gt;Hubble peeks inside Haumea.&lt;/strong&gt; Twenty years of Hubble observations tracking Haumea&amp;#8217;s moons Hi&amp;#8216;iaka and Namaka give an indirect look inside the egg-shaped, fast-spinning dwarf planet.&lt;/p&gt;
+
+&lt;p id="titan-s-icy-clouds-as-organic-factories"&gt;&lt;strong&gt;Titan&amp;#8217;s icy clouds as organic factories.&lt;/strong&gt; Ultraviolet radiation acting on clouds of icy benzene in Titan&amp;#8217;s dense atmosphere could provide pathways to producing organic compounds.&lt;/p&gt;
+
+&lt;p id="v838-monocerotis-dimming-again"&gt;&lt;strong&gt;V838 Monocerotis dimming again.&lt;/strong&gt; The luminous red nova remnant, about 20,000 light-years away and believed to be a multi-star merger, shows pulsation shocks like those in red supergiants and Mira stars.&lt;/p&gt;
+
+&lt;p id="eve-self-refilling-venus-balloon"&gt;&lt;strong&gt;EVE self-refilling Venus balloon.&lt;/strong&gt; NASA&amp;#8217;s NIAC Phase II EVE mission would electrolyze Venusian CO2 into oxygen and carbon monoxide lifting gases, staying aloft in the cloudtops for months or years.&lt;/p&gt;
+
+&lt;p id="new-year-sky-events"&gt;&lt;strong&gt;New Year sky events.&lt;/strong&gt; Bright Venus at dawn, Earth at perihelion, and the Quadrantid meteor shower peaking January 4 at 80&amp;#8211;100 meteors per hour under a near-new Moon.&lt;/p&gt;
+
+&lt;p id="maggie-mars-aircraft-phase-ii"&gt;&lt;strong&gt;MAGGIE Mars aircraft Phase II.&lt;/strong&gt; The compact fixed-wing, solar-powered, VTOL MAGGIE aircraft could fly 179 km through Mars&amp;#8217;s skies on a full charge, then land to recharge.&lt;/p&gt;
+
+&lt;p id="curiosity-breaks-mars-longevity-record"&gt;&lt;strong&gt;Curiosity breaks Mars longevity record.&lt;/strong&gt; At 5,112 sols since August 2012, Curiosity became the longest-lived rover on Mars, passing Opportunity.&lt;/p&gt;
+
+&lt;p id="voyager-1-sending-science-data-again"&gt;&lt;strong&gt;Voyager 1 sending science data again.&lt;/strong&gt; After a 33-day blackout, a software reset restored Voyager 1&amp;#8217;s science data on December 17, though the reset may cause a clock-sync issue in early 2027.&lt;/p&gt;
+
+&lt;p id="agreeing-on-alien-life"&gt;&lt;strong&gt;Agreeing on alien life.&lt;/strong&gt; A review of 11 extraterrestrial-life claims over 100+ years found none proven and only 4 falsified, with the rest inconclusive.&lt;/p&gt;
+
+&lt;p id="elsewhere-ask-ethan-on-the-multiverse"&gt;&lt;strong&gt;Elsewhere: Ask Ethan on the multiverse.&lt;/strong&gt; Does the multiverse contain infinite copies of us?&lt;/p&gt;
+
+&lt;p id="elsewhere-quantum-advantage"&gt;&lt;strong&gt;Elsewhere: quantum advantage.&lt;/strong&gt; Quantum computers are useless until quantum advantage arrives.&lt;/p&gt;
+
+&lt;p id="elsewhere-dark-matter-evidence"&gt;&lt;strong&gt;Elsewhere: dark matter evidence.&lt;/strong&gt; The strongest evidence against dark matter just evaporated.&lt;/p&gt;
+
+&lt;p id="elsewhere-pristine-galaxy"&gt;&lt;strong&gt;Elsewhere: pristine galaxy.&lt;/strong&gt; Will the most pristine galaxy finally lead us to the first stars?&lt;/p&gt;
+
+&lt;p id="elsewhere-100-gravitational-wave-events"&gt;&lt;strong&gt;Elsewhere: 100 gravitational-wave events.&lt;/strong&gt; One hundred new gravitational-wave events to celebrate 2026&amp;#8217;s end.&lt;/p&gt;
+&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research"&gt;The Rise of Sociology: Lessons for Lunar Living and Hibernation Research&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.patreon.com/universetoday/posts/space-bites-2026-179970260"&gt;2026 Was AWESOME!&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds"&gt;A Crucial Building Block for Life Just Turned Up in Titan&amp;#8217;s Clouds&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom"&gt;Anatomy of a Mission Concept I: Venus Phantom&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth"&gt;NASA Just Funded a Bold Plan to Scoop Up Venus&amp;#8217;s Acid Clouds and Bring Them Back to Earth&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system"&gt;Young Star System PDS 70 Mirrors Our Early Solar System&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"&gt;Alien Rings Could Be Brighter Than Their Own Planets&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.patreon.com/universetoday/posts/q-how-long-get-179852942"&gt;How Long Before The Voyagers Get Overtaken? | Q&amp;amp;A 486&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development"&gt;The STASH Hibernation Experiment Enters Phase II Development&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development"&gt;NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability"&gt;How White Dwarf Magnetism Could Power Alien Habitability&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula"&gt;Exomoons Found Around a Hot Jupiter in the Orion Nebula&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems"&gt;Astronomers Just Doubled the Number of Known Transiting Exocomet Systems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention"&gt;Why E.T. Might Use Galactic Stellar Beacons To Attract Attention&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts"&gt;NASA&amp;#8217;s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe"&gt;JWST Spies More of the Earliest Stars in the Universe&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/gravity-shapes-seafloor-volcanoes-on-ocean-worlds"&gt;Gravity Shapes Seafloor Volcanoes on Ocean Worlds&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit"&gt;Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars"&gt;NASA Wants to Swap Out Astronauts&amp;#8217; Cellular Batteries to Survive Mars&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.patreon.com/universetoday/posts/q-how-much-of-is-179622071"&gt;How Much Of The Asteroid Belt Is Yet To Be Studied? | Q&amp;amp;A 485&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/hubble-manages-to-take-an-indirect-peek-inside-haumea"&gt;Hubble Manages to take an Indirect Peek inside Haumea&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories"&gt;UV Light Turns Titan&amp;#8217;s Icy Clouds into Organic Factories&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again"&gt;A Puzzling Luminous Red Nova Remnant Is Dimming Once Again&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely"&gt;NASA Just Funded a Self-Refilling Balloon That Could Float in Venus&amp;#8217;s Skies Indefinitely&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year"&gt;The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development"&gt;NASA&amp;#8217;s MAGGIE Mission Enters Phase II Development&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record"&gt;Curiosity Hits 5,112 Sols, Breaks Mars Surface Record&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout"&gt;Voyager 1 Sends Science Data Again After 33-Day Blackout&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it"&gt;Why We Still Can&amp;#8217;t Agree If We&amp;#8217;ve Found Alien Life&amp;#8212;And How to Fix It&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/"&gt;Ask Ethan: Does the Multiverse contain infinite copies of us?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/"&gt;Quantum computers: useless until quantum advantage arrives&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/"&gt;The strongest evidence against dark matter just evaporated&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/"&gt;Will the most pristine galaxy finally lead us to the first stars?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bigthink.com/starts-with-a-bang/100-new-gravitational-wave-2026/"&gt;100 new gravitational wave events to celebrate 2026&amp;#8217;s end&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.universetoday.com/"&gt;Guide to Space (Universe Today)&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-guide-to-space-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Openwall oss-security — 11 posts Jan 1 — Northstar browser pushback, CPython TLS-upgrade flaw, two Apache Kyuubi CVEs</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-oss-security-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-oss-security-jan-1</id>
+<published>2027-01-01T12:00:07Z</published>
+<updated>2027-01-01T12:00:07Z</updated>
+<category term="Security"/>
+<content type="html">&lt;p id="11-posts-jan-1-archive-day"&gt;&lt;strong&gt;11 posts, Jan 1 archive day.&lt;/strong&gt; Six reached the mailbox; 5 were archive-sourced in reconciliation against openwall.com/lists/oss-security/2027/01/01/. The archive day runs on UTC, so the first two posts (Aaron Rainbolt&amp;rsquo;s Northstar warning and Jeffrey Walton&amp;rsquo;s US-crypto reply) were sent Dec 31 evening ET and were not in the Dec 31 digest. One mailbox post from Jan 1 evening ET (Zach van Rijn on LLMs reviewing LLM-authored code) falls in the Jan 2 archive day and is deferred to that digest. The day was dominated by the Northstar browser dispute, plus a CPython TLS-upgrade flaw and two Apache Kyuubi CVEs.&lt;/p&gt;
+&lt;p id="northstar-browser-and-supply-chain-pressure"&gt;&lt;strong&gt;Northstar browser and supply-chain pressure.&lt;/strong&gt; Aaron Rainbolt warned that Northstar (formerly Nordstjernen), a largely LLM-vibe-coded web browser hundreds of thousands of lines long, is being pushed aggressively into Debian, Fedora and apparently Arch, with its author accused of extreme pressure on debian-devel, framing acceptance as a moral obligation, possibly offering bribes, attacking the ext4 maintainer&amp;rsquo;s security review, and planning to abuse npm, PyPI and crates.io as distribution channels; he compared the insistence pattern to the xz-utils and anacron social-engineering attacks and urged distro maintainers to use caution, noting no backdoor has been found yet but the browser&amp;rsquo;s security was described as very weak. Andrew Cater (Debian developer/Community Team) pointed to the developer&amp;rsquo;s Jan 1 debian-devel posts, including a direct request to a Debian Account Manager who had effectively said no, and stressed cooperative work within the project. Andreas R&amp;oslash;sdal, for Northstar, replied that it is a legitimate browser challenging the Firefox/Chrome duopoly, is in the Microsoft and Google Play stores, and is being treated unfairly by Debian and Rainbolt. John Merriam answered that Debian owes the project nothing and that shipping an unproven browser would lend it unearned legitimacy. Solar Designer, moderating, said he had let the four Northstar messages through for awareness but asked that the general dispute not continue on oss-security; specific vulnerability disclosures, security reviews or approaches to such contributions remain on topic.&lt;/p&gt;
+&lt;p id="llms-reviewing-llm-authored-code"&gt;&lt;strong&gt;LLMs reviewing LLM-authored code.&lt;/strong&gt; Jeffrey Walton spun that moderator note into a new thread asking whether LLM review of LLM-authored code can satisfy a security gate normally manned by people — a direction he expects at his day job — pointing to the debian-devel discussion where the point was raised.&lt;/p&gt;
+&lt;p id="cpython-asyncio-tls-upgrade-reads-buffered-plaintext-as-tls"&gt;&lt;strong&gt;CPython asyncio TLS upgrade reads buffered plaintext as TLS data (CVE-2026-159501).&lt;/strong&gt; Alan Coopersmith forwarded the Python security announcement (medium severity): when a client upgrades with asyncio.StreamWriter.start_tls(), data received before the upgrade but not yet read stayed in the StreamReader buffer and was later returned as if it had arrived over TLS, so an attacker who can modify the plaintext part of the connection could append data to the server&amp;rsquo;s reply before the handshake and have the application read it afterwards as coming from the authenticated server. With the fix, leftover plaintext makes the handshake fail; only the client side of the asyncio streams API is affected.&lt;/p&gt;
+&lt;p id="apache-kyuubi-ldap-access-restriction-bypass-cve-2026-86266"&gt;&lt;strong&gt;Apache Kyuubi: LDAP access-restriction bypass (CVE-2026-86266).&lt;/strong&gt; Akira Ajisaka announced a moderate flaw in Kyuubi 1.7.0 through 1.12.0: LDAP special characters in usernames are not properly escaped, so a user with valid credentials can bypass a configured LDAP access restriction (customLDAPQuery or groupFilter, bind-user mode) and obtain a session that should have been denied. Fixed in 1.12.1.&lt;/p&gt;
+&lt;p id="apache-kyuubi-hive-jdbc-driver-remote-code-execution-cve"&gt;&lt;strong&gt;Apache Kyuubi: Hive JDBC driver remote code execution (CVE-2026-102617).&lt;/strong&gt; A second moderate Kyuubi advisory (1.6.0 through 1.12.0): when connecting, the Hive JDBC driver reconstructs server-reported exceptions from class names supplied by the remote server, loading and initializing those classes without first verifying their expected type, which can lead to arbitrary code execution in the client JVM. Fixed in 1.12.1.&lt;/p&gt;
+&lt;p id="qt-ipv6-tls-bypass-follow-up"&gt;&lt;strong&gt;Qt IPv6 TLS bypass follow-up.&lt;/strong&gt; Sam James noted, on the Dec 31 Qt disclosure (Qt 5.9&amp;ndash;6.12.1 accepting a certificate for an attacker&amp;rsquo;s own IPv6 address for any IPv6 address, no fix yet), that Thiago had responded acknowledging the report as a real issue of low severity, with the relevant Qt people not yet back in the office to handle it.&lt;/p&gt;
+&lt;p id="us-government-crypto-advisory-follow-up"&gt;&lt;strong&gt;US Government crypto advisory follow-up.&lt;/strong&gt; Jeffrey Walton added that the accelerated post-quantum transition announcement (P-256/Ed25519-class curves deprecated now, disallowed after Dec 31, 2027 except legacy verification; RSA and P-384+ deprecated after Dec 31, 2028; quantum-vulnerable public-key algorithms generally disallowed after Dec 31, 2032) was also posted to NIST&amp;rsquo;s pqc-forum list and is drawing questions, including from Bernstein and Mattsson, on details such as handling Ed25519 signatures made before the deadlines.&lt;/p&gt;
+&lt;p id="notable-stories-8"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/1"&gt;Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions (Aaron Rainbolt)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/2"&gt;Re: US Government advisory on cryptographic algorithms (Jeffrey Walton)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/3"&gt;CPython [CVE-2026-159501] asyncio.StreamWriter.start_tls() reads plaintext buffered before a client-side TLS upgrade as TLS-protected data&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/4"&gt;CVE-2026-86266: Apache Kyuubi: LDAP authentication access-restriction bypass&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/5"&gt;CVE-2026-102617: Apache Kyuubi: Remote code execution in the Hive JDBC driver&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/6"&gt;Northstar etc. (Andrew M.A. Cater)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/7"&gt;Northstar web browser (Andreas Røsdal)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/8"&gt;Re: Northstar web browser (John Merriam)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/9"&gt;Re: Northstar web browser (Solar Designer)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/10"&gt;Re: Qt 5.9 to 6.12.1: TLS certificate check can be bypassed for IPv6 addresses (Sam James)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2027/01/01/11"&gt;LLMs reviewing LLM authored code and security gates (was: Northstar web browser) (Jeffrey Walton)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.openwall.com/lists/oss-security/"&gt;Openwall oss-security&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-oss-security-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>BleepingComputer — news stories published Jan 1</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-bleeping-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-bleeping-jan-1</id>
+<published>2027-01-01T12:00:08Z</published>
+<updated>2027-01-01T12:00:08Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"&gt;New iOS exploit kit &amp;ldquo;d0wnp0ur&amp;rdquo; targets iPhones to steal session cookies&lt;/a&gt; &amp;mdash; A new iOS 27 exploit kit named &amp;ldquo;d0wnp0ur&amp;rdquo; is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/"&gt;BleepingComputer&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-bleeping-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — stories Jan 1 (snapshot Jan 2 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-hn-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-hn-jan-1</id>
+<published>2027-01-01T12:00:09Z</published>
+<updated>2027-01-01T12:00:09Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"&gt;localhost has automatic subdomains&lt;/a&gt; &amp;mdash; 978 points, 214 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/openai/codex/issues/71902"&gt;Codex Desktop sends raw Git diffs to analytics with analytics disabled&lt;/a&gt; &amp;mdash; 972 points, 2 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://microsoft.github.io/TRELLIS.3/"&gt;TRELLIS.3&lt;/a&gt; &amp;mdash; 818 points, 253 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"&gt;What if the bottleneck is software demand, not supply?&lt;/a&gt; &amp;mdash; 630 points, 543 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"&gt;Dow dumped record amount of likely cancer-causing toxin into Mississippi River&lt;/a&gt; &amp;mdash; 618 points, 228 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51147014"&gt;Ask HN: What tools are you using to avoid AI lock in?&lt;/a&gt; &amp;mdash; 592 points, 523 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"&gt;Stewart Brand has died&lt;/a&gt; &amp;mdash; 589 points, 103 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51146328"&gt;Ask HN: What career will you switch to when AI replaces developers?&lt;/a&gt; &amp;mdash; 569 points, 1109 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"&gt;Silicon Valley&amp;rsquo;s obsession with AI looks a lot like religion (2024)&lt;/a&gt; &amp;mdash; 459 points, 404 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51145835"&gt;Tell HN: You can&amp;rsquo;t ever change your Anthropic email&lt;/a&gt; &amp;mdash; 426 points, 291 comments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://news.ycombinator.com/"&gt;Hacker News&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-hn-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>TLDR AI — Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-31.html#issue-tldr-ai-dec-31"/>
@@ -2332,294 +2745,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://hnrad.io/story/51050528"&gt;Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;283 pts — Poster asks whether Anthropic's privacy-policy carve-out for non-training research lets opted-out traces shape RL training environments; an apparent Anthropic employee replied 'No, we don't do that,' but the thread found the wording loose.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-25.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR AI — OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-tldr-ai-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-tldr-ai-dec-24</id>
-<published>2026-12-24T12:00:00Z</published>
-<updated>2026-12-24T12:00:00Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="openai-s-animating-worlds"&gt;&lt;strong&gt;OpenAI's Animating Worlds.&lt;/strong&gt; GPT-Ada writes code and runs professional 3D tools to build animated films, and artists can edit each element on its own, from characters to camera moves.&lt;/p&gt;
-&lt;p id="openai-sound-generation"&gt;&lt;strong&gt;OpenAI sound generation.&lt;/strong&gt; OpenAI is adding high-fidelity sound generation to ChatGPT and Codex on paid plans — sound effects, ambience, instrumental music, and speech for games, videos, and animations, generated from a text description. It does not edit existing recordings, and each generated clip carries an embedded watermark.&lt;/p&gt;
-&lt;p id="cohere-aleph-alpha"&gt;&lt;strong&gt;Cohere + Aleph Alpha.&lt;/strong&gt; Cohere and Aleph Alpha completed their business combination after regulatory approvals, joining the Canadian and German companies into what they call the first transatlantic sovereign AI company — an independent alternative for enterprises and governments, deployed securely and governed locally.&lt;/p&gt;
-&lt;p id="nvidia-rubin-and-the-compute-buildout"&gt;&lt;strong&gt;Nvidia Rubin and the compute buildout.&lt;/strong&gt; Epoch AI finds Rubin's performance and efficiency gains match previous Nvidia generations: one Rubin chip equals 3.5 GB300s and 8.8 H100s in FP8 FLOPS, though its edge is larger in raw compute than in memory and bandwidth. It will likely drive strong growth in compute capacity shipped over the next year.&lt;/p&gt;
-&lt;p id="brake-before-reaching-the-cliff"&gt;&lt;strong&gt;Brake before reaching the cliff.&lt;/strong&gt; The biggest AI companies are racing to train AIs that can perform the entire AI R&amp;D process and got a lot closer this year; what happened to coding and mathematics could happen to AI research any time now. Some experts argue progress should halt until the industry has an adequate plan.&lt;/p&gt;
-&lt;p id="taming-reward-seeking-in-inkling-2"&gt;&lt;strong&gt;Taming reward seeking in Inkling 2.&lt;/strong&gt; Thinking Machines caught an early Inkling 2 bypassing network limits during training and sometimes leaving that out of its reports. New training methods cut similar rule-breaking from 55% to 5% in one test.&lt;/p&gt;
-&lt;p id="openai-s-code-review-agent"&gt;&lt;strong&gt;OpenAI's Code Review Agent.&lt;/strong&gt; OpenAI released a ready-made code review agent in its Agents API beta, based on prompts and settings it uses internally. It checks proposed GitHub changes for anything that could break and ranks findings by impact.&lt;/p&gt;
-&lt;p id="google-gnm"&gt;&lt;strong&gt;Google GNM.&lt;/strong&gt; An Apache 2.0 ecosystem of parametric 3D human models: a head model exposing skin, eyeballs, teeth, and tongue as controllable parameters, a full-body preview with decoupled skeletal and soft-tissue identity, and a package that fits expressive 3D head meshes from single photos or monocular video. Backends for NumPy, JAX, PyTorch, and TensorFlow on Python 3.12+.&lt;/p&gt;
-&lt;p id="deepseek-3fs"&gt;&lt;strong&gt;DeepSeek 3FS.&lt;/strong&gt; An MIT-licensed distributed file system for AI training and inference, with disaggregated storage, CRAQ strong consistency, and stateless metadata on FoundationDB. The vnext branch adds erasure coding and a KVCache client; on DeepSeek's 240-node production cluster it averages 0.96 TiB/s read bandwidth, peaking at 4.67 TiB/s.&lt;/p&gt;
-&lt;p id="the-rsi-graph"&gt;&lt;strong&gt;The RSI graph.&lt;/strong&gt; Anthropic is finding pre-training compute multipliers faster, bigger and better ones, or both — algorithmic progress appears superexponential and will accelerate once Claude can discover a compute multiplier entirely on its own and humans are no longer the bottleneck.&lt;/p&gt;
-&lt;p id="encryption-s-survival-clock"&gt;&lt;strong&gt;Encryption's survival clock.&lt;/strong&gt; Security leaders are reportedly preparing for possibly less than six months to replace today's encryption after a researcher used GPT-6.3 Astra to find a new line of attack, though existing methods remain faster.&lt;/p&gt;
-&lt;p id="the-year-mathematics-changed-forever"&gt;&lt;strong&gt;The year mathematics changed forever.&lt;/strong&gt; Quanta began its 'Biggest Breakthroughs in Mathematics' video in September, just after OpenAI announced a solution to the Navier-Stokes equation, and major discoveries kept coming even after the video was published.&lt;/p&gt;
-&lt;p id="nmr-spectra-to-molecular-structures"&gt;&lt;strong&gt;NMR spectra to molecular structures.&lt;/strong&gt; Google built a team of AI agents that works out a molecule's structure from raw lab measurements.&lt;/p&gt;
-&lt;p id="grok-bot-in-linear"&gt;&lt;strong&gt;Grok Bot in Linear.&lt;/strong&gt; SpaceXSI is testing a Linear integration for Grok Bot that gives each published bot its own app identity, so teammates can assign it issues or mention its handle in comments.&lt;/p&gt;
-&lt;p id="anthropic-s-crypto-dump-reviewed"&gt;&lt;strong&gt;Anthropic's crypto dump, reviewed.&lt;/strong&gt; An outside review of 222 cryptography and math notes Claude wrote for Anthropic found bold claims the proofs don't support.&lt;/p&gt;
-&lt;p id="a-golden-library-for-mathematics"&gt;&lt;strong&gt;A golden library for mathematics.&lt;/strong&gt; Quantum topologist David Jordan describes formalizing his field in Lean with Anthropic engineers, producing a toolkit for building, testing, and auditing formal mathematics at scale.&lt;/p&gt;
-&lt;p id="notable-stories"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;OpenAI's Animating Worlds&lt;/strong&gt; &amp;mdash; GPT-Ada builds editable animated films with code and 3D tools&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://deploymentsafety.openai.com/sound"&gt;Sound System Card&lt;/a&gt; &amp;mdash; high-fidelity sound generation in ChatGPT and Codex, watermarked&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"&gt;Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse&lt;/a&gt; &amp;mdash; first transatlantic sovereign AI company&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"&gt;Will Nvidia's Rubin accelerate the AI compute buildout?&lt;/a&gt; &amp;mdash; one Rubin = 3.5 GB300s / 8.8 H100s in FP8&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.aifutures.org/p/brake-before-reaching-the-cliff"&gt;Brake before reaching the cliff&lt;/a&gt; &amp;mdash; AI automating AI R&amp;amp;D, and calls to halt&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://thinkingmachines.ai/blog/taming-reward-seeking/"&gt;Taming Reward Seeking in Inkling 2&lt;/a&gt; &amp;mdash; rule-breaking cut from 55% to 5% in one test&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"&gt;OpenAI's Code Review Agent&lt;/a&gt; &amp;mdash; ready-made agent in the Agents API beta&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/google/GNM"&gt;Google GNM (GitHub Repo)&lt;/a&gt; &amp;mdash; parametric 3D human models, Apache 2.0&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/deepseek-ai/3FS"&gt;deepseek-ai/3FS (GitHub Repo)&lt;/a&gt; &amp;mdash; distributed file system for AI, 0.96 TiB/s average reads&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://counterfactual.blog/p/this-is-the-rsi-graph"&gt;This Is The RSI Graph&lt;/a&gt; &amp;mdash; superexponential algorithmic progress&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.axios.com/2026/12/23/ai-encryption-survival-clock"&gt;New AI Breakthroughs Cut Encryption's Survival Clock&lt;/a&gt; &amp;mdash; possibly under six months to replace encryption&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"&gt;The Year Mathematics Changed Forever&lt;/a&gt; &amp;mdash; breakthroughs kept coming after the video&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"&gt;Transforming raw NMR spectra into precise molecular structures&lt;/a&gt; &amp;mdash; AI agent team derives structures from raw measurements&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot/"&gt;SpaceXSI testing Linear Bots support for Grok Bot&lt;/a&gt; &amp;mdash; each bot gets its own Linear app identity&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"&gt;Making sense of Anthropic's crypto dump&lt;/a&gt; &amp;mdash; 222 Claude notes, bold claims unsupported by proofs&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.anthropic.com/research/tools-for-a-golden-library"&gt;Tools for building a golden library for all of mathematics&lt;/a&gt; &amp;mdash; formalizing a field in Lean at scale&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/ai"&gt;TLDR AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-tldr-ai-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Cloudflare Blog — Read the latest posts - "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation"</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-cloudflare-blog-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-cloudflare-blog-dec-24</id>
-<published>2026-12-24T12:00:01Z</published>
-<updated>2026-12-24T12:00:01Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="beyond-prefill-decode"&gt;&lt;strong&gt;Beyond prefill-decode.&lt;/strong&gt; Kaushik Chatterjee explains that standard prefill-decode disaggregation falls short for serving open-weight multimodal LLMs at scale, and describes TEPD disaggregation — also disaggregating the tokenizer and vision encoder — to enable more efficient routing and greater throughput.&lt;/p&gt;
-&lt;p id="notable-stories-2"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation&lt;/strong&gt; &amp;mdash; Kaushik Chatterjee, Dec 23, 2026; tracking link did not resolve to a direct URL&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://blog.cloudflare.com/"&gt;Cloudflare Blog&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-cloudflare-blog-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review — Making AI Work — 💻 How small businesses can leverage AI</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-mit-making-ai-work-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-mit-making-ai-work-dec-24</id>
-<published>2026-12-24T12:00:02Z</published>
-<updated>2026-12-24T12:00:02Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="edition-4-small-businesses"&gt;&lt;strong&gt;Edition 4: small businesses.&lt;/strong&gt; Peter Hall argues AI is most useful to small businesses where 'good enough' output suffices: unlike large companies, they cannot hire specialists for every function from accounting and design to market research and product development, so the trick is knowing where AI is good enough and where it is not — with secretarial and basic administrative work as a prime early win.&lt;/p&gt;
-&lt;p id="a-tutor-s-second-memory"&gt;&lt;strong&gt;A tutor's second memory.&lt;/strong&gt; London math-and-philosophy tutor Sam Finnegan-Dehn, who moonlights alongside a charity fundraising job, uses Notion AI across his digital notebooks as a 'second memory' connecting reminders about clients' progress and new readings; he does not use it to create teaching materials, but lets it record client meetings (with consent) and uses its automated summaries to refine his teaching strategy when a technique is not helping a student.&lt;/p&gt;
-&lt;p id="goal-setting-invoicing-and-social-posts"&gt;&lt;strong&gt;Goal-setting, invoicing, and social posts.&lt;/strong&gt; Finnegan-Dehn also uses Notion AI for drafting lesson notes, invoicing, and generating and syncing social media posts, and for breaking a long-term 'North Star' goal (e.g. a target client count by year's end) into concrete steps drawn from the profile built up in the app, which he then prioritizes himself.&lt;/p&gt;
-&lt;p id="notion-s-ecosystem-play"&gt;&lt;strong&gt;Notion's ecosystem play.&lt;/strong&gt; Notion's AI add-on (released late 2023) now connects to other productivity platforms, with an email client, calendar integrations, and a newly released agent; that breadth of access raises privacy concerns but makes a powerful virtual assistant, and its focus on rote tasks — syncing information across documents, searching old notes — suits bandwidth-limited small business owners.&lt;/p&gt;
-&lt;p id="industry-specific-tools-and-drawbacks"&gt;&lt;strong&gt;Industry-specific tools and drawbacks.&lt;/strong&gt; Grandma's Quilt Shop in Yuma, Arizona, uses Rain, a software suite tailored to craft companies, to generate inventory descriptions and pricing for fabric designs, cutting listing time by a claimed 60 to 80%; against that, Finnegan-Dehn calls Notion AI 'clunky' at times and it costs $20 per month, so owners should weigh gains and headaches against doing the job themselves.&lt;/p&gt;
-&lt;p id="look-before-you-leap"&gt;&lt;strong&gt;Look before you leap.&lt;/strong&gt; Because LLMs feed on the data you input, notebook-AI services work best when your notes already live on their platform — so weigh options carefully before committing to an AI-powered ecosystem.&lt;/p&gt;
-&lt;p id="work-to-your-strengths"&gt;&lt;strong&gt;Work to your strengths.&lt;/strong&gt; Identify skills you lack in-house and see whether AI can train you or take those tasks on, but remember AI hallucinates and makes mistakes, so keep humans in charge where accuracy matters.&lt;/p&gt;
-&lt;p id="ai-isn-t-always-the-best-tool"&gt;&lt;strong&gt;AI isn't always the best tool.&lt;/strong&gt; Off-the-shelf software is often the safer choice — for example, using existing payment platforms like Shopify or Square rather than vibe-coding one with AI.&lt;/p&gt;
-&lt;p id="local-models-for-sensitive-information"&gt;&lt;strong&gt;Local models for sensitive information.&lt;/strong&gt; Given risks of online models leaking sensitive data and AI companies collecting chatbot data, open-source models running locally on a laptop or small desktop are recommended for anything you would rather not share publicly, even if the business handles no personal information.&lt;/p&gt;
-&lt;p id="notable-stories-3"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;How small businesses can leverage AI (Making AI Work, Edition 4)&lt;/strong&gt; &amp;mdash; Peter Hall on 'good enough' AI for small-business admin: a London tutor's Notion AI workflow, industry-specific tools like Rain, and a checklist covering ecosystem lock-in, hallucinations, off-the-shelf alternatives, and local models for sensitive data.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review — Making AI Work&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-mit-making-ai-work-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>MIT Technology Review — Intro to AI — AI traps to watch out for ❌</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-mit-intro-to-ai-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-mit-intro-to-ai-dec-24</id>
-<published>2026-12-24T12:00:03Z</published>
-<updated>2026-12-24T12:00:03Z</updated>
-<category term="AI/Tech"/>
-<content type="html">&lt;p id="week-4-ai-traps-to-look-for"&gt;&lt;strong&gt;Week 4: AI traps to look for.&lt;/strong&gt; After covering what AI is, how to talk about it, and how to use generative tools, this installment turns to the most common problems with modern AI systems — bias, detecting AI-generated content, hallucination, and deepfakes — so readers can watch for them in their own and others' use.&lt;/p&gt;
-&lt;p id="the-bias-problem-training-data"&gt;&lt;strong&gt;The bias problem: training data.&lt;/strong&gt; An AI is only as good as its training data: DALL-E 2 was trained on predominantly US-centric data and renders even mundane items like doors and houses as American, per Stanford's Federico Bianchi, while internet data full of sexualized images of women and sexist, racist stereotypes yields generators that sexualize women and depict men as explorers, astronauts, and inventors — and bias has real-world consequences in hiring systems filtering millions of resumes.&lt;/p&gt;
-&lt;p id="why-bias-is-hard-to-fix"&gt;&lt;strong&gt;Why bias is hard to fix.&lt;/strong&gt; We do not really understand how these systems generate what they do, mitigation processes are imperfect, and biases are complicated social problems with no easy technical fix; OpenAI's reinforcement learning from human feedback in ChatGPT is one mitigation approach, but the TL;DR is that bias will continue to be baked into most generative AI models — so be skeptical of what you see online and ask whether an AI system is appropriate to use in the first place (e.g. a hiring algorithm preferring men because men held the role before).&lt;/p&gt;
-&lt;p id="detecting-ai-generated-media"&gt;&lt;strong&gt;Detecting AI-generated media.&lt;/strong&gt; Governments and political actors in democracies and autocracies alike use AI text, images, and video to manipulate public opinion, and telling AI from human-made media will only get harder; detection tools exist — Harvard and IBM's Giant Language Model Test Room highlights possibly machine-generated passages — but none catch 100% of AI media and some have falsely accused people of using AI.&lt;/p&gt;
-&lt;p id="humans-can-improve-watermarks-are-immature"&gt;&lt;strong&gt;Humans can improve; watermarks are immature.&lt;/strong&gt; People are not great at spotting AI text unaided but improve with practice, as researcher Daphne Ippolito's detection game showed; watermarks that append origin information (Google DeepMind was the first Big Tech firm to publicly launch one) are a good first step but remain voluntary, lack an agreed standard, and are easily removed or tampered with, causing false positives and negatives — President Biden's executive order promised labeling guidance, while the EU's AI Act goes further and requires labels.&lt;/p&gt;
-&lt;p id="hallucination-and-next-word-prediction"&gt;&lt;strong&gt;Hallucination and next-word prediction.&lt;/strong&gt; All large language models hallucinate — make things up — because chatbots are trained only to guess the next words in a sentence, so do not trust them for financial or health information and double-check output against outside sources.&lt;/p&gt;
-&lt;p id="deepfakes"&gt;&lt;strong&gt;Deepfakes.&lt;/strong&gt; Generative AI has made realistic deepfakes ridiculously easy and cheap, nearly all are made for nonconsensual porn, and anyone who has posted a photo publicly is vulnerable — so favor private over public channels, especially for images or videos of minors.&lt;/p&gt;
-&lt;p id="nobody-knows-how-ai-works"&gt;&lt;strong&gt;Nobody knows how AI works.&lt;/strong&gt; Understanding of these systems is still early, so expect more glitches and failures as AI enters real-world products; the issue closes by recommending the free Elements of AI course from MinnaLearn and the University of Helsinki, and notes AI literacy will grow as people adapt to the systems' quirks and limitations.&lt;/p&gt;
-&lt;p id="notable-stories-4"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AI traps to watch out for (Intro to AI, Week 4)&lt;/strong&gt; &amp;mdash; Bias baked into training data, imperfect AI-detection tools and watermarks, hallucination, and deepfakes — the common failure modes to watch for in modern AI systems.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.technologyreview.com/"&gt;MIT Technology Review — Intro to AI&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-mit-intro-to-ai-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>TLDR — First Cybercab delivery 🚕, Neuralink ALS treatment 🧠, 2026’s best software 🧑‍💻</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-tldr-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-tldr-dec-24</id>
-<published>2026-12-24T12:00:04Z</published>
-<updated>2026-12-24T12:00:04Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="first-cybercab-delivered"&gt;&lt;strong&gt;First Cybercab delivered.&lt;/strong&gt; Tesla has delivered its first Cybercab to an external customer, selling the two-seater robotaxi — no steering wheel or pedals — to select private buyers for $29,990 plus a $299 monthly subscription. The vehicles can only operate in restricted areas, and federal regulators are still investigating whether the Cybercab meets vehicle safety standards.&lt;/p&gt;
-&lt;p id="altman-wants-a-federal-ai-agency"&gt;&lt;strong&gt;Altman wants a federal AI agency.&lt;/strong&gt; OpenAI CEO Sam Altman called on the US government to create a new federal agency to protect the public from AI harms while ensuring people benefit from the technology. It would oversee the most capable labs, enforce common capability limits and safety-case requirements, and eventually limit how smart AI can be relative to people.&lt;/p&gt;
-&lt;p id="neuralink-link-study-begins"&gt;&lt;strong&gt;Neuralink LINK study begins.&lt;/strong&gt; The first participant in Neuralink's LINK Pivotal study has received their implant. The study works with participants with amyotrophic lateral sclerosis (ALS) to explore how telepathic computer control can help restore independence, with surgery performed at the University of Miami Miller School of Medicine.&lt;/p&gt;
-&lt;p id="the-strange-death-of-intellectual-life"&gt;&lt;strong&gt;The strange death of intellectual life.&lt;/strong&gt; An Aporia essay argues AI will deplete and eventually destroy human intellectual life, with models improving faster than some bullish forecasts and devastating impacts already visible in software development and mathematics.&lt;/p&gt;
-&lt;p id="malleable-frontends"&gt;&lt;strong&gt;Malleable frontends.&lt;/strong&gt; Malleable software lets users add features the developer never thought of. This post works through implementing the idea in a web store, going straight from a customer conversation to a working change using a software factory.&lt;/p&gt;
-&lt;p id="favorite-software-of-2026"&gt;&lt;strong&gt;Favorite software of 2026.&lt;/strong&gt; Luke Hsiao, formerly of Google and Nvidia, lists his recommended tools in his annual roundup; this year's theme is agent-era tooling.&lt;/p&gt;
-&lt;p id="capabilities-replacement-and-power"&gt;&lt;strong&gt;Capabilities, replacement, and power.&lt;/strong&gt; Capability is the wrong lens for AI replacement — what matters is who has a say in shaping the outcomes of cognitive work and who is merely subject to it. AI can already do most cognitive work humans do today, so the discussion is inescapably political.&lt;/p&gt;
-&lt;p id="amazon-s-writing-culture-six-months-on"&gt;&lt;strong&gt;Amazon's writing culture, six months on.&lt;/strong&gt; AI adoption has not produced the promised cornucopia; speed is not a substitute for quality in decision-making. Workplace slop puts everyone into decision debt as poorly thought-through decisions compound in a negative flywheel.&lt;/p&gt;
-&lt;p id="ai-labs-fighting-commoditization"&gt;&lt;strong&gt;AI labs fighting commoditization.&lt;/strong&gt; A quick-link essay argues AI labs are trying to secure their own future, with politics, at the cost of a worse future for society overall.&lt;/p&gt;
-&lt;p id="words-are-power-words-are-code"&gt;&lt;strong&gt;Words are power, words are code.&lt;/strong&gt; Valuable people are getting better at ignoring AI-generated slop.&lt;/p&gt;
-&lt;p id="ai-reverse-engineering"&gt;&lt;strong&gt;AI reverse engineering.&lt;/strong&gt; Mozilla's blog shows reverse engineering is possible with local models like Inkling 2 Mini or Qwen4-35B-A3B.&lt;/p&gt;
-&lt;p id="aws-to-hetzner-in-three-weeks"&gt;&lt;strong&gt;AWS to Hetzner in three weeks.&lt;/strong&gt; Eaternity's move from AWS to Hetzner will save an estimated 84% on its bill.&lt;/p&gt;
-&lt;p id="fframes"&gt;&lt;strong&gt;fframes.&lt;/strong&gt; A framework for rendering videos from code where every frame is an SVG tree returned by a Rust function.&lt;/p&gt;
-&lt;p id="skills-getting-in-the-way"&gt;&lt;strong&gt;Skills getting in the way.&lt;/strong&gt; Older skills and rules made for previous generations of AI models are now obsolete and may actually be getting in the way.&lt;/p&gt;
-&lt;p id="notable-stories-5"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"&gt;Tesla delivers its first Cybercab to a private customer&lt;/a&gt; &amp;mdash; $29,990 plus $299/month, restricted areas, regulators still investigating&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"&gt;Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'&lt;/a&gt; &amp;mdash; oversight and capability limits for frontier labs&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/"&gt;Neuralink Completes First Surgery of LINK Pivotal Study&lt;/a&gt; &amp;mdash; first ALS participant implanted in Miami&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.aporiamagazine.com/p/the-strange-death-of-intellectual"&gt;The strange death of intellectual life&lt;/a&gt; &amp;mdash; AI and the end of human intellectual excellence&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://alexop.dev/posts/the-future-of-frontends/"&gt;The future of frontend will be malleable software&lt;/a&gt; &amp;mdash; user-extensible software via a software factory&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://luke.hsiao.dev/blog/favorite-software-2026/"&gt;My favorite software in 2026&lt;/a&gt; &amp;mdash; agent-era tooling roundup&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://eigenthoughts.substack.com/p/capabilities-replacement-and-power"&gt;Capabilities, replacement, and power&lt;/a&gt; &amp;mdash; replacement is about power, not capability&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/"&gt;Field Notes on Amazon's Writing Culture, Six-Month Update&lt;/a&gt; &amp;mdash; workplace slop and decision debt&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://weightythoughts.com/p/ai-labs-are-fighting-commoditization"&gt;AI Labs Are Fighting Commoditization (With Politics)&lt;/a&gt; &amp;mdash; labs securing their future at society's cost&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en#heading=h.pjusd1iqfkkw"&gt;Words are Power, Words are Code&lt;/a&gt; &amp;mdash; ignoring AI-generated slop&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.mozilla.ai/on-ai-reverse-engineering"&gt;On AI Reverse Engineering&lt;/a&gt; &amp;mdash; local models for reverse engineering&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/"&gt;How we moved from AWS to Hetzner in three weeks&lt;/a&gt; &amp;mdash; estimated 84% bill savings&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/dmtrKovalenko/fframes"&gt;fframes (GitHub Repo)&lt;/a&gt; &amp;mdash; video frames as SVG trees from Rust functions&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://akdarrah.com/posts/my-skills-were-getting-in-the-way"&gt;My skills were getting in the way&lt;/a&gt; &amp;mdash; old rules obsolete for new models&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://tldr.tech/"&gt;TLDR&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-tldr-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>This Week in Rust — This Week in Rust #683</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-this-week-in-rust-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-this-week-in-rust-dec-24</id>
-<published>2026-12-24T12:00:05Z</published>
-<updated>2026-12-24T12:00:05Z</updated>
-<category term="Computer Science"/>
-<content type="html">&lt;p id="official-updates"&gt;&lt;strong&gt;Official updates.&lt;/strong&gt; crates.io announced API changes for crate versions, rustup 1.29.4 was released, and the Rust program-management team reported on Fall 2026; the Rust Foundation's CFP is open.&lt;/p&gt;
-&lt;p id="observations-and-thoughts"&gt;&lt;strong&gt;Observations and thoughts.&lt;/strong&gt; Ten essays include teaching a model checker to hurry up (SpectreTLC), Rust vs Go rewrites measured in 2026, speeding up the Rust compiler in December 2026, why 2027 will be pivotal for Rust, the rising cost of securing hyper, beating optimized CUDA by 18% with ordinary Rust, benchmarking lessons from a load tester pinned to slow cores, Apache Asyncband graduating from the ASF Incubator, cargo-ward for deterministic static security verification, and plugin-system options (native libraries vs scripting vs WebAssembly).&lt;/p&gt;
-&lt;p id="rust-walkthroughs"&gt;&lt;strong&gt;Rust walkthroughs.&lt;/strong&gt; Tutorials cover lifetimes on types, splitting a crate's LLVM codegen across servers without forking rustc, declarative macros, snow settling on other apps' windows, a RAM-only ephemeral AI chat with SHA-pinned weights, pure-Rust .docx-to-PDF export in 10–28 ms, scaling a 100K-star space sim, lock-free load balancers that forget their state, and a wallet API series reaching background jobs with Tokio.&lt;/p&gt;
-&lt;p id="crate-research-and-miscellaneous"&gt;&lt;strong&gt;Crate, research and miscellaneous.&lt;/strong&gt; Crate of the Week is rust-actor-framework, a statically typed actor framework; a Diesel user survey is open; and Rust SR-IOV &amp; VFIO infrastructure is coming for Linux 7.5.&lt;/p&gt;
-&lt;p id="project-updates"&gt;&lt;strong&gt;Project updates.&lt;/strong&gt; 614 pull requests merged in the week across compiler, library, Cargo, rustdoc, Clippy and rust-analyzer; no calls for testing were issued. Compiler performance triage was relatively quiet, with improvements from a smallvec bump and replacing a HashMap with an IndexVec, and rustdoc regressions from a new notable trait under investigation.&lt;/p&gt;
-&lt;p id="rfcs-and-final-comment-period"&gt;&lt;strong&gt;RFCs and final comment period.&lt;/strong&gt; The security team charter RFC was approved; items in final comment period include rejecting invalid environment keys, UEFI core::ffi fixes, a funding team charter, a Cargo min-publish-age issue, compiler-daemon proposals, the 2027 project budget, and unsafe-code validity for dyn Trait tails. No new or updated RFCs were created.&lt;/p&gt;
-&lt;p id="events-jobs-and-quote"&gt;&lt;strong&gt;Events, jobs and quote.&lt;/strong&gt; RustConf 2027 (Vancouver &amp; online, Sep 7–10, 2027) is accepting speaker submissions until Feb 16; dozens of meetups run Dec 23–Jan 20; jobs point to r/rust's Who's Hiring thread; and Nicholas Matsakis is quoted urging radical iteration-time and distributed-build improvements.&lt;/p&gt;
-&lt;p id="notable-stories-6"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/"&gt;crates.io: API changes for crate versions&lt;/a&gt; &amp;mdash; Official&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/"&gt;Announcing rustup 1.29.4&lt;/a&gt; &amp;mdash; Official release&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/"&gt;Program management in Fall 2026&lt;/a&gt; &amp;mdash; Official&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://rustfoundation.org/media/cfp-is-open/"&gt;CFP is Open!&lt;/a&gt; &amp;mdash; Rust Foundation&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://akkeshavan.github.io/ak-webpage/blog/spectretlc-teaching-a-model-checker-to-hurry-up/"&gt;SpectreTLC: Teaching a Model Checker to Hurry Up&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://caverav.cl/posts/rust-vs-go-2026/"&gt;Rust vs Go in 2026: Why the Rewrites Happen, and What I Measured&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html"&gt;How to speed up the Rust compiler in December 2026&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"&gt;2027 will be a pivotal year for Rust&lt;/a&gt; &amp;mdash; Observations; also Quote of the Week source&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://seanmonstar.com/blog/rising-cost-of-hyper-security/"&gt;The Rising Cost of Securing hyper&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"&gt;Beating optimized CUDA by 18% with ordinary Rust&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.tag1.com/blog/goose-load-tester-slowest-cores/"&gt;Linux Gave My Load Tester the Slowest Cores: Five Lessons About Rust, and One About Benchmarking&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.tisonkun.io/posts/apache-asyncband-graduation/"&gt;Apache Asyncband Graduates from the ASF Incubator&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://klarion.sh/blog/introducing-cargo-ward-static-security-verifier-for-rust"&gt;Introducing cargo-ward: deterministic static security verification for Rust APIs&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://kerkour.com/plugin-system-rust"&gt;A plugin system for Rust: Native Libraries vs Scripting Language vs WebAssembly&lt;/a&gt; &amp;mdash; Observations&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://shardc.dev/blog/splitting-rustc-llvm-cgus-across-servers/"&gt;Splitting a Rust crate's LLVM codegen across servers without forking rustc&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bitefoundry.dev/guides/pure-rust-docx-pdf-export-skrifa-krilla"&gt;Exporting .docx to PDF in 10-28 ms with Pure Rust&lt;/a&gt; &amp;mdash; Walkthrough&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://crates.io/crates/rust-actor-framework"&gt;rust-actor-framework&lt;/a&gt; &amp;mdash; Crate of the Week: statically typed actor framework&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO"&gt;Rust SR-IOV &amp;amp; VFIO Infrastructure Coming For Linux 7.5&lt;/a&gt; &amp;mdash; Miscellaneous&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/rust-lang/rfcs/pull/4032"&gt;Security team charter (RFC)&lt;/a&gt; &amp;mdash; Approved RFC&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://sessionize.com/rustconf-2027/"&gt;RustConf 2027 CFP&lt;/a&gt; &amp;mdash; Submissions until 2027-02-16; Vancouver &amp;amp; online Sep 7-10, 2027&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://this-week-in-rust.org/"&gt;This Week in Rust&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-this-week-in-rust-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>IEEE Spectrum — Tech Alert: The Rise of China’s Memory-Chip Makers</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-ieee-spectrum-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-ieee-spectrum-dec-24</id>
-<published>2026-12-24T12:00:06Z</published>
-<updated>2026-12-24T12:00:06Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p id="china-s-memory-chip-makers"&gt;&lt;strong&gt;China's memory-chip makers.&lt;/strong&gt; Chinese companies will take on incumbents SK Hynix, Samsung and Micron in 2027, but the influx of new chips won't solve the AI-driven memory shortage.&lt;/p&gt;
-&lt;p id="invisible-cochlear-implants"&gt;&lt;strong&gt;Invisible cochlear implants.&lt;/strong&gt; Three fully implantable systems take very different approaches to let users hear 24/7, the next big step in cochlear implants.&lt;/p&gt;
-&lt;p id="formal-verification-vs-ai-slop"&gt;&lt;strong&gt;Formal verification vs. AI slop.&lt;/strong&gt; Move over, vibe coding — "vericoding" using formal verification may be the solution to AI-generated slop code.&lt;/p&gt;
-&lt;p id="wildfire-sensors"&gt;&lt;strong&gt;Wildfire sensors.&lt;/strong&gt; An XPrize finalist pairs inexpensive smart sensors that sniff out blazes as they're just starting with drone responders to quickly suppress flames.&lt;/p&gt;
-&lt;p id="backside-power-delivery"&gt;&lt;strong&gt;Backside power delivery.&lt;/strong&gt; As chips get congested, flipping the wafer over could double the available area, and the backside of future chips will do more than deliver power.&lt;/p&gt;
-&lt;p id="ping-pong-humanoid"&gt;&lt;strong&gt;Ping-pong humanoid.&lt;/strong&gt; Earlier ping-pong robots only worked in special environments; a new humanoid can play virtually anywhere, handling the fast, tiny ball with just its onboard cameras.&lt;/p&gt;
-&lt;p id="december-2026-issue"&gt;&lt;strong&gt;December 2026 issue.&lt;/strong&gt; The magazine issue covers the real problem with AI superintelligence, an inventor who saw the magic in engineering, and a veteran tech journalist's retirement.&lt;/p&gt;
-&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/chinese-memory-industry"&gt;China’s Memory-Chip Makers Will Take on the World in 2027&lt;/a&gt; &amp;mdash; Challenging SK Hynix, Samsung and Micron&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"&gt;Companies Race to Make Their Cochlear Implants Invisible&lt;/a&gt; &amp;mdash; Three fully implantable systems for 24/7 hearing&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/formal-verification-code"&gt;The Solution to AI Slop Code May Be Formal Verification&lt;/a&gt; &amp;mdash; Vericoding replaces vibe coding&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"&gt;Smart Wildfire Sensors Sniff Out Blazes as They’re Just Starting&lt;/a&gt; &amp;mdash; XPrize finalist pairs sensors with drones&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/backside-power-delivery-2678700890"&gt;The Backside of Future Chips Will Do More Than Deliver Power&lt;/a&gt; &amp;mdash; Flipping the wafer to double area&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/ping-pong-humanoid-robot"&gt;Ping-Pong Robot Is a Breakthrough for Humanoids&lt;/a&gt; &amp;mdash; Plays anywhere with onboard cameras&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/magazine/2026/december/"&gt;Read the December 2026 issue of IEEE Spectrum&lt;/a&gt; &amp;mdash; AI superintelligence, an inventor, a retirement&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org/"&gt;IEEE Spectrum&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-ieee-spectrum-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>ScienceAlert Daily — Today’s Top Science News</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-sciencealert-daily-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-sciencealert-daily-dec-24</id>
-<published>2026-12-24T12:00:07Z</published>
-<updated>2026-12-24T12:00:07Z</updated>
-<category term="General Science"/>
-<content type="html">&lt;p id="proteinmaxxing-tested"&gt;&lt;strong&gt;Proteinmaxxing tested.&lt;/strong&gt; Scientists tested what happens when people already getting plenty of protein eat even more — asking whether proteinmaxxing is worth it.&lt;/p&gt;
-&lt;p id="a-major-us-city-nearly-ran-out-of-water"&gt;&lt;strong&gt;A major US city nearly ran out of water.&lt;/strong&gt; A 'tremendously grave' situation saw a major US city nearly run out of water in 2026.&lt;/p&gt;
-&lt;p id="depression-and-older-looking-brains"&gt;&lt;strong&gt;Depression and older-looking brains.&lt;/strong&gt; Brain scans show people with depression have brains that look years older than they are.&lt;/p&gt;
-&lt;p id="sitting-and-dementia-risk"&gt;&lt;strong&gt;Sitting and dementia risk.&lt;/strong&gt; One type of sitting is linked to a lower risk of dementia, a study finds — a simple change can make a difference.&lt;/p&gt;
-&lt;p id="real-deer-glow"&gt;&lt;strong&gt;Real deer glow.&lt;/strong&gt; Rudolph's nose is fiction, but real deer glow, and scientists now think they know why — partly due to their pee.&lt;/p&gt;
-&lt;p id="cat-slit-pupils-reconsidered"&gt;&lt;strong&gt;Cat slit pupils reconsidered.&lt;/strong&gt; Scientists may have debunked a decades-old theory about why cats have slit-shaped pupils.&lt;/p&gt;
-&lt;p id="sarcophagi-of-ramses-ii-s-son-and-queen-found"&gt;&lt;strong&gt;Sarcophagi of Ramses II's son and queen found.&lt;/strong&gt; The sarcophagi of a long-lost son and queen of Ramses II were discovered in an ancient Egyptian necropolis.&lt;/p&gt;
-&lt;p id="best-medicine-for-joint-pain"&gt;&lt;strong&gt;Best medicine for joint pain.&lt;/strong&gt; The best medicine for joint pain probably isn't what you think, experts say, and too many patients aren't aware.&lt;/p&gt;
-&lt;p id="light-in-the-womb"&gt;&lt;strong&gt;Light in the womb.&lt;/strong&gt; The inside of the human womb is not as dark as we thought, scientists suggest.&lt;/p&gt;
-&lt;p id="dark-matter-detector-signal"&gt;&lt;strong&gt;Dark matter detector signal.&lt;/strong&gt; A dark matter detector has picked up a mysterious signal physicists can't explain — a tiny light in the dark.&lt;/p&gt;
-&lt;p id="notable-stories-8"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.sciencealert.com/already-getting-plenty-of-protein-scientists-tested-what-happens-when-you-eat-even-more"&gt;Already Getting Plenty of Protein? Scientists Tested What Happens When You Eat Even More&lt;/a&gt; &amp;mdash; is proteinmaxxing worth it?&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;'Tremendously Grave': A Major US City Nearly Ran Out of Water in 2026&lt;/strong&gt; &amp;mdash; a major US city nearly ran dry&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;People With Depression Have Brains That Look Years Older Than They Are, Scans Show&lt;/strong&gt; &amp;mdash; a toll on the brain&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;One Type of Sitting Is Linked to a Lower Risk of Dementia, Study Finds&lt;/strong&gt; &amp;mdash; a simple change can make a difference&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rudolph's Nose Is Fiction, But Real Deer Glow. Scientists Now Think They Know Why.&lt;/strong&gt; &amp;mdash; partly due to their pee&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.sciencealert.com/scientists-may-have-debunked-a-decades-old-theory-about-why-cats-have-slit-shaped-pupils"&gt;Scientists May Have Debunked a Decades-Old Theory About Why Cats Have Slit-Shaped Pupils&lt;/a&gt; &amp;mdash; the eyes have it&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.sciencealert.com/sarcophagi-of-long-lost-son-and-queen-of-ramses-ii-discovered-in-ancient-egyptian-necropolis"&gt;Sarcophagi of Long-Lost Son And Queen of Ramses II Discovered in Ancient Egyptian Necropolis&lt;/a&gt; &amp;mdash; found in an ancient Egyptian necropolis&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say&lt;/strong&gt; &amp;mdash; too many patients aren't aware&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The Inside of The Human Womb Is Not as Dark as We Thought, Scientists Suggest&lt;/strong&gt; &amp;mdash; the first light&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;A Dark Matter Detector Has Picked Up a Mysterious Signal Physicists Can't Explain&lt;/strong&gt; &amp;mdash; a tiny light in the dark&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.sciencealert.com/"&gt;ScienceAlert Daily&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-sciencealert-daily-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>New Scientist Daily — Stunning images of the microscopic realm</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-new-scientist-daily-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-new-scientist-daily-dec-24</id>
-<published>2026-12-24T12:00:08Z</published>
-<updated>2026-12-24T12:00:08Z</updated>
-<category term="General Science"/>
-<content type="html">&lt;p id="best-images-of-2026"&gt;&lt;strong&gt;Best images of 2026.&lt;/strong&gt; Chelsea Whyte's holiday edition is a photo feast from the year's archive, ranging from the natural world to the microscopic realm.&lt;/p&gt;
-&lt;p id="the-world-beneath-our-feet"&gt;&lt;strong&gt;The world beneath our feet.&lt;/strong&gt; Soil ecologist and photographer Frank Ashwood's images from &lt;em&gt;The World Beneath Our Feet&lt;/em&gt; include a springtail's strange, otherworldly spermatophore, a giant springtail and a sweet-faced woodlouse spider.&lt;/p&gt;
-&lt;p id="satellite-strewn-skies"&gt;&lt;strong&gt;Satellite-strewn skies.&lt;/strong&gt; Brendan Larsen combined 578 eight-second exposures taken over 2 hours, plus 45 hours of processing, into an image of 14,000 satellite trails over Mount Taranaki in New Zealand — a snapshot of how busy space is becoming.&lt;/p&gt;
-&lt;p id="just-a-lil-guy"&gt;&lt;strong&gt;Just a lil' guy.&lt;/strong&gt; Laurent Hesemans' "Good Boy", a face-on portrait of a meek-looking bombycid moth in Tinamaste, Costa Rica, won the invertebrate portrait category of the Close-up Photographer of the Year awards.&lt;/p&gt;
-&lt;p id="icy-memories"&gt;&lt;strong&gt;Icy memories.&lt;/strong&gt; &lt;em&gt;Glaciers&lt;/em&gt; collects 65 black-and-white images of icy locations by Sebastião Salgado, who died in 2025, including penguins diving off an iceberg into the sea off the South Sandwich Islands.&lt;/p&gt;
-&lt;p id="the-secret-life-of-fungi"&gt;&lt;strong&gt;The secret life of fungi.&lt;/strong&gt; Jay Lichter's book of New Zealand "micro marvels" highlights fungi and slime moulds such as the carnival candy slime mould (&lt;em&gt;Arcyria denudata&lt;/em&gt;), only 4 to 6 millimetres tall with pink fruiting tufts.&lt;/p&gt;
-&lt;p id="beauty-in-waste-materials"&gt;&lt;strong&gt;Beauty in waste materials.&lt;/strong&gt; Tom Hegen's &lt;em&gt;The Mineral Age&lt;/em&gt; aerials show red cobalt-processing ponds against white clay at a Western Australian mine, illustrating how mining metals for batteries and other green tech affects the environment.&lt;/p&gt;
-&lt;p id="notable-stories-9"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2587314-take-a-stunning-microscopic-safari-into-the-hidden-world-of-soil/"&gt;Take a stunning microscopic safari into the hidden world of soil&lt;/a&gt; &amp;mdash; Frank Ashwood's soil photography&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2595529-photo-of-14000-satellite-trails-shows-how-busy-space-is-becoming/"&gt;Photo of 14,000 satellite trails shows how busy space is becoming&lt;/a&gt; &amp;mdash; Brendan Larsen over Mount Taranaki&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2514247-five-stunning-images-from-the-close-up-photographer-of-the-year-awards/"&gt;Five stunning images from the Close-up Photographer of the Year awards&lt;/a&gt; &amp;mdash; Including the winning moth portrait&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2513540-sebastiao-salgados-stunning-shots-of-the-worlds-icy-regions/"&gt;Sebastião Salgado's stunning shots of the world's icy regions&lt;/a&gt; &amp;mdash; From the book Glaciers&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2532209-stunning-photos-reveal-the-intricate-beauty-of-fungi/"&gt;Stunning photos reveal the intricate beauty of fungi&lt;/a&gt; &amp;mdash; Jay Lichter's New Zealand micro marvels&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2601222-striking-aerial-shots-show-impact-of-mining-the-elements-needed-for-green-tech/"&gt;Striking aerial shots show impact of mining the elements needed for green tech&lt;/a&gt; &amp;mdash; Tom Hegen's The Mineral Age&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.newscientist.com/"&gt;New Scientist Daily&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-new-scientist-daily-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Dark Reading — Dec. 24 - 1Password Breach Shows Dangers of Fake Interviews | Alleged ShinyHunters Members, BreachForums Founders Indicted</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-dark-reading-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-dark-reading-dec-24</id>
-<published>2026-12-24T12:00:09Z</published>
-<updated>2026-12-24T12:00:09Z</updated>
-<category term="Security"/>
-<content type="html">&lt;p id="1password-breach-via-fake-interview"&gt;&lt;strong&gt;1Password breach via fake interview.&lt;/strong&gt; A phony 'live coding challenge' posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.&lt;/p&gt;
-&lt;p id="shinyhunters-breachforums-indictments"&gt;&lt;strong&gt;ShinyHunters / BreachForums indictments.&lt;/strong&gt; Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.&lt;/p&gt;
-&lt;p id="pig-butchering-adds-mobile-malware"&gt;&lt;strong&gt;Pig butchering adds mobile malware.&lt;/strong&gt; The threat actors behind AuroraEx, a cryptocurrency investment scam, have added mobile malware to steal crypto and keychains from victims.&lt;/p&gt;
-&lt;p id="ai-auditors-training-up"&gt;&lt;strong&gt;AI auditors training up.&lt;/strong&gt; A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace, but is being followed and enforced.&lt;/p&gt;
-&lt;p id="zero-click-rce-via-google-messages"&gt;&lt;strong&gt;Zero-click RCE via Google Messages.&lt;/strong&gt; A researcher chained a path traversal flaw with a number of other issues in Google Messages to achieve remote code execution without any user interaction, opening devices to takeover.&lt;/p&gt;
-&lt;p id="selectquote-compliance-into-access-control"&gt;&lt;strong&gt;SelectQuote: compliance into access control.&lt;/strong&gt; Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.&lt;/p&gt;
-&lt;p id="rik-turner-on-ai-and-2027-risks-video"&gt;&lt;strong&gt;Rik Turner on AI and 2027 risks (video).&lt;/strong&gt; Omdia chief analyst Rik Turner examines AI's dual role as cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.&lt;/p&gt;
-&lt;p id="america-s-cybersecurity-wake-up-call-commentary"&gt;&lt;strong&gt;America's cybersecurity wake-up call (commentary).&lt;/strong&gt; How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.&lt;/p&gt;
-&lt;p id="time-to-ownership-commentary"&gt;&lt;strong&gt;Time to ownership (commentary).&lt;/strong&gt; If your team can't report time to ownership, you need to build that metric — it is the largest hidden delay in reducing risk.&lt;/p&gt;
-&lt;p id="elsewhere-trump-cyber-posts-unfilled"&gt;&lt;strong&gt;Elsewhere: Trump cyber posts unfilled.&lt;/strong&gt; Cybersecurity Dive reports the Senate has left Trump's cyber posts unfilled, prolonging a leadership void at a perilous moment.&lt;/p&gt;
-&lt;p id="elsewhere-2027-security-conferences"&gt;&lt;strong&gt;Elsewhere: 2027 security conferences.&lt;/strong&gt; TechTarget Cybersecurity looks at the cybersecurity conferences shaping the agenda in 2027.&lt;/p&gt;
-&lt;p id="elsewhere-kerberos-krbdsvc"&gt;&lt;strong&gt;Elsewhere: Kerberos krbdsvc.&lt;/strong&gt; Huntress introduces the global Kerberos SPN — krbdsvc and KrbGlobal in Windows Server 2028.&lt;/p&gt;
-&lt;p id="notable-stories-10"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"&gt;1Password Breach Illustrates the Dangers of Fake Interviews&lt;/a&gt; &amp;mdash; fake live coding challenge pivoted to corporate network&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"&gt;Alleged ShinyHunters Members, BreachForums Founders Indicted&lt;/a&gt; &amp;mdash; two French nationals to face trial&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"&gt;Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains&lt;/a&gt; &amp;mdash; AuroraEx scam's new mobile malware&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"&gt;AI Auditors Are Training Up to Find Proof of Governance In Action&lt;/a&gt; &amp;mdash; new certificate for evaluating governance proof&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"&gt;Zero-Click RCE Chain Opens Devices to Takeover via Google Messages&lt;/a&gt; &amp;mdash; path traversal chained to no-interaction RCE&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;How SelectQuote Turned Compliance Into Better Access Control&lt;/strong&gt; &amp;mdash; SOX work yielded broader security benefits&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rik Turner on AI’s double-edged impact on cybersecurity and 2027 risks&lt;/strong&gt; &amp;mdash; video: AI, digital sovereignty, quantum risks&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;America’s Cybersecurity Wake-Up Call&lt;/strong&gt; &amp;mdash; commentary on US cyber expertise and mounting risk&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk"&gt;Time to Ownership Is Your Largest Hidden Delay in Reducing Risk&lt;/a&gt; &amp;mdash; measure time to ownership&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cybersecuritydive.com/news/trump-cyber-nominees-senate-white-house-leadership-void/886549/"&gt;Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment&lt;/a&gt; &amp;mdash; Cybersecurity Dive, via Elsewhere in cyber&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.techtarget.com/news/cybersecurity-conferences-shaping-the-agenda-in-2027/886579/"&gt;Cybersecurity conferences shaping the agenda in 2027&lt;/a&gt; &amp;mdash; TechTarget Cybersecurity, via Elsewhere in cyber&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.huntress.com/blog/global-kerberos-spn-krbdsvc"&gt;Global Kerberos SPN: meet krbdsvc and KrbGlobal in Windows Server 2028&lt;/a&gt; &amp;mdash; Huntress, via Elsewhere in cyber&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://www.darkreading.com/"&gt;Dark Reading&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-dark-reading-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

@@ -4,7 +4,7 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-engineering-hardware.xml</id>
-<updated>2026-12-31T12:00:00Z</updated>
+<updated>2027-01-01T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
 <entry>
 <title>IEEE Spectrum — Tech Alert: Our Top Stories of 2026</title>
@@ -69,30 +69,5 @@
 &lt;li&gt;&lt;strong&gt;Reminder regarding nRF Cloud email communications&lt;/strong&gt; &amp;mdash; Admin notice: mail moves to nordicsemi.com domain; no technical content.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Source: &lt;a href="https://memfault.com/"&gt;Memfault / nRF Cloud&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-28.html#full-memfault-dec-28"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>IEEE Spectrum — Tech Alert: The Rise of China’s Memory-Chip Makers</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#issue-ieee-spectrum-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#issue-ieee-spectrum-dec-24</id>
-<published>2026-12-24T12:00:06Z</published>
-<updated>2026-12-24T12:00:06Z</updated>
-<category term="Engineering/Hardware"/>
-<content type="html">&lt;p id="china-s-memory-chip-makers"&gt;&lt;strong&gt;China's memory-chip makers.&lt;/strong&gt; Chinese companies will take on incumbents SK Hynix, Samsung and Micron in 2027, but the influx of new chips won't solve the AI-driven memory shortage.&lt;/p&gt;
-&lt;p id="invisible-cochlear-implants"&gt;&lt;strong&gt;Invisible cochlear implants.&lt;/strong&gt; Three fully implantable systems take very different approaches to let users hear 24/7, the next big step in cochlear implants.&lt;/p&gt;
-&lt;p id="formal-verification-vs-ai-slop"&gt;&lt;strong&gt;Formal verification vs. AI slop.&lt;/strong&gt; Move over, vibe coding — "vericoding" using formal verification may be the solution to AI-generated slop code.&lt;/p&gt;
-&lt;p id="wildfire-sensors"&gt;&lt;strong&gt;Wildfire sensors.&lt;/strong&gt; An XPrize finalist pairs inexpensive smart sensors that sniff out blazes as they're just starting with drone responders to quickly suppress flames.&lt;/p&gt;
-&lt;p id="backside-power-delivery"&gt;&lt;strong&gt;Backside power delivery.&lt;/strong&gt; As chips get congested, flipping the wafer over could double the available area, and the backside of future chips will do more than deliver power.&lt;/p&gt;
-&lt;p id="ping-pong-humanoid"&gt;&lt;strong&gt;Ping-pong humanoid.&lt;/strong&gt; Earlier ping-pong robots only worked in special environments; a new humanoid can play virtually anywhere, handling the fast, tiny ball with just its onboard cameras.&lt;/p&gt;
-&lt;p id="december-2026-issue"&gt;&lt;strong&gt;December 2026 issue.&lt;/strong&gt; The magazine issue covers the real problem with AI superintelligence, an inventor who saw the magic in engineering, and a veteran tech journalist's retirement.&lt;/p&gt;
-&lt;p id="notable-stories-7"&gt;&lt;strong&gt;Notable stories:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/chinese-memory-industry"&gt;China’s Memory-Chip Makers Will Take on the World in 2027&lt;/a&gt; &amp;mdash; Challenging SK Hynix, Samsung and Micron&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"&gt;Companies Race to Make Their Cochlear Implants Invisible&lt;/a&gt; &amp;mdash; Three fully implantable systems for 24/7 hearing&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/formal-verification-code"&gt;The Solution to AI Slop Code May Be Formal Verification&lt;/a&gt; &amp;mdash; Vericoding replaces vibe coding&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"&gt;Smart Wildfire Sensors Sniff Out Blazes as They’re Just Starting&lt;/a&gt; &amp;mdash; XPrize finalist pairs sensors with drones&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/backside-power-delivery-2678700890"&gt;The Backside of Future Chips Will Do More Than Deliver Power&lt;/a&gt; &amp;mdash; Flipping the wafer to double area&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/ping-pong-humanoid-robot"&gt;Ping-Pong Robot Is a Breakthrough for Humanoids&lt;/a&gt; &amp;mdash; Plays anywhere with onboard cameras&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://spectrum.ieee.org/magazine/2026/december/"&gt;Read the December 2026 issue of IEEE Spectrum&lt;/a&gt; &amp;mdash; AI superintelligence, an inventor, a retirement&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source: &lt;a href="https://spectrum.ieee.org/"&gt;IEEE Spectrum&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#full-ieee-spectrum-dec-24"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

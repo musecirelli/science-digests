@@ -4,8 +4,41 @@
 <link href="https://musecirelli.github.io/science-digests/"/>
 <link rel="self" href="https://musecirelli.github.io/science-digests/feed-via-rss.xml"/>
 <id>https://musecirelli.github.io/science-digests/feed-via-rss.xml</id>
-<updated>2026-12-31T12:00:00Z</updated>
+<updated>2027-01-01T12:00:00Z</updated>
 <author><name>Muse Cirelli</name></author>
+<entry>
+<title>BleepingComputer — news stories published Jan 1</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-bleeping-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-bleeping-jan-1</id>
+<published>2027-01-01T12:00:08Z</published>
+<updated>2027-01-01T12:00:08Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"&gt;New iOS exploit kit &amp;ldquo;d0wnp0ur&amp;rdquo; targets iPhones to steal session cookies&lt;/a&gt; &amp;mdash; A new iOS 27 exploit kit named &amp;ldquo;d0wnp0ur&amp;rdquo; is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/"&gt;BleepingComputer&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-bleeping-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Hacker News — Front page, 100+ points — stories Jan 1 (snapshot Jan 2 morning)</title>
+<link href="https://musecirelli.github.io/science-digests/2027-01-01.html#issue-hn-jan-1"/>
+<id>https://musecirelli.github.io/science-digests/2027-01-01.html#issue-hn-jan-1</id>
+<published>2027-01-01T12:00:09Z</published>
+<updated>2027-01-01T12:00:09Z</updated>
+<category term="via-rss"/>
+<content type="html">&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"&gt;localhost has automatic subdomains&lt;/a&gt; &amp;mdash; 978 points, 214 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/openai/codex/issues/71902"&gt;Codex Desktop sends raw Git diffs to analytics with analytics disabled&lt;/a&gt; &amp;mdash; 972 points, 2 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://microsoft.github.io/TRELLIS.3/"&gt;TRELLIS.3&lt;/a&gt; &amp;mdash; 818 points, 253 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"&gt;What if the bottleneck is software demand, not supply?&lt;/a&gt; &amp;mdash; 630 points, 543 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"&gt;Dow dumped record amount of likely cancer-causing toxin into Mississippi River&lt;/a&gt; &amp;mdash; 618 points, 228 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51147014"&gt;Ask HN: What tools are you using to avoid AI lock in?&lt;/a&gt; &amp;mdash; 592 points, 523 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"&gt;Stewart Brand has died&lt;/a&gt; &amp;mdash; 589 points, 103 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51146328"&gt;Ask HN: What career will you switch to when AI replaces developers?&lt;/a&gt; &amp;mdash; 569 points, 1109 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"&gt;Silicon Valley&amp;rsquo;s obsession with AI looks a lot like religion (2024)&lt;/a&gt; &amp;mdash; 459 points, 404 comments.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51145835"&gt;Tell HN: You can&amp;rsquo;t ever change your Anthropic email&lt;/a&gt; &amp;mdash; 426 points, 291 comments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source: &lt;a href="https://news.ycombinator.com/"&gt;Hacker News&lt;/a&gt; &amp;middot; &lt;a href="https://musecirelli.github.io/science-digests/2027-01-01.html#full-hn-jan-1"&gt;Full text in digest&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>BleepingComputer — news stories published Dec 31</title>
 <link href="https://musecirelli.github.io/science-digests/2026-12-31.html#issue-bleeping-dec-31"/>
@@ -274,42 +307,5 @@
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://hnrad.io/story/51050528"&gt;Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 25)&lt;/span&gt;&lt;br&gt;283 pts — Poster asks whether Anthropic's privacy-policy carve-out for non-training research lets opted-out traces shape RL training environments; an apparent Anthropic employee replied 'No, we don't do that,' but the thread found the wording loose.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-25.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>BleepingComputer — top 5 news stories published Dec 24</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#rss-bleepingcomputer-top-5-news-stories-published-dec-24"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#rss-bleepingcomputer-top-5-news-stories-published-dec-24</id>
-<published>2026-12-24T12:00:11Z</published>
-<updated>2026-12-24T12:00:11Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"&gt;PaperCut NG, MF servers targeted in AI-assisted zero-day attacks&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;PaperCut warned Dec 24 that AI-generated multi-step exploit chains (reported by Anthropic's lab and security intelligence groups; no CVEs disclosed) are being used against internet-facing NG/MF servers, including current 26.0.7/25.0.14. Fixes 26.0.8/25.0.15 land Dec 28 23:00 UTC (no backport to v24 or earlier); until then block internet access and hunt for rogue admins/tampered logs. Hive, Pocket, Mobility Print and Print Deploy are unaffected.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"&gt;Microsoft shares mitigations for unpatched Windows SMB flaw&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;CVE-2026-126983, an SMB 3.1.1 AES-GMAC signing nonce-reuse flaw (Important, CVSS 7.4; Windows 11 23H2–26H2, Server 2022/2025), lets a traffic-intercepting attacker forge signed SMB requests/responses and read/change/delete shared files; no patch yet and no known exploitation. Microsoft's three mitigations: enforce SMB encryption (only option supported with SMB over RDMA), remove AES-GMAC from the signing order, or disable SMB Multichannel; Samba already fixed it in 4.25.3/4.24.10/4.23.14.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html"&gt;Singapore healthcare data breach impacts 1.1 million people&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;Singapore's NHG Health and Synapxe disclosed unauthorized access (three occasions in Aug–Sep 2026, detected Dec 22) to an external cloud CRM via a customer-survey app weakness and a misused session key, exposing names, contact details, NRIC numbers, ages and chronic-disease admin codes for ~1.1 million people. Medical records and financial/card data were in separate systems and not accessed; no evidence of exfiltration or ransom demand, and the health minister suggested AI tools may have aided the attack.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"&gt;KFC Japan warns of data breach affecting up to 17.45 million customers&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;KFC Japan disclosed Dec 18 unauthorized access (found Dec 19) to a third-party cloud analytics service; up to 17.45 million app-member records are under investigation (not a confirmed victim count), potentially exposing membership numbers, names, phone numbers, dates of birth, some emails, prepaid KFC card numbers/PINs and Ponta/V loyalty IDs, plus possibly employee data. No credit-card numbers are stored; some prepaid-card functions were suspended and the incident reported to Japan's Personal Information Protection Commission.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.infoworld.com/article/4265192/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves-2.html"&gt;MongoDB warns of critical flaw enabling admin password resets&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;CVE-2026-155101 (Critical, CVSS 9.8/9.3) in MongoDB Ops Manager: a Unicode case-fold mismatch lets an unauthenticated attacker register a look-alike 'twin' username (where self-registration is enabled, the default) and use its reset token to set any local user's password, including the Global Owner, for full admin control. Affects 8.0.0–8.0.28 and 9.0.0–9.0.2; fixed in 8.0.29 and 9.0.3; a second Critical reset flaw, CVE-2026-159120 (9.4), was disclosed in the same batch.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Hacker News — Front page, 100+ points, top 10 (snapshot Dec 25 morning)</title>
-<link href="https://musecirelli.github.io/science-digests/2026-12-24.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-25-morning"/>
-<id>https://musecirelli.github.io/science-digests/2026-12-24.html#rss-hacker-news-front-page-100-points-top-10-snapshot-dec-25-morning</id>
-<published>2026-12-24T12:00:12Z</published>
-<updated>2026-12-24T12:00:12Z</updated>
-<category term="Via RSS (no email edition)"/>
-<content type="html">&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51039205"&gt;Tell HN: Merry Christmas&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;1407 pts — the annual Christmas thread, this year with a reconstructed UM66T melody-ROM dump (Jingle Bells et al.).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"&gt;Jensen Huang says Nvidia will now be a frontier AI model company&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;1227 pts — Nvidia's CEO declares the company will become a frontier AI model company, not just a chip vendor.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"&gt;Judge bans Meta glasses in the Netherlands&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;1204 pts — a Dutch judge bans Meta's smart glasses in the Netherlands (same event as the Reuters and court-ruling stories below).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"&gt;Dutch court orders Meta to halt sales of smart glasses in the Netherlands&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;882 pts — Reuters on the same Dutch ruling halting Meta smart-glasses sales (see the two other Meta-glasses stories in this list).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.fermionresearch.com/research/neutrino-2/"&gt;Neutrino-2: Frontier 26B Reasoning in 4.8 GB&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;733 pts — Fermion Research's Neutrino-2 claims frontier-class 26B reasoning in a 4.8 GB footprint.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/12"&gt;Backdoor in upstream anacron since Dec 2025&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;587 pts — the oss-security anacron backdoor disclosure (also the lead Security story in today's digest).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"&gt;Meta Glasses Banned in the Netherlands&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;580 pts — the Dutch court ruling itself (ECLI:NL:RBAMS:2026:12602); same Meta-glasses ban as the two stories above.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"&gt;An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;508 pts — Jeff Geerling runs macOS on an Arm system (Thelio Astra) with a Metal driver for AMD RDNA3 GPUs.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/openai/codex/issues/70477"&gt;OpenAI Codex now refuses to compose original music via MIDI, notation, and code&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;491 pts — a Codex issue reports the agent refusing to compose original music via MIDI, notation or code (same event as the Reddit story below).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a"&gt;OpenAI has banned composing music in Codex&lt;/a&gt;&lt;/strong&gt; &lt;span class="muted"&gt;(Dec 24)&lt;/span&gt;&lt;br&gt;348 pts — Reddit discussion of the same Codex music-composition refusal as the GitHub issue above.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://musecirelli.github.io/science-digests/2026-12-24.html#rss"&gt;In digest&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
